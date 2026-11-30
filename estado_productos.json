@@ -3224,17 +3224,29 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
-    "11695932": {
-      "nombre": "D.S.&DURGA AMBER KISO EDP 100ML SIN...",
-      "precio": "149,90 €",
-      "url": "https://www.perfumeriaschic.com/p11695932-d-s-durga-amber-kiso-edp-100ml-tester.html",
+    "11820405": {
+      "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11820405-burberry-goddess-parfum-100-ml-tester.html",
       "en_stock": true
     },
-    "11822781": {
-      "nombre": "CAROLINA HERRERA GOOD GIRL CRYSTAL...",
-      "precio": "58,90 €",
-      "url": "https://www.perfumeriaschic.com/p11822781-carolina-herrera-good-girl-crystal-clash-collectors-edition-eau-de-parfum-80-ml-tester.html",
-      "en_stock": false
+    "11823432": {
+      "nombre": "UNE NUIT NOMADE SHADE OF BLUE EAU DE...",
+      "precio": "98,90 €",
+      "url": "https://www.perfumeriaschic.com/p11823432-une-nuit-nomade-shade-of-blue-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "10834726": {
+      "nombre": "SHISEIDO GINZA EDP INTENSE 90ML...",
+      "precio": "48,86 €",
+      "url": "https://www.perfumeriaschic.com/p10834726-shiseido-ginza-edp-intense-90ml-sin-caja.html",
+      "en_stock": true
+    },
+    "11695932": {
+      "nombre": "D.S.&DURGA AMBER KISO EDP 100ML SIN...",
+      "precio": "134,91 €",
+      "url": "https://www.perfumeriaschic.com/p11695932-d-s-durga-amber-kiso-edp-100ml-tester.html",
+      "en_stock": true
     },
     "10773414": {
       "nombre": "TOMMY HILFIGER IMPACT EDT 100ML...",
@@ -14510,12 +14522,6 @@
       "url": "https://www.perfumeriaschic.com/p4382973-chanel-egoiste-edt-100ml-tester.html",
       "en_stock": false
     },
-    "11820405": {
-      "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p11820405-burberry-goddess-parfum-100-ml-tester.html",
-      "en_stock": true
-    },
     "11760352": {
       "nombre": "JOVOY MUSC PALLAS EDP 75ML TESTER",
       "precio": "98,90 €",
@@ -14810,12 +14816,6 @@
       "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
       "en_stock": false
     },
-    "10834726": {
-      "nombre": "SHISEIDO GINZA EDP INTENSE 90ML...",
-      "precio": "48,86 €",
-      "url": "https://www.perfumeriaschic.com/p10834726-shiseido-ginza-edp-intense-90ml-sin-caja.html",
-      "en_stock": true
-    },
     "11539874": {
       "nombre": "ETRO VICOLO FIORI EDT 50ML TESTER",
       "precio": "36,90 €",
@@ -14886,6 +14886,12 @@
       "nombre": "BIOTHERM HOMME FORCE SUPREME BODY...",
       "precio": "14,90 €",
       "url": "https://www.perfumeriaschic.com/p11571215-biotherm-homme-force-supreme-body-reshaper-criogel-tonificante-125ml-tester.html",
+      "en_stock": false
+    },
+    "11822781": {
+      "nombre": "CAROLINA HERRERA GOOD GIRL CRYSTAL...",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11822781-carolina-herrera-good-girl-crystal-clash-collectors-edition-eau-de-parfum-80-ml-tester.html",
       "en_stock": false
     },
     "6854886": {
@@ -19598,6 +19604,7 @@
     "TRUSSARDI RUBY RED EAU DE PARFUM...",
     "TRUSSARDI UOMO EDT 100ML TESTER",
     "TRUSSARDI VIA DELLA SPIGA EDP 100ML...",
+    "UNE NUIT NOMADE SHADE OF BLUE EAU DE...",
     "V CANTO AMANS EDP 100ML TESTER",
     "V CANTO CICUTA EDP 100ML TESTER",
     "V CANTO COR GENTILE EDP 100ML TESTER",
