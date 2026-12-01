@@ -2950,7 +2950,7 @@
       "nombre": "MANCERA AMORE CAFFE EDP 120ML",
       "precio": "88,35 €",
       "url": "https://www.perfumeriaschic.com/p11371034-mancera-amore-caffe-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11787343": {
       "nombre": "LANCASTER 365 SKIN REPAIR LIPOSOMAL...",
@@ -3224,6 +3224,18 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "11824138": {
+      "nombre": "CREED OUD ZARIAN EDP 100 ML TESTER",
+      "precio": "264,90 €",
+      "url": "https://www.perfumeriaschic.com/p11824138-creed-oud-zarian-edp-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11824136": {
+      "nombre": "PANA DORA SWEDEN OUD REPUBLIC...",
+      "precio": "164,90 €",
+      "url": "https://www.perfumeriaschic.com/p11824136-pana-dora-sweden-oud-republic-extrait-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
     "11820405": {
       "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
       "precio": "64,90 €",
@@ -3234,7 +3246,7 @@
       "nombre": "UNE NUIT NOMADE SHADE OF BLUE EAU DE...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11823432-une-nuit-nomade-shade-of-blue-eau-de-parfum-100-ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "10834726": {
       "nombre": "SHISEIDO GINZA EDP INTENSE 90ML...",
@@ -10834,9 +10846,9 @@
     },
     "10913391": {
       "nombre": "MANCERA AOUD EXCLUSIF EDP 120ML",
-      "precio": "155,00 €",
+      "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p10913391-mancera-aoud-exclusif-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11529808": {
       "nombre": "STEPHANE HUMBERT LUCAS VENOM...",
@@ -11790,12 +11802,6 @@
       "nombre": "DIESEL ONLY THE BRAVE TATTOO EDT...",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p4555894-diesel-only-the-brave-tatto-edt-75ml-tester.html",
-      "en_stock": false
-    },
-    "11663999": {
-      "nombre": "MANCERA CINQUE TERRE EDP 120ML TESTER",
-      "precio": "84,90 €",
-      "url": "https://www.perfumeriaschic.com/p11663999-mancera-cinque-terre-edp-120ml-tester.html",
       "en_stock": false
     },
     "7664723": {
@@ -14052,7 +14058,7 @@
       "nombre": "MANCERA AMORE CAFFE EDP 120ML",
       "precio": "88,35 €",
       "url": "https://www.perfumeriaschic.com/p11371034-mancera-amore-caffe-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11355827": {
       "nombre": "REMINISCENCE LE REM (REM) EDT...",
@@ -14894,10 +14900,10 @@
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
       "en_stock": false
     },
-    "11824136": {
-      "nombre": "PANA DORA SWEDEN OUD REPUBLIC...",
-      "precio": "164,90 €",
-      "url": "https://www.perfumeriaschic.com/p11824136-pana-dora-sweden-oud-republic-extrait-de-parfum-100-ml-tester.html",
+    "10010184": {
+      "nombre": "MANCERA CHOCO VIOLET EDP 120ML",
+      "precio": "69,75 €",
+      "url": "https://www.perfumeriaschic.com/p10010184-mancera-choco-violet-edp-120ml.html",
       "en_stock": true
     },
     "6854886": {
@@ -16310,7 +16316,7 @@
       "nombre": "MANCERA AMORE CAFFE EDP 120ML",
       "precio": "88,35 €",
       "url": "https://www.perfumeriaschic.com/p11371034-mancera-amore-caffe-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11433945": {
       "nombre": "XERJOFF KEMI COLLECTION KEMI PARFUM...",
@@ -17114,12 +17120,6 @@
       "nombre": "MANCERA XPLICIT VANILLA EDP 120ML...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11663988-mancera-xplicit-vanilla-edp-120ml-tester.html",
-      "en_stock": false
-    },
-    "11663999": {
-      "nombre": "MANCERA CINQUE TERRE EDP 120ML TESTER",
-      "precio": "84,90 €",
-      "url": "https://www.perfumeriaschic.com/p11663999-mancera-cinque-terre-edp-120ml-tester.html",
       "en_stock": false
     },
     "11664537": {
@@ -18369,6 +18369,12 @@
       "precio": "132,91 €",
       "url": "https://www.perfumeriaschic.com/p11426814-xerjoff-golden-moka-parfum-50ml-tester.html",
       "en_stock": false
+    },
+    "10913391": {
+      "nombre": "MANCERA AOUD EXCLUSIF EDP 120ML",
+      "precio": "89,90 €",
+      "url": "https://www.perfumeriaschic.com/p10913391-mancera-aoud-exclusif-edp-120ml.html",
+      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
@@ -18637,6 +18643,7 @@
     "CREED NEROLI SAUVAGE EDP 100ML TESTER",
     "CREED ORIGINAL SANTAL EDP 100ML...",
     "CREED ORIGINAL VETIVER EDP 100ML...",
+    "CREED OUD ZARIAN EDP 100 ML TESTER",
     "CREED QUEEN OF SILK EDP 75ML TESTER",
     "CREED SILVER MOUNTAIN WATER EDP...",
     "CREED TABAROME EDP 100ML TESTER",
