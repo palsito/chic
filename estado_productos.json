@@ -1472,9 +1472,9 @@
     },
     "8610590": {
       "nombre": "MANCERA COCO VANILLE EDP 120ML",
-      "precio": "89,90 €",
+      "precio": "72,90 €",
       "url": "https://www.perfumeriaschic.com/p8610590-mancera-coco-vanille-edp-120ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10317321": {
       "nombre": "HUGO BOSS SCENT PRIVATE ACCORD EDT...",
@@ -3050,9 +3050,9 @@
     },
     "9681989": {
       "nombre": "MANCERA AOUD BLUE NOTES EDP 120ML",
-      "precio": "155,00 €",
+      "precio": "69,75 €",
       "url": "https://www.perfumeriaschic.com/p9681989-mancera-aoud-blue-notes-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10010184": {
       "nombre": "MANCERA CHOCO VIOLET EDP 120ML",
@@ -3224,18 +3224,6 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
-    "11824138": {
-      "nombre": "CREED OUD ZARIAN EDP 100 ML TESTER",
-      "precio": "264,90 €",
-      "url": "https://www.perfumeriaschic.com/p11824138-creed-oud-zarian-edp-100-ml-tester.html",
-      "en_stock": true
-    },
-    "11824136": {
-      "nombre": "PANA DORA SWEDEN OUD REPUBLIC...",
-      "precio": "164,90 €",
-      "url": "https://www.perfumeriaschic.com/p11824136-pana-dora-sweden-oud-republic-extrait-de-parfum-100-ml-tester.html",
-      "en_stock": true
-    },
     "11820405": {
       "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
       "precio": "64,90 €",
@@ -11296,9 +11284,9 @@
     },
     "9681989": {
       "nombre": "MANCERA AOUD BLUE NOTES EDP 120ML",
-      "precio": "155,00 €",
+      "precio": "69,75 €",
       "url": "https://www.perfumeriaschic.com/p9681989-mancera-aoud-blue-notes-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11704532": {
       "nombre": "TIZIANA TERENZI ECLIX EXTRAIT DE...",
@@ -11488,9 +11476,9 @@
     },
     "7770292": {
       "nombre": "MANCERA AOUD VANILLE EDP 120 ML",
-      "precio": "155,00 €",
+      "precio": "84,94 €",
       "url": "https://www.perfumeriaschic.com/p7770292-mancera-aoud-vanille-edp-120-ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11720848": {
       "nombre": "CAROLINA HERRERA GOOD GIRL JASMINE...",
@@ -12838,9 +12826,9 @@
     },
     "8151444": {
       "nombre": "MANCERA VETIVER SENSUEL EDP 120ML",
-      "precio": "155,00 €",
+      "precio": "75,95 €",
       "url": "https://www.perfumeriaschic.com/p8151444-mancera-vetiver-sensuel-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11205002": {
       "nombre": "NISHANE ANI X EXTRAIT DE PARFUM 50ML...",
@@ -14876,12 +14864,6 @@
       "url": "https://www.perfumeriaschic.com/p11426814-xerjoff-golden-moka-parfum-50ml-tester.html",
       "en_stock": false
     },
-    "11822781": {
-      "nombre": "CAROLINA HERRERA GOOD GIRL CRYSTAL...",
-      "precio": "58,90 €",
-      "url": "https://www.perfumeriaschic.com/p11822781-carolina-herrera-good-girl-crystal-clash-collectors-edition-eau-de-parfum-80-ml-tester.html",
-      "en_stock": false
-    },
     "11407998": {
       "nombre": "REPLICA MAISON MARGIELA ON A DATE...",
       "precio": "72,90 €",
@@ -14893,6 +14875,12 @@
       "precio": "98,85 €",
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
       "en_stock": false
+    },
+    "9679705": {
+      "nombre": "MANCERA PEARL EDP 120ML",
+      "precio": "84,95 €",
+      "url": "https://www.perfumeriaschic.com/p9679705-mancera-pearl-edp-120ml-tester.html",
+      "en_stock": true
     },
     "10010184": {
       "nombre": "MANCERA CHOCO VIOLET EDP 120ML",
@@ -15852,9 +15840,9 @@
     },
     "8610590": {
       "nombre": "MANCERA COCO VANILLE EDP 120ML",
-      "precio": "89,90 €",
+      "precio": "72,90 €",
       "url": "https://www.perfumeriaschic.com/p8610590-mancera-coco-vanille-edp-120ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10618106": {
       "nombre": "CARNER BARCELONA SAL Y LIMON EDP...",
