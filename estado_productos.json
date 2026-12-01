@@ -3284,12 +3284,6 @@
       "url": "https://www.perfumeriaschic.com/p10953527-nightology-exquisite-lily-edp-100ml-tester.html",
       "en_stock": true
     },
-    "11407998": {
-      "nombre": "REPLICA MAISON MARGIELA ON A DATE...",
-      "precio": "72,90 €",
-      "url": "https://www.perfumeriaschic.com/p11407998-replica-maison-margiela-on-a-date-eau-de-toilette-100ml-tester.html",
-      "en_stock": false
-    },
     "11821912": {
       "nombre": "TOMMY HILFIGER TOMMY GIRL POOLSIDE...",
       "precio": "24,90 €",
@@ -3325,12 +3319,6 @@
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p11643674-mancera-cinque-terre-edp-60ml.html",
       "en_stock": true
-    },
-    "11821449": {
-      "nombre": "REMINISCENCE MACARON D’AMOUR...",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p11821449-reminiscence-macaron-d%E2%80%99amour-dragee-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
     },
     "11821448": {
       "nombre": "HUGO BOSS KRINK X HUGO EAU DE PARFUM...",
@@ -3710,12 +3698,6 @@
       "url": "https://www.perfumeriaschic.com/p2526698-hermes-eau-de-narcisse-bleu-edc-100ml-tester.html",
       "en_stock": true
     },
-    "11817695": {
-      "nombre": "MONTBLANC EXPLORER EAU DE PARFUM 30...",
-      "precio": "17,42 €",
-      "url": "https://www.perfumeriaschic.com/p11817695-montblanc-explorer-eau-de-parfum-30-ml.html",
-      "en_stock": false
-    },
     "8150280": {
       "nombre": "MANCERA FEMINITY EDP 120ML",
       "precio": "72,85 €",
@@ -3865,12 +3847,6 @@
       "precio": "109,90 €",
       "url": "https://www.perfumeriaschic.com/p10958068-dusita-le-sillage-blanc-eau-de-parfum-50ml-tester.html",
       "en_stock": true
-    },
-    "11493942": {
-      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
-      "precio": "98,85 €",
-      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
     },
     "11664038": {
       "nombre": "LORENZO VILLORESI FIRENZE TEINT DE...",
@@ -4626,7 +4602,7 @@
       "nombre": "MUGLER ANGEL EAU DE PARFUM 100 ML...",
       "precio": "58,90 €",
       "url": "https://www.perfumeriaschic.com/p11795148-mugler-angel-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11779339": {
       "nombre": "ZADIG & VOLTAIRE ZADIG EAU DE PARFUM...",
@@ -6630,6 +6606,18 @@
       "nombre": "UNIQUE LUXURY CHYPRE TOSCANO EAU DE...",
       "precio": "134,95 €",
       "url": "https://www.perfumeriaschic.com/p10697786-unique-luxury-chypre-toscano-extrait-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "11821449": {
+      "nombre": "REMINISCENCE MACARON D’AMOUR...",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p11821449-reminiscence-macaron-d%E2%80%99amour-dragee-eau-de-parfum-100-ml-tester.html",
+      "en_stock": false
+    },
+    "11817695": {
+      "nombre": "MONTBLANC EXPLORER EAU DE PARFUM 30...",
+      "precio": "17,42 €",
+      "url": "https://www.perfumeriaschic.com/p11817695-montblanc-explorer-eau-de-parfum-30-ml.html",
       "en_stock": false
     },
     "9326439": {
@@ -14892,6 +14880,18 @@
       "nombre": "CAROLINA HERRERA GOOD GIRL CRYSTAL...",
       "precio": "58,90 €",
       "url": "https://www.perfumeriaschic.com/p11822781-carolina-herrera-good-girl-crystal-clash-collectors-edition-eau-de-parfum-80-ml-tester.html",
+      "en_stock": false
+    },
+    "11407998": {
+      "nombre": "REPLICA MAISON MARGIELA ON A DATE...",
+      "precio": "72,90 €",
+      "url": "https://www.perfumeriaschic.com/p11407998-replica-maison-margiela-on-a-date-eau-de-toilette-100ml-tester.html",
+      "en_stock": false
+    },
+    "11493942": {
+      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
+      "precio": "98,85 €",
+      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
       "en_stock": false
     },
     "6854886": {
