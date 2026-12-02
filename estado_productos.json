@@ -1060,7 +1060,7 @@
       "nombre": "STARCK PARIS PEAU DE AILLEURS EDT...",
       "precio": "29,18 €",
       "url": "https://www.perfumeriaschic.com/p9794979-starck-paris-peau-de-ailleurs-edt-40ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "9794981": {
       "nombre": "STARCK PARIS PEAU DU SOIE EDT 90ML...",
@@ -3214,7 +3214,7 @@
       "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
       "precio": "58,57 €",
       "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11426814": {
       "nombre": "XERJOFF COFFE BREAK GOLDEN MOKA EDP...",
@@ -3248,6 +3248,30 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "11824439": {
+      "nombre": "MILLER HARRIS VETIVER INSOLENT EAU...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p11824439-miller-harris-vetiver-insolent-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11824438": {
+      "nombre": "XERJOFF NEWCLEUS EAU DE PARFUM 50 ML...",
+      "precio": "144,90 €",
+      "url": "https://www.perfumeriaschic.com/p11824438-xerjoff-newcleus-eau-de-parfum-50-ml-tester.html",
+      "en_stock": true
+    },
+    "11819277": {
+      "nombre": "NOBILE 1942 CAFE CHANTANT EDP 75 ML...",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11819277-nobile-1942-cafe-chantant-edp-75-ml-tester.html",
+      "en_stock": true
+    },
+    "11458475": {
+      "nombre": "MILLER HARRIS FEUILLES DE TABAC EDP...",
+      "precio": "84,90 €",
+      "url": "https://www.perfumeriaschic.com/p11458475-miller-harris-feuilles-de-tabac-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "10629651": {
       "nombre": "ARMAND BASI L´EAU POUR HOMME WOODY...",
       "precio": "18,90 €",
@@ -3354,30 +3378,6 @@
       "nombre": "MANCERA AMORE CAFFE EDP 120ML",
       "precio": "88,35 €",
       "url": "https://www.perfumeriaschic.com/p11371034-mancera-amore-caffe-edp-120ml.html",
-      "en_stock": true
-    },
-    "11458475": {
-      "nombre": "MILLER HARRIS FEUILLES DE TABAC EDP...",
-      "precio": "84,90 €",
-      "url": "https://www.perfumeriaschic.com/p11458475-miller-harris-feuilles-de-tabac-edp-100ml-tester.html",
-      "en_stock": true
-    },
-    "11819277": {
-      "nombre": "NOBILE 1942 CAFE CHANTANT EDP 75 ML...",
-      "precio": "58,90 €",
-      "url": "https://www.perfumeriaschic.com/p11819277-nobile-1942-cafe-chantant-edp-75-ml-tester.html",
-      "en_stock": true
-    },
-    "11824439": {
-      "nombre": "MILLER HARRIS VETIVER INSOLENT EAU...",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p11824439-miller-harris-vetiver-insolent-eau-de-parfum-100-ml-tester.html",
-      "en_stock": true
-    },
-    "11824438": {
-      "nombre": "XERJOFF NEWCLEUS EAU DE PARFUM 50 ML...",
-      "precio": "144,90 €",
-      "url": "https://www.perfumeriaschic.com/p11824438-xerjoff-newcleus-eau-de-parfum-50-ml-tester.html",
       "en_stock": true
     },
     "11824436": {
@@ -3534,7 +3534,7 @@
       "nombre": "ACQUA DI PARMA MAGNOLIA NOBILE EDP...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p7707240-aqua-di-parma-magnolia-nobile-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7315779": {
       "nombre": "ACQUA DI PARMA COLONIA PURA EDC...",
@@ -3589,12 +3589,6 @@
       "precio": "32,95 €",
       "url": "https://www.perfumeriaschic.com/p11417389-trussardi-primo-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "8458734": {
-      "nombre": "MONTBLANC LEGEND EAU DE PARFUM 100ML...",
-      "precio": "32,90 €",
-      "url": "https://www.perfumeriaschic.com/p8458734-montblanc-legend-edp-100ml-tester.html",
-      "en_stock": false
     },
     "5883343": {
       "nombre": "GIVENCHY GENTLEMAN EDT 100ML TESTER",
@@ -3907,12 +3901,6 @@
       "precio": "72,85 €",
       "url": "https://www.perfumeriaschic.com/p8150280-mancera-feminity-edp-120ml.html",
       "en_stock": true
-    },
-    "11818131": {
-      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 120 ML",
-      "precio": "78,20 €",
-      "url": "https://www.perfumeriaschic.com/p11818131-mancera-amberful-eau-de-parfum-120-ml.html",
-      "en_stock": false
     },
     "11817137": {
       "nombre": "L'OCCITANE FLEURS DE CERISIER EAU DE...",
@@ -4406,12 +4394,6 @@
       "url": "https://www.perfumeriaschic.com/p9760682-diesel-fuel-for-life-pour-homme-edt-125ml.html",
       "en_stock": true
     },
-    "11711350": {
-      "nombre": "REPLICA MAISON MARGIELA UNDER THE...",
-      "precio": "72,90 €",
-      "url": "https://www.perfumeriaschic.com/p11711350-replica-maison-margiela-under-the-stars-edt-100ml-tester.html",
-      "en_stock": false
-    },
     "10793047": {
       "nombre": "XERJOFF COMANDANTE EDP 100ML TESTER",
       "precio": "139,84 €",
@@ -4488,7 +4470,7 @@
       "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
       "precio": "58,57 €",
       "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "9654811": {
       "nombre": "EIGHT & BOB CHAMPS DE PROVENCE EDP...",
@@ -4688,12 +4670,6 @@
       "url": "https://www.perfumeriaschic.com/p11476050-bond-no-9-ny-greenwich-village-edp-100ml-tester.html",
       "en_stock": true
     },
-    "10473434": {
-      "nombre": "ACQUA DI PARMA MAGNOLIA INFINITA EDP...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p10473434-acqua-di-parma-magnolia-infinita-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "11807411": {
       "nombre": "BOND NO. 9 THE SCENT OF PEACE FOR...",
       "precio": "134,90 €",
@@ -4771,12 +4747,6 @@
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p9979134-ralph-laurent-polo-red-intense-edp-125ml-tester-descatalogada.html",
       "en_stock": true
-    },
-    "7951732": {
-      "nombre": "PERRIS MONTE CARLO ROSE DE TAIF EDP...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p7951732-perris-monte-carlo-rose-de-taif-edp-100ml-sin-caja.html",
-      "en_stock": false
     },
     "10513256": {
       "nombre": "ISSEY MIYAKE L`EAU D`ISSEY ABSOLUE...",
@@ -5060,12 +5030,6 @@
       "url": "https://www.perfumeriaschic.com/p10475175-jil-sander-sun-edt-75ml-tester.html",
       "en_stock": true
     },
-    "11335136": {
-      "nombre": "NARCISO RODRIGUEZ MUSC NUDE EDP...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11335136-narciso-rodriguez-musc-nude-edp-100ml-sin-caja.html",
-      "en_stock": false
-    },
     "11239777": {
       "nombre": "LOEWE AIRE ANTHESIS EDP 100ML TESTER",
       "precio": "59,90 €",
@@ -5124,7 +5088,7 @@
       "nombre": "STARCK PARIS PEAU DE AILLEURS EDT...",
       "precio": "29,18 €",
       "url": "https://www.perfumeriaschic.com/p9794979-starck-paris-peau-de-ailleurs-edt-40ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11500513": {
       "nombre": "RALPH LAURENT BIG PONY WOMAN N2 EDT...",
@@ -5167,12 +5131,6 @@
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p11208168-tous-loveme-the-onyx-eau-de-parfum-90ml-tester.html",
       "en_stock": true
-    },
-    "10935514": {
-      "nombre": "TOUS LOVEME EAU DE PARFUM 90ML TESTER",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p10935514-tous-loveme-eau-de-parfum-90ml-tester.html",
-      "en_stock": false
     },
     "11609883": {
       "nombre": "ELIE SAAB GIRL OF NOW ROSE PETAL EDP...",
@@ -5287,12 +5245,6 @@
       "precio": "34,90 €",
       "url": "https://www.perfumeriaschic.com/p10962786-hugo-boss-hugo-jeans-edt-125ml-tester.html",
       "en_stock": true
-    },
-    "10843344": {
-      "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
-      "precio": "17,91 €",
-      "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
-      "en_stock": false
     },
     "1996863": {
       "nombre": "CACHAREL NOA EDT 100ML TESTER",
@@ -5838,6 +5790,12 @@
       "nombre": "HERMES VOYAGE D´HERMES EDT 100ML...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p3116635-hermes-voyage-dhermes-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "7614522": {
+      "nombre": "KENZO FLOWER L´ELIXIR EDP 50ML...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p7614522-kenzo-flower-lelixir-edp-50ml-tester.html",
       "en_stock": false
     },
     "8806799": {
@@ -7088,6 +7046,12 @@
       "url": "https://www.perfumeriaschic.com/p11330272-davidoff-cool-water-pacific-summer-edition-edt-125ml-tester.html",
       "en_stock": false
     },
+    "11363418": {
+      "nombre": "SERGE LUTENS CHERGUI EDP 50ML TESTER",
+      "precio": "59,90 €",
+      "url": "https://www.perfumeriaschic.com/p11363418-serge-lutens-chergui-edp-50ml-tester.html",
+      "en_stock": false
+    },
     "11244690": {
       "nombre": "HOUBIGANT PARIS COLOGNE INTENSE EAU...",
       "precio": "98,90 €",
@@ -7854,6 +7818,12 @@
       "nombre": "CALVIN KLEIN CK ONE SUMMER 2018 EDT...",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p10884086-calvin-klein-ck-one-summer-2018-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "10393407": {
+      "nombre": "XERJOFF 1888 CASAMORATI EDP 100ML...",
+      "precio": "149,90 €",
+      "url": "https://www.perfumeriaschic.com/p10393407-xerjoff-1888-casamorati-edp-100ml-tester.html",
       "en_stock": false
     },
     "10848326": {
@@ -9104,6 +9074,12 @@
       "url": "https://www.perfumeriaschic.com/p11608893-paco-rabanne-million-gold-for-her-parfum-90ml-tester.html",
       "en_stock": false
     },
+    "11380059": {
+      "nombre": "COACH DREAMS MOONLIGHT EAU DE PARFUM...",
+      "precio": "32,90 €",
+      "url": "https://www.perfumeriaschic.com/p11380059-coach-dreams-moonlight-eau-de-parfum-90ml-tester.html",
+      "en_stock": false
+    },
     "9358124": {
       "nombre": "LOEWE AGUA DE LOEWE MIAMI EAU DE...",
       "precio": "54,90 €",
@@ -9774,6 +9750,12 @@
       "nombre": "ISSEY MIYAKE L,EAU D,ISSEY SOLAR...",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p11356583-issey-miyake-l-eau-d-issey-solar-violet-edt-intense-100ml-tester.html",
+      "en_stock": false
+    },
+    "11433941": {
+      "nombre": "XERJOFF KEMI COLLECTION 'ILM PARFUM...",
+      "precio": "127,42 €",
+      "url": "https://www.perfumeriaschic.com/p11433941-xerjoff-kemi-collection-ilm-parfum-50ml-tester.html",
       "en_stock": false
     },
     "10219939": {
@@ -12848,6 +12830,12 @@
       "url": "https://www.perfumeriaschic.com/p11678389-chabaud-caramelito-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11711348": {
+      "nombre": "TRUSSARDI LE VIE DI MILANO BEHID THE...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p11711348-trussardi-le-vie-di-milano-behid-the-curtain-piazza-alla-scala-eau-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
     "10779787": {
       "nombre": "EL GANSO LIKE FATHER LIKE SON EDT...",
       "precio": "19,90 €",
@@ -14916,6 +14904,54 @@
       "nombre": "PERRIS MONTECARLO SHINING MOON EAU...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11629627-perris-montecarlo-shining-moon-eau-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "10843344": {
+      "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
+      "precio": "17,91 €",
+      "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "10935514": {
+      "nombre": "TOUS LOVEME EAU DE PARFUM 90ML TESTER",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p10935514-tous-loveme-eau-de-parfum-90ml-tester.html",
+      "en_stock": false
+    },
+    "11335136": {
+      "nombre": "NARCISO RODRIGUEZ MUSC NUDE EDP...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11335136-narciso-rodriguez-musc-nude-edp-100ml-sin-caja.html",
+      "en_stock": false
+    },
+    "7951732": {
+      "nombre": "PERRIS MONTE CARLO ROSE DE TAIF EDP...",
+      "precio": "89,90 €",
+      "url": "https://www.perfumeriaschic.com/p7951732-perris-monte-carlo-rose-de-taif-edp-100ml-sin-caja.html",
+      "en_stock": false
+    },
+    "10473434": {
+      "nombre": "ACQUA DI PARMA MAGNOLIA INFINITA EDP...",
+      "precio": "89,90 €",
+      "url": "https://www.perfumeriaschic.com/p10473434-acqua-di-parma-magnolia-infinita-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11711350": {
+      "nombre": "REPLICA MAISON MARGIELA UNDER THE...",
+      "precio": "72,90 €",
+      "url": "https://www.perfumeriaschic.com/p11711350-replica-maison-margiela-under-the-stars-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "8458734": {
+      "nombre": "MONTBLANC LEGEND EAU DE PARFUM 100ML...",
+      "precio": "32,90 €",
+      "url": "https://www.perfumeriaschic.com/p8458734-montblanc-legend-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11818131": {
+      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 120 ML",
+      "precio": "78,20 €",
+      "url": "https://www.perfumeriaschic.com/p11818131-mancera-amberful-eau-de-parfum-120-ml.html",
       "en_stock": false
     },
     "6854886": {
@@ -18655,6 +18691,7 @@
     "CHLOE ROSE TANGERINE EDT 75ML TESTER",
     "CLARINS AROMA EAU DYNAMISANTE LECHE...",
     "COACH DREAMS EAU DE PARFUM 90ML...",
+    "COACH DREAMS MOONLIGHT EAU DE PARFUM...",
     "COACH FOR MEN EAU DE TOILETTE 100ML...",
     "COACH THE FRAGANCE EAU DE PARFUM...",
     "COLLISTAR  MILANO CREMA ULTRA...",
@@ -19010,6 +19047,7 @@
     "KENZO FLOWER IKEBANA EDP 75ML TESTER",
     "KENZO FLOWER IKEBANA MIMOSA EDP 75ML...",
     "KENZO FLOWER LE ROUGE EDP 50ML...",
+    "KENZO FLOWER L´ELIXIR EDP 50ML...",
     "KENZO FLOWER POPPY BOUQUET EDP...",
     "KENZO HOMME EDP 110ML TESTER",
     "KENZO HOMME EDT 110ML TESTER",
@@ -19533,6 +19571,7 @@
     "SCALPERS THE CLUB EDP 125ML TESTER",
     "SCALPERS THE SPEED CLUB EDP 125ML...",
     "SCALPERS YACHT CLUB EDP 125ML TESTER",
+    "SERGE LUTENS CHERGUI EDP 50ML TESTER",
     "SERGE LUTENS PAROLE D'EAU EDP 100ML...",
     "SHISEIDO GINZA EDP INTENSE 90ML...",
     "SHISEIDO GINZA MURASAKI EDP 90ML...",
@@ -19669,6 +19708,7 @@
     "VIKTOR & ROLF FLOWERBOMB PRETTY...",
     "VIKTOR & ROLF FLOWERBOMB RUBY ORCHID...",
     "XERJOFF 17/17 STONE LABEL HOMME EDP...",
+    "XERJOFF 1888 CASAMORATI EDP 100ML...",
     "XERJOFF 40 KNOTS EDP 100ML TESTER",
     "XERJOFF ACCENTO OVERDOSE EDP 100ML...",
     "XERJOFF AMABILE EDP 100ML TESTER",
