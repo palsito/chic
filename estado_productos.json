@@ -2878,7 +2878,7 @@
       "nombre": "MILLER HARRIS FEUILLES DE TABAC EDP...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11458475-miller-harris-feuilles-de-tabac-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "1774258": {
       "nombre": "ISSEY MIYAKE L´EAU DISSEY HOMME EDT...",
@@ -13464,7 +13464,7 @@
       "nombre": "MILLER HARRIS FEUILLES DE TABAC EDP...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11458475-miller-harris-feuilles-de-tabac-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11762257": {
       "nombre": "CARON POUR UN HOMME LE SOIR EDP...",
@@ -14534,6 +14534,12 @@
       "url": "https://www.perfumeriaschic.com/p7463527-penhaligons-portraits-changing-constance-edp-75ml-sin-caja.html",
       "en_stock": false
     },
+    "11819277": {
+      "nombre": "NOBILE 1942 CAFE CHANTANT EDP 75 ML...",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11819277-nobile-1942-cafe-chantant-edp-75-ml-tester.html",
+      "en_stock": true
+    },
     "11814378": {
       "nombre": "ESSENTIAL PARFUMS BOIS IMPÉRIAL...",
       "precio": "68,90 €",
@@ -14887,6 +14893,12 @@
       "precio": "98,85 €",
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
       "en_stock": false
+    },
+    "11824436": {
+      "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
+      "precio": "72,85 €",
+      "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
+      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
@@ -18020,7 +18032,7 @@
       "nombre": "MILLER HARRIS FEUILLES DE TABAC EDP...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11458475-miller-harris-feuilles-de-tabac-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11514288": {
       "nombre": "HFC OR NOIR EAU DE PARFUM 75ML SIN...",
@@ -18356,6 +18368,12 @@
       "nombre": "MANCERA AOUD EXCLUSIF EDP 120ML",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p10913391-mancera-aoud-exclusif-edp-120ml.html",
+      "en_stock": true
+    },
+    "11824436": {
+      "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
+      "precio": "72,85 €",
+      "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
       "en_stock": true
     }
   },
@@ -19091,6 +19109,7 @@
     "MANCERA FEMINITY EDP 120ML TESTER",
     "MANCERA FIG EXTASY EDP 120ML TESTER",
     "MANCERA FIG ME UP EDP 120ML",
+    "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
     "MANCERA FRENCH RIVIERA EDP 120ML...",
     "MANCERA GOLD INTENSITIVE AOUD EDP...",
     "MANCERA HINDU KUSH EDP 120ML TESTER",
