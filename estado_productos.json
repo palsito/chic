@@ -2662,7 +2662,7 @@
       "nombre": "SHISEIDO GINZA MURASAKI EDP 90ML...",
       "precio": "49,95 €",
       "url": "https://www.perfumeriaschic.com/p10423501-shiseido-ginza-murasaki-edp-90ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11272654": {
       "nombre": "MORESQUE CONTESSA EDP 50ML TESTER",
@@ -3220,6 +3220,12 @@
       "nombre": "BIOTHERM HOMME FORCE SUPREME BODY...",
       "precio": "14,90 €",
       "url": "https://www.perfumeriaschic.com/p11571215-biotherm-homme-force-supreme-body-reshaper-criogel-tonificante-125ml-tester.html",
+      "en_stock": true
+    },
+    "2483038": {
+      "nombre": "ESTEE LAUDER SENSUOUS EDP 100ML...",
+      "precio": "34,91 €",
+      "url": "https://www.perfumeriaschic.com/p2483038-estee-lauder-sensuous-edp-100ml-sin-caja.html",
       "en_stock": true
     },
     "11824436": {
@@ -8736,7 +8742,7 @@
       "nombre": "KENZO WORLD POWER EDP 75ML TESTER",
       "precio": "39,90 €",
       "url": "https://www.perfumeriaschic.com/p10636009-kenzo-world-power-edp-75ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10075291": {
       "nombre": "LOEWE PAULA´S IBIZA EAU DE TOILETTE...",
@@ -9108,7 +9114,7 @@
       "nombre": "KENZO WORLD EDT 75ML TESTER",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p5884008-kenzo-world-edt-75ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11371040": {
       "nombre": "CALVIN KLEIN CK ONE HOLIDAY 2019...",
@@ -9866,6 +9872,12 @@
       "url": "https://www.perfumeriaschic.com/p4094661-lancome-tresor-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11477494": {
+      "nombre": "JIMMY CHOO MAN EXTREME  EAU DE...",
+      "precio": "36,90 €",
+      "url": "https://www.perfumeriaschic.com/p11477494-jimmy-choo-man-extreme-eau-de-parfum-100ml-tester.html",
+      "en_stock": true
+    },
     "10135347": {
       "nombre": "ORTO PARISI MEGAMARE EDP 50ML TESTER",
       "precio": "89,90 €",
@@ -9990,7 +10002,7 @@
       "nombre": "ESTEE LAUDER CINNABAR EDP 50ML...",
       "precio": "36,90 €",
       "url": "https://www.perfumeriaschic.com/p11528701-estee-lauder-cinnabar-edp-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11424158": {
       "nombre": "THE HOUSE OF OUD WHAT ABOUT POP EDP...",
@@ -10077,10 +10089,16 @@
       "en_stock": false
     },
     "2483038": {
-      "nombre": "ESTEE LAUDER SENSUOUS EDP 100ML SIN...",
-      "precio": "39,90 €",
+      "nombre": "ESTEE LAUDER SENSUOUS EDP 100ML...",
+      "precio": "34,91 €",
       "url": "https://www.perfumeriaschic.com/p2483038-estee-lauder-sensuous-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
+    },
+    "10474662": {
+      "nombre": "DKNY WOMAN EDT 100ML TESTER",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p10474662-dkny-woman-edt-100ml-tester.html",
+      "en_stock": true
     },
     "9492066": {
       "nombre": "PERRIS MONTE CARLO VETIVER JAVA EDP...",
@@ -10854,7 +10872,7 @@
       "nombre": "ROCHAS ESCAPADE AU SOLEIL EDT 100ML...",
       "precio": "34,90 €",
       "url": "https://www.perfumeriaschic.com/p7708243-rochas-escapade-au-soleil-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10913391": {
       "nombre": "MANCERA AOUD EXCLUSIF EDP 120ML",
@@ -11352,7 +11370,7 @@
       "nombre": "JIMMY CHOO I WANT CHOO FOREVER EDP...",
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10793032": {
       "nombre": "GUY LAROCHE FIDJI EDT 100ML TESTER",
@@ -11454,7 +11472,7 @@
       "nombre": "ELIZABETH ARDEN RED DOOR EDT 100ML...",
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p5833483-elizabeth-arden-red-door-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "8538169": {
       "nombre": "V CANTO AMANS EDP 100ML TESTER",
@@ -11724,6 +11742,12 @@
       "nombre": "​PHILIPP PLEIN FATALE EAU DE PARFUM...",
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p11472480-philipp-plein-fatale-eau-de-parfum-90ml.html",
+      "en_stock": false
+    },
+    "5821926": {
+      "nombre": "ARMAND BASI L´EAU POUR HOMME EDT...",
+      "precio": "18,90 €",
+      "url": "https://www.perfumeriaschic.com/p5821926-armand-basi-l-eau-pour-homme-edt-125ml-tester.html",
       "en_stock": false
     },
     "11526326": {
@@ -12432,7 +12456,7 @@
       "nombre": "DSQUARED2 WOOD POUR HOMME EDT 100ML...",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p7863321-dsquared2-wood-pour-homme-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "9211985": {
       "nombre": "MARC JACOBS DAISY EAU SO INTENSE EDP...",
@@ -12624,7 +12648,7 @@
       "nombre": "SHISEIDO GINZA MURASAKI EDP 90ML...",
       "precio": "49,95 €",
       "url": "https://www.perfumeriaschic.com/p10423501-shiseido-ginza-murasaki-edp-90ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10298454": {
       "nombre": "XERJOFF CRUZ DEL SUR II 50ML TESTER",
@@ -14256,7 +14280,7 @@
       "nombre": "SISLEY IZIA LA NUIT EDP 100ML TESTER",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p8372134-sisley-izia-la-nuit-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7035083": {
       "nombre": "GUERLAIN VETIVER EDT 100ML TESTER",
@@ -18459,6 +18483,7 @@
     "ARMAF CLUB DE NUIT UNTOLD EDP 100ML...",
     "ARMAND BASI IN ME EDP 80ML TESTER",
     "ARMAND BASI IN RED EDT 100ML TESTER",
+    "ARMAND BASI L´EAU POUR HOMME EDT...",
     "ARMAND BASI POUR HOMME EDT 125ML...",
     "ARMAND BASI ROSE GLACEE EDT 100ML...",
     "ARMAND BASI SCENT OF KISS EDT 50ML...",
@@ -18707,6 +18732,7 @@
     "DKNY BE DELICIOUS COCONUTS ABOUT...",
     "DKNY BE DELICIOUS EDP 100ML SIN CAJA",
     "DKNY BE DELICIOUS LATTE VANILLA EDP...",
+    "DKNY WOMAN EDT 100ML TESTER",
     "DOLCE & GABBANA MY DEVOTION INTENSE...",
     "DOLCE & GABBANA POUR HOMME INTENSO...",
     "DOLCE&GABBANA MY DEVOTION EAU DE...",
@@ -18761,6 +18787,7 @@
     "ESTEE LAUDER BEAUTIFUL EDP 75ML SIN...",
     "ESTEE LAUDER EAU DE PRIVATE...",
     "ESTEE LAUDER MODERN MUSE EDP 50ML...",
+    "ESTEE LAUDER SENSUOUS EDP 100ML...",
     "ETAT LIBRE D´ ORANGE I AM TRASH -...",
     "ETAT LIBRE D´ORANGE ATTAQUER LE...",
     "ETAT LIBRE D´ORANGE CLEAN SUEDE EAU...",
@@ -18962,6 +18989,7 @@
     "JIMMY CHOO I WANT CHOO FOREVER EDP...",
     "JIMMY CHOO I WANT CHOO MIDNIGHT EDP...",
     "JIMMY CHOO MAN EDT 100ML TESTER",
+    "JIMMY CHOO MAN EXTREME  EAU DE...",
     "JIMMY CHOO MAN ICE EAU DE TOILETTE...",
     "JIMMY CHOO MAN PARFUM 100 ML TESTER",
     "JOOP HOMME EDT 125ML TESTER",
