@@ -3236,12 +3236,6 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
-    "11810648": {
-      "nombre": "MARC-ANTOINE BARROIS ENCELADE EAU DE...",
-      "precio": "129,90 €",
-      "url": "https://www.perfumeriaschic.com/p11810648-marc-antoine-barrois-encelade-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
     "11765811": {
       "nombre": "REPLICA MAISON MARGIELA CHASING...",
       "precio": "78,90 €",
@@ -3618,6 +3612,12 @@
       "nombre": "ROCHAS EAU DE ROCHAS CITRON SOLEIL...",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p10637942-rochas-eau-de-rochas-citron-soleil-edt-100ml-tester.html",
+      "en_stock": true
+    },
+    "6808601": {
+      "nombre": "MONTBLANC LEGEND EDT 100ML TESTER",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p6808601-montblanc-legend-edt-100ml-tester.html",
       "en_stock": true
     },
     "11821410": {
