@@ -1,10 +1,16 @@
 {
   "https://www.perfumeriaschic.com/c328441-ofertas-semanales.html": {
-    "11371034": {
-      "nombre": "MANCERA AMORE CAFFE EDP 120ML",
-      "precio": "88,35 €",
-      "url": "https://www.perfumeriaschic.com/p11371034-mancera-amore-caffe-edp-120ml.html",
-      "en_stock": false
+    "11642374": {
+      "nombre": "VIKTOR & ROLF FLOWERBOMB EXTREME EDP...",
+      "precio": "62,95 €",
+      "url": "https://www.perfumeriaschic.com/p11642374-viktor-rolf-flowerbomb-extreme-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "10856776": {
+      "nombre": "DSQUARED2 TWO WOOD  EDT 100ML TESTER",
+      "precio": "25,95 €",
+      "url": "https://www.perfumeriaschic.com/p10856776-dsquared2-two-wood-edt-100ml-tester.html",
+      "en_stock": true
     },
     "9681989": {
       "nombre": "MANCERA AOUD BLUE NOTES EDP 120ML",
@@ -24,12 +30,6 @@
       "url": "https://www.perfumeriaschic.com/p10913391-mancera-aoud-exclusif-edp-120ml.html",
       "en_stock": true
     },
-    "7770292": {
-      "nombre": "MANCERA AOUD VANILLE EDP 120 ML",
-      "precio": "84,94 €",
-      "url": "https://www.perfumeriaschic.com/p7770292-mancera-aoud-vanille-edp-120-ml.html",
-      "en_stock": false
-    },
     "8151444": {
       "nombre": "MANCERA VETIVER SENSUEL EDP 120ML",
       "precio": "75,95 €",
@@ -42,41 +42,17 @@
       "url": "https://www.perfumeriaschic.com/p11818619-nishane-zenne-extrait-de-parfum-50-ml-tester.html",
       "en_stock": true
     },
-    "11818618": {
-      "nombre": "NISHANE FAN YOUR FLAMES EXTRAIT DE...",
-      "precio": "98,81 €",
-      "url": "https://www.perfumeriaschic.com/p11818618-nishane-fan-your-flames-extrait-de-parfum-50-ml-tester.html",
-      "en_stock": false
-    },
     "11374539": {
       "nombre": "MANCERA TONKA COLA EDP 60ML",
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
       "en_stock": true
     },
-    "11695932": {
-      "nombre": "D.S.&DURGA AMBER KISO EDP 100ML SIN...",
-      "precio": "134,91 €",
-      "url": "https://www.perfumeriaschic.com/p11695932-d-s-durga-amber-kiso-edp-100ml-tester.html",
-      "en_stock": false
-    },
-    "10200241": {
-      "nombre": "XERJOFF ERBA PURA EDP 100ML TESTER",
-      "precio": "138,90 €",
-      "url": "https://www.perfumeriaschic.com/p10200241-xerjoff-erba-pura-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "10681633": {
       "nombre": "NIGHTOLOGY INTIMATE ELIXIR EDP...",
       "precio": "56,90 €",
       "url": "https://www.perfumeriaschic.com/p10681633-nightology-intimate-elixir-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "10912292": {
-      "nombre": "SISLEY L'EAU REVEE D´ISA EDT 100ML...",
-      "precio": "54,80 €",
-      "url": "https://www.perfumeriaschic.com/p10912292-sisley-leau-revee-disa-edt-100ml-tester.html",
-      "en_stock": false
     },
     "8900892": {
       "nombre": "MONTBLANC EXPLORER ULTRA BLUE EDP...",
@@ -114,12 +90,6 @@
       "url": "https://www.perfumeriaschic.com/p11821410-parfum-d%E2%80%99empire-salute-edp-100-ml-sin-caja.html",
       "en_stock": true
     },
-    "10119806": {
-      "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
-      "precio": "59,40 €",
-      "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "11645398": {
       "nombre": "MARC ANTOINE BARROIS ALDELBARAN EDP...",
       "precio": "119,90 €",
@@ -143,12 +113,6 @@
       "precio": "114,95 €",
       "url": "https://www.perfumeriaschic.com/p11821324-acqua-di-parma-bergamotto-la-spugnatura-edp-100-ml-tester.html",
       "en_stock": true
-    },
-    "11399025": {
-      "nombre": "STARCK PARIS PEAU DE PIERRE EDT 90ML...",
-      "precio": "28,88 €",
-      "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
-      "en_stock": false
     },
     "11744117": {
       "nombre": "TRUSSARDI PRIMO NOTE BLU EDP 100ML....",
@@ -288,12 +252,6 @@
       "url": "https://www.perfumeriaschic.com/p9654811-eight-bob-champs-de-provence-edp-100ml-tester.html",
       "en_stock": true
     },
-    "11094420": {
-      "nombre": "MANCERA COSMIC PEPPER EDP 120ML",
-      "precio": "84,94 €",
-      "url": "https://www.perfumeriaschic.com/p11094420-mancera-cosmic-pepper-edp-120ml-tester.html",
-      "en_stock": true
-    },
     "11672502": {
       "nombre": "JEROBOAM INSULO EXTRAIT DE PARFUM...",
       "precio": "128,57 €",
@@ -330,12 +288,6 @@
       "url": "https://www.perfumeriaschic.com/p8150280-mancera-feminity-edp-120ml.html",
       "en_stock": true
     },
-    "11818131": {
-      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 120 ML",
-      "precio": "78,20 €",
-      "url": "https://www.perfumeriaschic.com/p11818131-mancera-amberful-eau-de-parfum-120-ml.html",
-      "en_stock": false
-    },
     "11817209": {
       "nombre": "MANCERA INTENSE FRENCH RIVIERA...",
       "precio": "104,90 €",
@@ -353,12 +305,6 @@
       "precio": "130,00 €",
       "url": "https://www.perfumeriaschic.com/p11814249-daniel-josier-le-chef-extrait-de-parfum-100-ml.html",
       "en_stock": true
-    },
-    "11814250": {
-      "nombre": "DANIEL JOSIER STUPID SUGAR DADDY...",
-      "precio": "130,00 €",
-      "url": "https://www.perfumeriaschic.com/p11814250-daniel-josier-stupid-sugar-daddy-extrait-de-parfum-100-ml.html",
-      "en_stock": false
     },
     "11814251": {
       "nombre": "DANIEL JOSIER BEAUX TÉNÉBREUX...",
@@ -444,23 +390,11 @@
       "url": "https://www.perfumeriaschic.com/p10683605-daniel-josier-heart-attack-edp-100ml.html",
       "en_stock": true
     },
-    "1998160": {
-      "nombre": "ESCADA ESPECIALLY EDP 75ML TESTER",
-      "precio": "29,67 €",
-      "url": "https://www.perfumeriaschic.com/p1998160-escada-especially-edp-75ml-tester.html",
-      "en_stock": false
-    },
     "11611642": {
       "nombre": "TIZIANA TERENZI KIRKE OVERDOSE...",
       "precio": "166,95 €",
       "url": "https://www.perfumeriaschic.com/p11611642-tiziana-terenzi-kirke-overdose-extrait-de-parfum-100ml-tester.html",
       "en_stock": true
-    },
-    "9680643": {
-      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
-      "precio": "59,95 €",
-      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
-      "en_stock": false
     },
     "10834726": {
       "nombre": "SHISEIDO GINZA EDP INTENSE 90ML...",
@@ -533,12 +467,6 @@
       "precio": "54,84 €",
       "url": "https://www.perfumeriaschic.com/p11719236-mancera-black-noir-edp-60ml.html",
       "en_stock": true
-    },
-    "1998020": {
-      "nombre": "DAVIDOFF COOL WATER EDT 125ML TESTER",
-      "precio": "16,90 €",
-      "url": "https://www.perfumeriaschic.com/p1998020-davidoff-cool-water-edt-125ml-tester.html",
-      "en_stock": false
     },
     "10834736": {
       "nombre": "ZADIG & VOLTAIRE THIS IS HIM VIBES...",
@@ -822,23 +750,11 @@
       "url": "https://www.perfumeriaschic.com/p10831992-daniel-josier-le-musk-edp-100ml.html",
       "en_stock": true
     },
-    "11776633": {
-      "nombre": "DANIEL JOSIER 28 EDP 100ML",
-      "precio": "125,00 €",
-      "url": "https://www.perfumeriaschic.com/p11776633-daniel-josier-28-edp-100ml.html",
-      "en_stock": false
-    },
     "4814140": {
       "nombre": "LACOSTE TOUCH OF PINK EDT 90ML TESTER",
       "precio": "29,67 €",
       "url": "https://www.perfumeriaschic.com/p4814140-lacoste-touch-of-pink-edt-90ml-tester.html",
       "en_stock": true
-    },
-    "8764541": {
-      "nombre": "ESCADA FLOR DEL SOL EDT 30ML TESTER",
-      "precio": "9,93 €",
-      "url": "https://www.perfumeriaschic.com/p8764541-escada-flor-de-sol-edt-30ml-tester.html",
-      "en_stock": false
     },
     "7172654": {
       "nombre": "GUCCI BAMBOO EAU DE PARFUM 75ML...",
@@ -888,12 +804,6 @@
       "url": "https://www.perfumeriaschic.com/p11664088-v-canto-posi-eau-de-parfum-100ml-tester.html",
       "en_stock": true
     },
-    "10843344": {
-      "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
-      "precio": "17,91 €",
-      "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
-      "en_stock": false
-    },
     "11737652": {
       "nombre": "SIMONE ANDREOLI CRIMINAL LIPSTICK...",
       "precio": "89,90 €",
@@ -916,12 +826,6 @@
       "nombre": "HUGO BOSS HUGO DEEP RED EDP 75ML",
       "precio": "29,97 €",
       "url": "https://www.perfumeriaschic.com/p11708241-hugo-boss-hugo-deep-red-edp-75ml.html",
-      "en_stock": true
-    },
-    "10856776": {
-      "nombre": "DSQUARED2 TWO WOOD  EDT 100ML TESTER",
-      "precio": "25,95 €",
-      "url": "https://www.perfumeriaschic.com/p10856776-dsquared2-two-wood-edt-100ml-tester.html",
       "en_stock": true
     },
     "3046447": {
@@ -948,12 +852,6 @@
       "url": "https://www.perfumeriaschic.com/p11760363-simone-andreoli-dont-ask-me-permission-100ml-tester.html",
       "en_stock": true
     },
-    "11642374": {
-      "nombre": "VIKTOR & ROLF FLOWERBOMB EXTREME EDP...",
-      "precio": "62,95 €",
-      "url": "https://www.perfumeriaschic.com/p11642374-viktor-rolf-flowerbomb-extreme-edp-100ml-tester.html",
-      "en_stock": true
-    },
     "11758483": {
       "nombre": "LANCASTER SUN SPORT BRUMA INVISIBLE...",
       "precio": "15,95 €",
@@ -964,12 +862,6 @@
       "nombre": "SIMONE ANDREOLI TULUM JUNGLESCAPE...",
       "precio": "78,68 €",
       "url": "https://www.perfumeriaschic.com/p11527605-simone-andreoli-tulum-junglescape-eau-de-parfum-intense-100ml-tester.html",
-      "en_stock": true
-    },
-    "11244386": {
-      "nombre": "DAVIDOFF COOL WATER MEN REBORN EDT...",
-      "precio": "22,41 €",
-      "url": "https://www.perfumeriaschic.com/p11244386-davidoff-cool-water-men-reborn-edt-100ml-tester.html",
       "en_stock": true
     },
     "5402627": {
@@ -3233,6 +3125,102 @@
       "precio": "72,85 €",
       "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
       "en_stock": true
+    },
+    "11371034": {
+      "nombre": "MANCERA AMORE CAFFE EDP 120ML",
+      "precio": "88,35 €",
+      "url": "https://www.perfumeriaschic.com/p11371034-mancera-amore-caffe-edp-120ml.html",
+      "en_stock": false
+    },
+    "7770292": {
+      "nombre": "MANCERA AOUD VANILLE EDP 120 ML",
+      "precio": "84,94 €",
+      "url": "https://www.perfumeriaschic.com/p7770292-mancera-aoud-vanille-edp-120-ml.html",
+      "en_stock": false
+    },
+    "11818618": {
+      "nombre": "NISHANE FAN YOUR FLAMES EXTRAIT DE...",
+      "precio": "98,81 €",
+      "url": "https://www.perfumeriaschic.com/p11818618-nishane-fan-your-flames-extrait-de-parfum-50-ml-tester.html",
+      "en_stock": false
+    },
+    "11695932": {
+      "nombre": "D.S.&DURGA AMBER KISO EDP 100ML SIN...",
+      "precio": "134,91 €",
+      "url": "https://www.perfumeriaschic.com/p11695932-d-s-durga-amber-kiso-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "10200241": {
+      "nombre": "XERJOFF ERBA PURA EDP 100ML TESTER",
+      "precio": "138,90 €",
+      "url": "https://www.perfumeriaschic.com/p10200241-xerjoff-erba-pura-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "10912292": {
+      "nombre": "SISLEY L'EAU REVEE D´ISA EDT 100ML...",
+      "precio": "54,80 €",
+      "url": "https://www.perfumeriaschic.com/p10912292-sisley-leau-revee-disa-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "11399025": {
+      "nombre": "STARCK PARIS PEAU DE PIERRE EDT 90ML...",
+      "precio": "28,88 €",
+      "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "11094420": {
+      "nombre": "MANCERA COSMIC PEPPER EDP 120ML",
+      "precio": "84,94 €",
+      "url": "https://www.perfumeriaschic.com/p11094420-mancera-cosmic-pepper-edp-120ml-tester.html",
+      "en_stock": false
+    },
+    "11818131": {
+      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 120 ML",
+      "precio": "78,20 €",
+      "url": "https://www.perfumeriaschic.com/p11818131-mancera-amberful-eau-de-parfum-120-ml.html",
+      "en_stock": false
+    },
+    "11814250": {
+      "nombre": "DANIEL JOSIER STUPID SUGAR DADDY...",
+      "precio": "130,00 €",
+      "url": "https://www.perfumeriaschic.com/p11814250-daniel-josier-stupid-sugar-daddy-extrait-de-parfum-100-ml.html",
+      "en_stock": false
+    },
+    "1998160": {
+      "nombre": "ESCADA ESPECIALLY EDP 75ML TESTER",
+      "precio": "29,67 €",
+      "url": "https://www.perfumeriaschic.com/p1998160-escada-especially-edp-75ml-tester.html",
+      "en_stock": false
+    },
+    "9680643": {
+      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
+      "precio": "59,95 €",
+      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
+      "en_stock": false
+    },
+    "1998020": {
+      "nombre": "DAVIDOFF COOL WATER EDT 125ML TESTER",
+      "precio": "16,90 €",
+      "url": "https://www.perfumeriaschic.com/p1998020-davidoff-cool-water-edt-125ml-tester.html",
+      "en_stock": false
+    },
+    "11776633": {
+      "nombre": "DANIEL JOSIER 28 EDP 100ML",
+      "precio": "125,00 €",
+      "url": "https://www.perfumeriaschic.com/p11776633-daniel-josier-28-edp-100ml.html",
+      "en_stock": false
+    },
+    "8764541": {
+      "nombre": "ESCADA FLOR DEL SOL EDT 30ML TESTER",
+      "precio": "9,93 €",
+      "url": "https://www.perfumeriaschic.com/p8764541-escada-flor-de-sol-edt-30ml-tester.html",
+      "en_stock": false
+    },
+    "10843344": {
+      "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
+      "precio": "17,91 €",
+      "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
+      "en_stock": false
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -3966,7 +3954,7 @@
       "nombre": "MANCERA COSMIC PEPPER EDP 120ML",
       "precio": "84,94 €",
       "url": "https://www.perfumeriaschic.com/p11094420-mancera-cosmic-pepper-edp-120ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "1998160": {
       "nombre": "ESCADA ESPECIALLY EDP 75ML TESTER",
@@ -15284,7 +15272,7 @@
       "nombre": "MANCERA COSMIC PEPPER EDP 120ML",
       "precio": "84,94 €",
       "url": "https://www.perfumeriaschic.com/p11094420-mancera-cosmic-pepper-edp-120ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "11814383": {
       "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
