@@ -3218,6 +3218,18 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "11826785": {
+      "nombre": "PENHALIGON'S VRA VRA VROOM EAU DE...",
+      "precio": "124,90 €",
+      "url": "https://www.perfumeriaschic.com/p11826785-penhaligons-vra-vra-vroom-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11826786": {
+      "nombre": "SIMONE ANDREOLI OUD SCANDALOUS...",
+      "precio": "94,90 €",
+      "url": "https://www.perfumeriaschic.com/p11826786-simone-andreoli-oud-scandalous-madness-parfum-nectar-50-ml-tester.html",
+      "en_stock": true
+    },
     "11824502": {
       "nombre": "JUST CAVALLI WILD HEART FOR HIM EAU...",
       "precio": "19,90 €",
@@ -3254,53 +3266,11 @@
       "url": "https://www.perfumeriaschic.com/p11631383-4711-acqua-colonia-intense-lychee-white-mint-eau-de-cologne-170ml-tester.html",
       "en_stock": true
     },
-    "7057092": {
-      "nombre": "PRADA INFUSION D´IRIS EDP 100ML...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p7057092-prada-infusion-diris-edp-100ml-tester.html",
-      "en_stock": false
-    },
-    "11315386": {
-      "nombre": "HUGO BOSS THE SCENT ELIXIR FOR HIM...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p11315386-hugo-boss-the-scent-elixir-for-him-parfum-intense-100ml-tester.html",
-      "en_stock": false
-    },
-    "3521219": {
-      "nombre": "YVES SAINT LAURENT Y MEN EDT 100ML...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p3521219-yves-saint-laurent-y-men-edt-100ml-tester.html",
-      "en_stock": false
-    },
-    "8168974": {
-      "nombre": "CHANEL CRISTALLE EDT 100ML TESTER",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p8168974-chanel-cristaelle-edt-100ml.html",
-      "en_stock": false
-    },
-    "5339214": {
-      "nombre": "BVLGARI POUR HOMME EDT 100ML TESTER",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p5339214-bvlgari-pour-homme-edt-100ml-tester.html",
-      "en_stock": false
-    },
     "11820405": {
       "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11820405-burberry-goddess-parfum-100-ml-tester.html",
       "en_stock": true
-    },
-    "5844958": {
-      "nombre": "LOEWE 001 MAN EDP 100ML TESTER",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p5844958-loewe-001-man-edp-100ml-tester.html",
-      "en_stock": false
-    },
-    "7993230": {
-      "nombre": "PACO RABANNE ONE MILLION PARFUM...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p7993230-paco-rabanne-one-million-parfum-200ml-tester.html",
-      "en_stock": false
     },
     "11646708": {
       "nombre": "SIMONE ANDREOLI VICEBOMB 100ML TESTER",
@@ -7154,6 +7124,12 @@
       "url": "https://www.perfumeriaschic.com/p10856719-davidoff-cool-water-intense-for-her-edp-100ml-tester.html",
       "en_stock": false
     },
+    "10629231": {
+      "nombre": "PACO RABANNE BLACK XS FOR HER POTION...",
+      "precio": "44,90 €",
+      "url": "https://www.perfumeriaschic.com/p10629231-paco-rabanne-black-xs-for-her-potion-edt-80ml-tester.html",
+      "en_stock": false
+    },
     "10790559": {
       "nombre": "MICHAEL KORS EXTREME JOURNEY EDT...",
       "precio": "29,90 €",
@@ -7248,6 +7224,12 @@
       "nombre": "HISTOIRES DE PARFUMS 1740 EDP 120ML...",
       "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p10680498-histoires-de-parfums-1740-edp-120ml-tester.html",
+      "en_stock": false
+    },
+    "10660347": {
+      "nombre": "COURRÈGES SECONDE PEAU EDP 100ML...",
+      "precio": "49,90 €",
+      "url": "https://www.perfumeriaschic.com/p10660347-courreges-seconde-peau-edp-100ml-tester.html",
       "en_stock": false
     },
     "10510117": {
@@ -7442,6 +7424,12 @@
       "url": "https://www.perfumeriaschic.com/p3151196-balenciaga-edp-75ml-tester.html",
       "en_stock": false
     },
+    "10634300": {
+      "nombre": "POLICE TO BE BORN TO SHINE WOMAN EDP...",
+      "precio": "14,90 €",
+      "url": "https://www.perfumeriaschic.com/p10634300-police-to-be-born-to-shine-woman-edp-100ml-tester.html",
+      "en_stock": false
+    },
     "9988918": {
       "nombre": "RALPH LAUREN RALPH FRESH EDT 100ML...",
       "precio": "38,90 €",
@@ -7634,6 +7622,12 @@
       "url": "https://www.perfumeriaschic.com/p10679831-philipp-plein-no-limits-super-fresh-edt-90ml-tester.html",
       "en_stock": false
     },
+    "9155326": {
+      "nombre": "VAN CLEEF & ARPELS FIRST EDP 100ML...",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p9155326-van-cleef-arpels-collection-extraordinaire-first-edp-100ml-tester.html",
+      "en_stock": false
+    },
     "10913312": {
       "nombre": "MONTALE WOOD AND SPICE EDP 100ML...",
       "precio": "59,90 €",
@@ -7824,6 +7818,12 @@
       "nombre": "NARCISO RODRIGUEZ FOR HER FOREVER...",
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p10913159-narciso-rodriguez-for-her-forever-eau-de-parfum-100ml-sin-caja.html",
+      "en_stock": false
+    },
+    "9327836": {
+      "nombre": "​​FLORIS BERGAMOTTO DI POSITANO EAU...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p9327836-floris-bergamotto-di-positano-eau-de-parfum-100ml-tester.html",
       "en_stock": false
     },
     "10918263": {
@@ -8690,6 +8690,12 @@
       "url": "https://www.perfumeriaschic.com/p11413546-gritti-venetia-adele-eau-de-parfum-100ml-tester.html",
       "en_stock": false
     },
+    "3030043": {
+      "nombre": "JEAN PAUL GAULTIER CLASSIQUE EDT...",
+      "precio": "44,90 €",
+      "url": "https://www.perfumeriaschic.com/p3030043-jean-paul-gaultier-classique-edt-100ml-tester.html",
+      "en_stock": false
+    },
     "10196508": {
       "nombre": "TIZIANA TERENZI URSA (MAJOR) EXTRAIT...",
       "precio": "119,89 €",
@@ -8880,6 +8886,12 @@
       "nombre": "CARNER BARCELONA BESOS EDP 100ML...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p10884049-carner-barcelona-besos-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11476798": {
+      "nombre": "REPLICA MAISON MARGIELA LAZY SUNDAY...",
+      "precio": "72,90 €",
+      "url": "https://www.perfumeriaschic.com/p11476798-replica-maison-margiela-lazy-sunday-morning-eau-de-toilette-100ml-tester.html",
       "en_stock": false
     },
     "11380064": {
@@ -18637,6 +18649,7 @@
     "COACH THE FRAGANCE EAU DE PARFUM...",
     "COLLISTAR  MILANO CREMA ULTRA...",
     "COURRIEGUES C EDP 100ML",
+    "COURRÈGES SECONDE PEAU EDP 100ML...",
     "CREED AVENTUS EDP 100ML TESTER",
     "CREED AVENTUS FOR HER EDP 75ML TESTER",
     "CREED BOIS DU PORTUGAL EDP 100ML...",
@@ -19370,6 +19383,7 @@
     "ORMONDE JAYNE ORMONDE WOMAN PARFUM...",
     "ORTO PARISI RISVELIUM EAU DE PARFUM...",
     "PACO RABANNE AFTER CLUB EDP 125ML...",
+    "PACO RABANNE BLACK XS FOR HER POTION...",
     "PACO RABANNE BLACK XS FOR HIM EDT...",
     "PACO RABANNE FAME IN LOVE PARFUM...",
     "PACO RABANNE MILLION GOLD FOR HER...",
@@ -19398,6 +19412,7 @@
     "PARFUM D’EMPIRE SALUTE! EDP 100 ML...",
     "PARFUM D’EMPIRE UN BEL AMOUR D’ÉTÉ...",
     "PENHALIGON'S THE MANOEUVRES OF THE...",
+    "PENHALIGON'S VRA VRA VROOM EAU DE...",
     "PENHALIGON´S BLENHEIM BOUQUET EDT...",
     "PENHALIGON´S CONSTANTINOPLE EDP...",
     "PENHALIGON´S FORTUITOUS FINLEY EDP...",
@@ -19428,6 +19443,7 @@
     "PHILIPP PLEIN PLEIN FATALE SILK EAU...",
     "POLICE RICH GIRL FOR WOMAN EDP 100ML...",
     "POLICE TO BE ART TATOO MEN EDT 125ML...",
+    "POLICE TO BE BORN TO SHINE WOMAN EDP...",
     "POLICE TO BE EXOTIC JUNGLE MAN EDT...",
     "POLICE TO BE MR BEAT EDT 125ML TESTER",
     "POLO RALPH LAURENT RALP´S CLUB NEW...",
@@ -19473,6 +19489,7 @@
     "REPLICA MAISON MARGIELA CHASING...",
     "REPLICA MAISON MARGIELA FROM THE...",
     "REPLICA MAISON MARGIELA JAZZ CLUB...",
+    "REPLICA MAISON MARGIELA LAZY SUNDAY...",
     "REPLICA MAISON MARGIELA NEVER-ENDING...",
     "REPLICA MAISON MARGIELA ON A DATE...",
     "REPLICA MAISON MARGIELA SAILING DAY...",
@@ -19656,6 +19673,7 @@
     "VALENTINO DONNA BORN IN ROMA CORAL...",
     "VALENTINO DONNA BORN IN ROMA GREEN...",
     "VALENTINO DONNA BORN IN ROMA YELLOW...",
+    "VAN CLEEF & ARPELS FIRST EDP 100ML...",
     "VIKTOR & ROLF FLOWERBOMB BLOOM EDT...",
     "VIKTOR & ROLF FLOWERBOMB EDP 100ML...",
     "VIKTOR & ROLF FLOWERBOMB NECTAR EDP...",
@@ -19713,6 +19731,7 @@
     "​PHILIPP PLEIN NO LIMITS GOLD EDP...",
     "​PHILIPP PLEIN NO LIMITS PLATINUM...",
     "​PHILIPP PLEIN NO LIMITS SUPER FRESH...",
+    "​​FLORIS BERGAMOTTO DI POSITANO EAU...",
     "​​FLORIS SOULLE AMBAR EDT 100ML..."
   ]
 }
