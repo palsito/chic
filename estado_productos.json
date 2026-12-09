@@ -3282,7 +3282,7 @@
       "nombre": "YVES SAINT LAURENT Y MEN EDT 100ML...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p3521219-yves-saint-laurent-y-men-edt-100ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "8168974": {
       "nombre": "CHANEL CRISTALLE EDT 100ML TESTER",
@@ -3306,7 +3306,7 @@
       "nombre": "LOEWE 001 MAN EDT 100 ML TESTER",
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11826459-loewe-001-man-edt-100-ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "11826460": {
       "nombre": "BOSS BOTTLED ABSOLU PARFUM INTENSE...",
@@ -3318,13 +3318,13 @@
       "nombre": "PRADA LUNA ROSSA CARBON EDP 100 ML...",
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11826461-prada-luna-rossa-carbon-edp-100-ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "5844958": {
       "nombre": "LOEWE 001 MAN EDP 100ML TESTER",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p5844958-loewe-001-man-edp-100ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "7993230": {
       "nombre": "PACO RABANNE ONE MILLION PARFUM...",
