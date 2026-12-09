@@ -3230,6 +3230,78 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "7057092": {
+      "nombre": "PRADA INFUSION D´IRIS EDP 100ML...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p7057092-prada-infusion-diris-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11315386": {
+      "nombre": "HUGO BOSS THE SCENT ELIXIR FOR HIM...",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p11315386-hugo-boss-the-scent-elixir-for-him-parfum-intense-100ml-tester.html",
+      "en_stock": true
+    },
+    "3521219": {
+      "nombre": "YVES SAINT LAURENT Y MEN EDT 100ML...",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p3521219-yves-saint-laurent-y-men-edt-100ml-tester.html",
+      "en_stock": true
+    },
+    "8168974": {
+      "nombre": "CHANEL CRISTALLE EDT 100ML TESTER",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p8168974-chanel-cristaelle-edt-100ml.html",
+      "en_stock": true
+    },
+    "5339214": {
+      "nombre": "BVLGARI POUR HOMME EDT 100ML TESTER",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p5339214-bvlgari-pour-homme-edt-100ml-tester.html",
+      "en_stock": true
+    },
+    "11820405": {
+      "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11820405-burberry-goddess-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11826458": {
+      "nombre": "GUERLAIN AMBRE SAMAR EDP 100 ML...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p11826458-guerlain-ambre-samar-edp-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11826459": {
+      "nombre": "LOEWE 001 MAN EDT 100 ML TESTER",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11826459-loewe-001-man-edt-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11826460": {
+      "nombre": "BOSS BOTTLED ABSOLU PARFUM INTENSE...",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p11826460-boss-bottled-absolu-parfum-intense-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11826461": {
+      "nombre": "PRADA LUNA ROSSA CARBON EDP 100 ML...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11826461-prada-luna-rossa-carbon-edp-100-ml-tester.html",
+      "en_stock": true
+    },
+    "5844958": {
+      "nombre": "LOEWE 001 MAN EDP 100ML TESTER",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p5844958-loewe-001-man-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "7993230": {
+      "nombre": "PACO RABANNE ONE MILLION PARFUM...",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p7993230-paco-rabanne-one-million-parfum-200ml-tester.html",
+      "en_stock": true
+    },
     "11646708": {
       "nombre": "SIMONE ANDREOLI VICEBOMB 100ML TESTER",
       "precio": "85,41 €",
@@ -12812,12 +12884,6 @@
       "url": "https://www.perfumeriaschic.com/p11451157-ateliers-des-ors-pink-me-up-edp-100ml-tester.html",
       "en_stock": false
     },
-    "7057092": {
-      "nombre": "PRADA INFUSION D´IRIS EDP 100ML...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p7057092-prada-infusion-diris-edp-100ml-tester.html",
-      "en_stock": true
-    },
     "7315787": {
       "nombre": "ACQUA DI PARMA COLONIA INTENSA EDC...",
       "precio": "58,90 €",
@@ -13712,12 +13778,6 @@
       "url": "https://www.perfumeriaschic.com/p8900895-jean-paul-gaultier-scandal-pour-homme-edt-100ml-tester.html",
       "en_stock": false
     },
-    "11315386": {
-      "nombre": "HUGO BOSS THE SCENT ELIXIR FOR HIM...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p11315386-hugo-boss-the-scent-elixir-for-him-parfum-intense-100ml-tester.html",
-      "en_stock": false
-    },
     "4489258": {
       "nombre": "ZADIG & VOLTAIRE THIS IS HER EDP...",
       "precio": "42,90 €",
@@ -13958,12 +14018,6 @@
       "url": "https://www.perfumeriaschic.com/p11808057-yves-saint-laurent-lhomme-edp-100-ml-tester.html",
       "en_stock": false
     },
-    "3521219": {
-      "nombre": "YVES SAINT LAURENT Y MEN EDT 100ML...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p3521219-yves-saint-laurent-y-men-edt-100ml-tester.html",
-      "en_stock": true
-    },
     "11725014": {
       "nombre": "JEAN PAUL GAULTIER LA BELLE ROSEA...",
       "precio": "54,90 €",
@@ -14155,12 +14209,6 @@
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11816295-orto-parisi-risvelium-eau-de-parfum-50-ml-tester.html",
       "en_stock": false
-    },
-    "8168974": {
-      "nombre": "CHANEL CRISTALLE EDT 100ML TESTER",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p8168974-chanel-cristaelle-edt-100ml.html",
-      "en_stock": true
     },
     "11545195": {
       "nombre": "DONNA KARAN CASHMERE & VANILLA...",
@@ -14516,12 +14564,6 @@
       "url": "https://www.perfumeriaschic.com/p11311695-rochas-eau-de-rochas-orange-horizon-edt-100ml-tester.html",
       "en_stock": false
     },
-    "5339214": {
-      "nombre": "BVLGARI POUR HOMME EDT 100ML TESTER",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p5339214-bvlgari-pour-homme-edt-100ml-tester.html",
-      "en_stock": true
-    },
     "10938446": {
       "nombre": "ETAT LIBRE D´ORANGE UNE AMOURETTE...",
       "precio": "64,90 €",
@@ -14599,12 +14641,6 @@
       "precio": "98,85 €",
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
       "en_stock": false
-    },
-    "11820405": {
-      "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p11820405-burberry-goddess-parfum-100-ml-tester.html",
-      "en_stock": true
     },
     "11629627": {
       "nombre": "PERRIS MONTECARLO SHINING MOON EAU...",
@@ -18566,6 +18602,7 @@
     "BOND Nº 9´S ISLAND EDP 100ML TESTER",
     "BOND Nº9 CHELSEA NIGHTS EDP 100ML...",
     "BORTNIKOFF MOSS COLOGNE EAU DE...",
+    "BOSS BOTTLED ABSOLU PARFUM INTENSE...",
     "BOSS BOTTLED STRIKING LAVENDER EDP...",
     "BOTANICAE SHOMAL EAU DE PARFUM 100ML",
     "BOUCHERON POUR FEMME EAU DE PARFUM...",
@@ -18902,6 +18939,7 @@
     "GUCCI THE ALCHEMIST'S GARDEN...",
     "GUERLAIN ABSOLUS ALLEGORIA ROSE...",
     "GUERLAIN ABSOLUS ALLEGORIA SANTAL...",
+    "GUERLAIN AMBRE SAMAR EDP 100 ML...",
     "GUERLAIN AQUA ALLEGORIA  MANDARINE...",
     "GUERLAIN AQUA ALLEGORIA  VETIVER...",
     "GUERLAIN AQUA ALLEGORIA FLORA...",
@@ -19092,6 +19130,8 @@
     "LANCOME POEME EDP 100ML TESTER",
     "LANCOME RENERGIE YEUX H.C.F. TRIPLE...",
     "LANCÔME ABSOLUE HOT AS ROSE EAU DE...",
+    "LOEWE 001 MAN EDP 100ML TESTER",
+    "LOEWE 001 MAN EDT 100 ML TESTER",
     "LOEWE 7 EDT 100ML TESTER",
     "LOEWE 7 ELIXIR EDP 100ML TESTER",
     "LOEWE A MI AIRE EDT 100ML TESTER",
@@ -19433,6 +19473,7 @@
     "PACO RABANNE OLYMPEA SOLAR EDP 80ML...",
     "PACO RABANNE ONE MILLION BLACK EAU...",
     "PACO RABANNE ONE MILLION EDT 100ML...",
+    "PACO RABANNE ONE MILLION PARFUM...",
     "PACO RABANNE ONE MILLION ROYAL...",
     "PACO RABANNE POUR HOMME EDT 100ML...",
     "PACO RABANNE PURE XS FOR HER EAU DE...",
