@@ -4976,6 +4976,12 @@
       "url": "https://www.perfumeriaschic.com/p11616279-thierry-mugler-angel-stellar-edp-50ml.html",
       "en_stock": true
     },
+    "8420079": {
+      "nombre": "PRADA INFUSION D´AMANDE EDP 100ML...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p8420079-prada-infusion-damande-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "10553333": {
       "nombre": "JIMMY CHOO L´EAU EDT 90ML TESTER",
       "precio": "34,90 €",
@@ -5972,12 +5978,6 @@
       "url": "https://www.perfumeriaschic.com/p10513858-angel-schlesser-agua-de-vetiver-edt-pour-homme-100ml-tester.html",
       "en_stock": false
     },
-    "8876206": {
-      "nombre": "VAN CLEEF & ARPELS COLLECTION...",
-      "precio": "72,90 €",
-      "url": "https://www.perfumeriaschic.com/p8876206-van-cleef-arpels-collection-extraordinaire-bois-damande-edp-75ml-tester.html",
-      "en_stock": false
-    },
     "10200288": {
       "nombre": "TOUS TOUCH THE LUMINOUS GOLD EDT...",
       "precio": "28,90 €",
@@ -6114,12 +6114,6 @@
       "nombre": "HUGO BOSS THE SCENT FOR HER PRIVATE...",
       "precio": "32,90 €",
       "url": "https://www.perfumeriaschic.com/p6969194-hugo-boss-the-scent-for-her-private-accord-edp-100ml-tester.html",
-      "en_stock": false
-    },
-    "7457322": {
-      "nombre": "LOEWE 001 WOMAN EDT 100ML TESTER",
-      "precio": "44,90 €",
-      "url": "https://www.perfumeriaschic.com/p7457322-loewe-001-woman-edt-100ml-sin-caja.html",
       "en_stock": false
     },
     "10919669": {
@@ -12822,7 +12816,7 @@
       "nombre": "PRADA INFUSION D´IRIS EDP 100ML...",
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p7057092-prada-infusion-diris-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7315787": {
       "nombre": "ACQUA DI PARMA COLONIA INTENSA EDC...",
@@ -13968,7 +13962,7 @@
       "nombre": "YVES SAINT LAURENT Y MEN EDT 100ML...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p3521219-yves-saint-laurent-y-men-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11725014": {
       "nombre": "JEAN PAUL GAULTIER LA BELLE ROSEA...",
@@ -14166,7 +14160,7 @@
       "nombre": "CHANEL CRISTALLE EDT 100ML TESTER",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p8168974-chanel-cristaelle-edt-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11545195": {
       "nombre": "DONNA KARAN CASHMERE & VANILLA...",
@@ -14384,12 +14378,6 @@
       "url": "https://www.perfumeriaschic.com/p11379214-m-micallef-o-feminin-edp-100ml-sin-caja.html",
       "en_stock": false
     },
-    "8372096": {
-      "nombre": "YVES SAINT LAURENT Y EDP 100ML TESTER",
-      "precio": "46,90 €",
-      "url": "https://www.perfumeriaschic.com/p8372096-yves-saint-laurent-y-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "8367648": {
       "nombre": "PERRIS MONTE CARLO YLANG YLANG NOSY...",
       "precio": "89,90 €",
@@ -14532,7 +14520,7 @@
       "nombre": "BVLGARI POUR HOMME EDT 100ML TESTER",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p5339214-bvlgari-pour-homme-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10938446": {
       "nombre": "ETAT LIBRE D´ORANGE UNE AMOURETTE...",
@@ -14965,12 +14953,6 @@
       "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p10680464-histoires-de-parfums-7753-edp-120ml-tester.html",
       "en_stock": false
-    },
-    "7993230": {
-      "nombre": "PACO RABANNE ONE MILLION PARFUM...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p7993230-paco-rabanne-one-million-parfum-200ml-tester.html",
-      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
