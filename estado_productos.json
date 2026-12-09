@@ -1,11 +1,5 @@
 {
   "https://www.perfumeriaschic.com/c328441-ofertas-semanales.html": {
-    "11824436": {
-      "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
-      "precio": "72,85 €",
-      "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
-      "en_stock": false
-    },
     "11435167": {
       "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
       "precio": "58,57 €",
@@ -3380,12 +3374,6 @@
       "url": "https://www.perfumeriaschic.com/p8151444-mancera-vetiver-sensuel-edp-120ml.html",
       "en_stock": true
     },
-    "11824436": {
-      "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
-      "precio": "72,85 €",
-      "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
-      "en_stock": false
-    },
     "11479007": {
       "nombre": "NIKOS SCULPTURE PARFUM 100ML TESTER",
       "precio": "24,90 €",
@@ -6542,12 +6530,6 @@
       "url": "https://www.perfumeriaschic.com/p10697786-unique-luxury-chypre-toscano-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
     },
-    "11821449": {
-      "nombre": "REMINISCENCE MACARON D’AMOUR...",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p11821449-reminiscence-macaron-d%E2%80%99amour-dragee-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
     "11817695": {
       "nombre": "MONTBLANC EXPLORER EAU DE PARFUM 30...",
       "precio": "17,42 €",
@@ -9198,12 +9180,6 @@
       "nombre": "AMOUAGE MEANDER MAN EDP 100ML TESTER",
       "precio": "158,90 €",
       "url": "https://www.perfumeriaschic.com/p10939509-amouage-meander-man-edp-100ml-tester.html",
-      "en_stock": false
-    },
-    "7993230": {
-      "nombre": "PACO RABANNE ONE MILLION PARFUM...",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p7993230-paco-rabanne-one-million-parfum-200ml-tester.html",
       "en_stock": false
     },
     "11492393": {
@@ -14636,6 +14612,12 @@
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
       "en_stock": false
     },
+    "11820405": {
+      "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11820405-burberry-goddess-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
     "11629627": {
       "nombre": "PERRIS MONTECARLO SHINING MOON EAU...",
       "precio": "89,90 €",
@@ -14784,12 +14766,6 @@
       "nombre": "SISLEY L'EAU REVEE D´ISA EDT 100ML...",
       "precio": "54,80 €",
       "url": "https://www.perfumeriaschic.com/p10912292-sisley-leau-revee-disa-edt-100ml-tester.html",
-      "en_stock": false
-    },
-    "11821397": {
-      "nombre": "THE MERCHANT OF VENICE ETERNAL...",
-      "precio": "134,90 €",
-      "url": "https://www.perfumeriaschic.com/p11821397-the-merchant-of-venice-eternal-sunrise-edp-100-ml-tester.html",
       "en_stock": false
     },
     "11544557": {
@@ -14989,6 +14965,12 @@
       "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p10680464-histoires-de-parfums-7753-edp-120ml-tester.html",
       "en_stock": false
+    },
+    "7993230": {
+      "nombre": "PACO RABANNE ONE MILLION PARFUM...",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p7993230-paco-rabanne-one-million-parfum-200ml-tester.html",
+      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
@@ -18416,12 +18398,6 @@
       "nombre": "PERRIS MONTECARLO SHINING MOON EAU...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11629627-perris-montecarlo-shining-moon-eau-de-parfum-100ml-tester.html",
-      "en_stock": false
-    },
-    "11824436": {
-      "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
-      "precio": "72,85 €",
-      "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
       "en_stock": false
     },
     "11371034": {
