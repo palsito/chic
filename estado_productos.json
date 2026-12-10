@@ -3016,7 +3016,7 @@
       "nombre": "COLLISTAR MILANO CREMA RASSODANTE ...",
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p10893026-collistar-milano-crema-rassodante-intensive-firming-cream-plus-perfec-body-400ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11379214": {
       "nombre": "M. MICALLEF O FEMININ EDP 100ML...",
@@ -3226,6 +3226,18 @@
       "nombre": "BOUCHERON QUATRE POUR HOMME EDT 100ML",
       "precio": "27,97 €",
       "url": "https://www.perfumeriaschic.com/p11637590-boucheron-quatre-pour-homme-edt-100ml.html",
+      "en_stock": true
+    },
+    "11827079": {
+      "nombre": "EIGHT & BOB ANNICKE 6 EDP 30ML",
+      "precio": "19,84 €",
+      "url": "https://www.perfumeriaschic.com/p11827079-eight-bob-annicke-6-edp-30ml.html",
+      "en_stock": true
+    },
+    "11827083": {
+      "nombre": "EIGHT & BOB CHAMPS DE PROVENCE EDP...",
+      "precio": "23,20 €",
+      "url": "https://www.perfumeriaschic.com/p11827083-eight-bob-champs-de-provence-edp-30ml.html",
       "en_stock": true
     }
   },
@@ -14924,6 +14936,12 @@
       "url": "https://www.perfumeriaschic.com/p11827079-eight-bob-annicke-6-edp-30ml.html",
       "en_stock": true
     },
+    "11827083": {
+      "nombre": "EIGHT & BOB CHAMPS DE PROVENCE EDP...",
+      "precio": "23,20 €",
+      "url": "https://www.perfumeriaschic.com/p11827083-eight-bob-champs-de-provence-edp-30ml.html",
+      "en_stock": true
+    },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
       "precio": "22,97 €",
@@ -18745,6 +18763,7 @@
     "EIGHT & BOB ANNICKE 6 EDP 30ML",
     "EIGHT & BOB ANNICKE 6 EDP 30ML SIN...",
     "EIGHT & BOB CAP D´ANTIBES EDP 100ML...",
+    "EIGHT & BOB CHAMPS DE PROVENCE EDP...",
     "EIGHT & BOB EGYPT EAU DE PARFUM 30ML",
     "EIGHT & BOB EGYPT EDP 30ML TESTER",
     "EIGHT & BOB MEMOIRES DE MUSTIQUE EDP...",
