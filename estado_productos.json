@@ -2610,12 +2610,6 @@
       "url": "https://www.perfumeriaschic.com/p11421072-angel-schlesser-femme-naturelle-edt-100ml-tester.html",
       "en_stock": false
     },
-    "11739283": {
-      "nombre": "REPLICA MAISON MARGIELA FROM THE...",
-      "precio": "14,90 €",
-      "url": "https://www.perfumeriaschic.com/p11739283-replica-maison-margiela-from-the-garden-eau-de-toilette-10ml.html",
-      "en_stock": false
-    },
     "5402271": {
       "nombre": "DKNY BE DELICIOUS EDP 100ML SIN CAJA",
       "precio": "34,95 €",
@@ -11498,12 +11492,6 @@
       "url": "https://www.perfumeriaschic.com/p5678496-hermes-elixir-des-merveilles-edp-100ml-tester.html",
       "en_stock": false
     },
-    "11704528": {
-      "nombre": "PERRIS MONTE CARLO PATCHOULI NOSY BE...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p11704528-perris-monte-carlo-patchouli-nosy-be-limited-edition-edp-100ml-ylang-nosy-be-8ml.html",
-      "en_stock": false
-    },
     "11458474": {
       "nombre": "MORESQUE THE SECRET COLLECTION...",
       "precio": "78,90 €",
@@ -11587,6 +11575,12 @@
       "precio": "194,90 €",
       "url": "https://www.perfumeriaschic.com/p11692349-frederic-malle-musc-ravageur-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11692354": {
+      "nombre": "BYREDO ALTO ASTRAL EDP 100ML TESTER",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11692354-byredo-alto-astral-edp-100ml-tester.html",
+      "en_stock": true
     },
     "11606580": {
       "nombre": "MONTALE SWEET FLOWERS EDP 100ML...",
@@ -11934,12 +11928,6 @@
       "nombre": "ESCADA ESPECIALLY ELIXIR EDP INTENSE...",
       "precio": "34,90 €",
       "url": "https://www.perfumeriaschic.com/p1998164-escada-especially-elixir-edp-intense-50ml-tester.html",
-      "en_stock": false
-    },
-    "11739283": {
-      "nombre": "REPLICA MAISON MARGIELA FROM THE...",
-      "precio": "14,90 €",
-      "url": "https://www.perfumeriaschic.com/p11739283-replica-maison-margiela-from-the-garden-eau-de-toilette-10ml.html",
       "en_stock": false
     },
     "11744328": {
@@ -17194,6 +17182,12 @@
       "url": "https://www.perfumeriaschic.com/p11692349-frederic-malle-musc-ravageur-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11692354": {
+      "nombre": "BYREDO ALTO ASTRAL EDP 100ML TESTER",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11692354-byredo-alto-astral-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11413173": {
       "nombre": "ORMONDE JAYNE ORMONDE MAN PARFUM...",
       "precio": "138,90 €",
@@ -18591,6 +18585,7 @@
     "BVLGARI MAN IN BLACK PARFUM 100 ML...",
     "BVLGARI MAN RAIN ESSENCE EDP 100 ML...",
     "BVLGARI POUR HOMME EDT 100ML TESTER",
+    "BYREDO ALTO ASTRAL EDP 100ML TESTER",
     "BYREDO BAL D'AFRIQUE EAU DE PARFUM...",
     "BYREDO BIBLIOTEQUE EDP 100ML TESTER",
     "BYREDO BLANCHE EDP 100ML TESTER",
