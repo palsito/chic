@@ -98,7 +98,7 @@
     },
     "11507338": {
       "nombre": "OFFICINA DELLE ESSENZE  PURO LINO...",
-      "precio": "99,00 €",
+      "precio": "79,20 €",
       "url": "https://www.perfumeriaschic.com/p11507338-officina-delle-essenze-puro-lino-100ml-tester.html",
       "en_stock": true
     },
@@ -936,6 +936,12 @@
       "url": "https://www.perfumeriaschic.com/p11708241-hugo-boss-hugo-deep-red-edp-75ml.html",
       "en_stock": true
     },
+    "11759757": {
+      "nombre": "HUGO BOSS BOTTLED BEYOND PACK EDP...",
+      "precio": "59,90 €",
+      "url": "https://www.perfumeriaschic.com/p11759757-hugo-boss-bottled-beyond-pack-edp-100ml-edp-10ml-viaje-shower-gel-100ml.html",
+      "en_stock": true
+    },
     "3046447": {
       "nombre": "ESCADA JOYFUL MOMENTS EDP 50ML TESTER",
       "precio": "23,85 €",
@@ -1570,12 +1576,6 @@
       "nombre": "JESUS DEL POZO HALLOWEEN MAGIC EDT...",
       "precio": "15,90 €",
       "url": "https://www.perfumeriaschic.com/p10553391-jesus-del-pozo-halloween-magic-edt-100ml-tester.html",
-      "en_stock": false
-    },
-    "10919705": {
-      "nombre": "GUERLAIN AQUA ALLEGORIA ROSA ROSSA...",
-      "precio": "53,52 €",
-      "url": "https://www.perfumeriaschic.com/p10919705-guerlain-aqua-allegoria-rosa-rossa-forte-edp-75ml.html",
       "en_stock": false
     },
     "10235188": {
@@ -2406,12 +2406,6 @@
       "url": "https://www.perfumeriaschic.com/p11458275-jo-malone-peony-blush-suede-cologne-30ml-sin-caja.html",
       "en_stock": false
     },
-    "11539611": {
-      "nombre": "HERMES TUTTI TWILLY EAU DE PARFUM...",
-      "precio": "58,14 €",
-      "url": "https://www.perfumeriaschic.com/p11539611-hermes-tutti-twilly-eau-de-parfum-85ml.html",
-      "en_stock": false
-    },
     "10954016": {
       "nombre": "PALOMA PICASSO MINOTAURE POUR HOMME...",
       "precio": "15,94 €",
@@ -2428,12 +2422,6 @@
       "nombre": "ROCHAS MADAME EAU DE TOILETTE 100ML",
       "precio": "26,88 €",
       "url": "https://www.perfumeriaschic.com/p11726256-rochas-madame-eau-de-toilette-100ml.html",
-      "en_stock": false
-    },
-    "11739302": {
-      "nombre": "REPLICA MAISON MARGIELA UP AT DAWN...",
-      "precio": "14,90 €",
-      "url": "https://www.perfumeriaschic.com/p11739302-replica-maison-margiela-up-at-dawn-eau-de-toilette-10ml.html",
       "en_stock": false
     },
     "11740413": {
@@ -2998,7 +2986,7 @@
       "nombre": "NISHANE HACIVAT EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11387253-nishane-hacivat-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11398006": {
       "nombre": "ETAT LIBRE D´ORANGE HERMANN A MES...",
@@ -3056,9 +3044,9 @@
     },
     "11738274": {
       "nombre": "HUGO BOSS BOTTLED PACK EDT 100ML+...",
-      "precio": "46,55 €",
+      "precio": "48,94 €",
       "url": "https://www.perfumeriaschic.com/p11738274-hugo-boss-bottled-pack-edt-100ml-edt-10ml-viaje-shower-gel-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11643697": {
       "nombre": "MANCERA CHERRY CHERRY EDP 120ML",
@@ -3224,12 +3212,6 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
-    "11826785": {
-      "nombre": "PENHALIGON'S VRA VRA VROOM EAU DE...",
-      "precio": "124,90 €",
-      "url": "https://www.perfumeriaschic.com/p11826785-penhaligons-vra-vra-vroom-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
     "11826786": {
       "nombre": "SIMONE ANDREOLI OUD SCANDALOUS...",
       "precio": "94,90 €",
@@ -7736,6 +7718,12 @@
       "url": "https://www.perfumeriaschic.com/p10936992-chopard-love-edp-100ml-tester.html",
       "en_stock": false
     },
+    "10200273": {
+      "nombre": "TOUS GEMS PARTY EDT 90ML TESTER",
+      "precio": "28,90 €",
+      "url": "https://www.perfumeriaschic.com/p10200273-tous-gems-party-edt-90ml-tester.html",
+      "en_stock": false
+    },
     "10918249": {
       "nombre": "THE DIFFERENT COMPANY SUBLIME...",
       "precio": "99,90 €",
@@ -11600,12 +11588,6 @@
       "url": "https://www.perfumeriaschic.com/p11738470-chloe-le-parfum-100ml-tester.html",
       "en_stock": false
     },
-    "11739302": {
-      "nombre": "REPLICA MAISON MARGIELA UP AT DAWN...",
-      "precio": "14,90 €",
-      "url": "https://www.perfumeriaschic.com/p11739302-replica-maison-margiela-up-at-dawn-eau-de-toilette-10ml.html",
-      "en_stock": false
-    },
     "11740413": {
       "nombre": "REPLICA MAISON MARGIELA ON A DATE...",
       "precio": "72,98 €",
@@ -14724,7 +14706,7 @@
       "nombre": "NISHANE HACIVAT EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11387253-nishane-hacivat-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11477494": {
       "nombre": "JIMMY CHOO MAN EXTREME  EAU DE...",
@@ -14736,7 +14718,7 @@
       "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
       "precio": "59,40 €",
       "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10912292": {
       "nombre": "SISLEY L'EAU REVEE D´ISA EDT 100ML...",
@@ -15432,7 +15414,7 @@
     },
     "11507338": {
       "nombre": "OFFICINA DELLE ESSENZE  PURO LINO...",
-      "precio": "99,00 €",
+      "precio": "79,20 €",
       "url": "https://www.perfumeriaschic.com/p11507338-officina-delle-essenze-puro-lino-100ml-tester.html",
       "en_stock": true
     },
@@ -18266,7 +18248,7 @@
       "nombre": "NISHANE HACIVAT EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11387253-nishane-hacivat-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11683690": {
       "nombre": "NISHANE HUNDRED SILENT WAYS EXTRAIT...",
@@ -18314,7 +18296,7 @@
       "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
       "precio": "59,40 €",
       "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11814250": {
       "nombre": "DANIEL JOSIER STUPID SUGAR DADDY...",
@@ -19633,6 +19615,7 @@
     "TOMMY HILFIGER TOMMY NOW EDT 100ML...",
     "TOMMY POOLSIDE EDITION MEN 100 ML...",
     "TOUS 1920 THE ORIGIN EDP 100ML TESTER",
+    "TOUS GEMS PARTY EDT 90ML TESTER",
     "TOUS KAOS RED EDP 100ML TESTER",
     "TOUS KIDS BEAR EDT 100ML TESTER",
     "TOUS LOVEME EAU DE PARFUM 90ML TESTER",
