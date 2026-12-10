@@ -1578,6 +1578,12 @@
       "url": "https://www.perfumeriaschic.com/p10553391-jesus-del-pozo-halloween-magic-edt-100ml-tester.html",
       "en_stock": false
     },
+    "10892936": {
+      "nombre": "CLARINS NUTRI-LUMIÉRE JOUR CREMA DE...",
+      "precio": "39,96 €",
+      "url": "https://www.perfumeriaschic.com/p10892936-clarins-nutri-lumiere-jour-crema-de-dia-50ml-tester.html",
+      "en_stock": false
+    },
     "10235188": {
       "nombre": "ROBERTO CAVALLI SUPREME SANDAL EDP...",
       "precio": "84,92 €",
@@ -1606,6 +1612,12 @@
       "nombre": "BEAUFORT LONDON IRON DUKE EDP 50ML...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p10771759-beaufort-london-iron-duke-edp-50ml.html",
+      "en_stock": false
+    },
+    "10893544": {
+      "nombre": "COLLISTAR  MILANO CREMA ENERGETICA...",
+      "precio": "24,95 €",
+      "url": "https://www.perfumeriaschic.com/p10893544-collistar-milano-crema-energetica-anti-edad-50ml-tester-sin-caja.html",
       "en_stock": false
     },
     "11225830": {
@@ -3136,7 +3148,7 @@
       "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
       "precio": "59,40 €",
       "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11094420": {
       "nombre": "MANCERA COSMIC PEPPER EDP 120ML",
@@ -18625,10 +18637,12 @@
     "CHLOE ROSE NATURELLE EDP INTENSE...",
     "CHLOE ROSE TANGERINE EDT 75ML TESTER",
     "CLARINS AROMA EAU DYNAMISANTE LECHE...",
+    "CLARINS NUTRI-LUMIÉRE JOUR CREMA DE...",
     "COACH DREAMS EAU DE PARFUM 90ML...",
     "COACH DREAMS MOONLIGHT EAU DE PARFUM...",
     "COACH FOR MEN EAU DE TOILETTE 100ML...",
     "COACH THE FRAGANCE EAU DE PARFUM...",
+    "COLLISTAR  MILANO CREMA ENERGETICA...",
     "COLLISTAR  MILANO CREMA ULTRA...",
     "COURRIEGUES C EDP 100ML",
     "COURRÈGES SECONDE PEAU EDP 100ML...",
