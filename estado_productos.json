@@ -1,5 +1,11 @@
 {
   "https://www.perfumeriaschic.com/c328441-ofertas-semanales.html": {
+    "8231057": {
+      "nombre": "ISSEY MIYAKE FUSION D´ISSEY EDT...",
+      "precio": "29,96 €",
+      "url": "https://www.perfumeriaschic.com/p8231057-issey-miyake-fusion-de-issey-edt-100ml-tester.html",
+      "en_stock": true
+    },
     "11435167": {
       "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
       "precio": "58,57 €",
@@ -40,6 +46,18 @@
       "nombre": "DAVIDOFF COOL WATER MEN REBORN EDT...",
       "precio": "22,41 €",
       "url": "https://www.perfumeriaschic.com/p11244386-davidoff-cool-water-men-reborn-edt-100ml-tester.html",
+      "en_stock": true
+    },
+    "11399025": {
+      "nombre": "STARCK PARIS PEAU DE PIERRE EDT 90ML...",
+      "precio": "28,88 €",
+      "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
+      "en_stock": true
+    },
+    "9680643": {
+      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
+      "precio": "59,95 €",
+      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
       "en_stock": true
     },
     "9681989": {
@@ -898,7 +916,7 @@
       "nombre": "SIMONE ANDREOLI CRIMINAL LIPSTICK...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11737652-simone-andreoli-criminal-lipstick-parfum-nectar-50ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "11760364": {
       "nombre": "SIMONE ANDREOLI APRICOT INNOCENCE...",
@@ -2538,12 +2556,6 @@
       "url": "https://www.perfumeriaschic.com/p11624736-lancome-absolue-the-serum-concentrado-intensivo-antiedad-30ml-tester.html",
       "en_stock": false
     },
-    "8231057": {
-      "nombre": "ISSEY MIYAKE FUSION D´ISSEY EDT...",
-      "precio": "29,96 €",
-      "url": "https://www.perfumeriaschic.com/p8231057-issey-miyake-fusion-de-issey-edt-100ml-tester.html",
-      "en_stock": true
-    },
     "11648829": {
       "nombre": "BOTANICAE SHOMAL EAU DE PARFUM 100ML",
       "precio": "54,95 €",
@@ -3132,12 +3144,6 @@
       "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
       "en_stock": false
     },
-    "11399025": {
-      "nombre": "STARCK PARIS PEAU DE PIERRE EDT 90ML...",
-      "precio": "28,88 €",
-      "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
-      "en_stock": true
-    },
     "11094420": {
       "nombre": "MANCERA COSMIC PEPPER EDP 120ML",
       "precio": "84,94 €",
@@ -3161,12 +3167,6 @@
       "precio": "29,67 €",
       "url": "https://www.perfumeriaschic.com/p1998160-escada-especially-edp-75ml-tester.html",
       "en_stock": false
-    },
-    "9680643": {
-      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
-      "precio": "59,95 €",
-      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
-      "en_stock": true
     },
     "1998020": {
       "nombre": "DAVIDOFF COOL WATER EDT 125ML TESTER",
@@ -3254,6 +3254,12 @@
       "url": "https://www.perfumeriaschic.com/p11631371-4711-acqua-colonia-intense-refreshing-lagoons-of-laos-eau-de-cologne-170ml-tester.html",
       "en_stock": true
     },
+    "10266964": {
+      "nombre": "JIMMY CHOO I WANT CHOO FOREVER EDP...",
+      "precio": "44,90 €",
+      "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
+      "en_stock": true
+    },
     "11631373": {
       "nombre": "4711 ACQUA COLONIA INTENSE PURE...",
       "precio": "19,90 €",
@@ -3266,10 +3272,46 @@
       "url": "https://www.perfumeriaschic.com/p11631383-4711-acqua-colonia-intense-lychee-white-mint-eau-de-cologne-170ml-tester.html",
       "en_stock": true
     },
+    "9680643": {
+      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
+      "precio": "59,95 €",
+      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
+      "en_stock": true
+    },
+    "7355413": {
+      "nombre": "RALPH LAUREN POLO BLUE GOLD BLEND...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p7355413-ralph-laurent-polo-blue-gold-blend-edp-125ml-tester.html",
+      "en_stock": true
+    },
+    "7707313": {
+      "nombre": "ACQUA DI PARMA COLONIA ESSENZA EDC...",
+      "precio": "59,90 €",
+      "url": "https://www.perfumeriaschic.com/p7707313-acqua-di-parma-colonia-essenza-edc-100ml-sin-caja.html",
+      "en_stock": false
+    },
+    "8321448": {
+      "nombre": "CALVIN KLEIN ETERNITY MEN EAU DE...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p8321448-calvin-klein-eternity-men-eau-de-parfum-100ml.html",
+      "en_stock": true
+    },
+    "11795148": {
+      "nombre": "MUGLER ANGEL EAU DE PARFUM 100 ML...",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11795148-mugler-angel-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
     "11820405": {
       "nombre": "BURBERRY GODDESS PARFUM 100 ML TESTER",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11820405-burberry-goddess-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11399025": {
+      "nombre": "STARCK PARIS PEAU DE PIERRE EDT 90ML...",
+      "precio": "28,88 €",
+      "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
       "en_stock": true
     },
     "11646708": {
@@ -3354,12 +3396,6 @@
       "nombre": "LOLITA LEMPICKA POUR HOMME EDT 100ML...",
       "precio": "24,90 €",
       "url": "https://www.perfumeriaschic.com/p11467863-lolita-lempicka-pour-homme-edt-100ml-tester.html",
-      "en_stock": true
-    },
-    "10266964": {
-      "nombre": "JIMMY CHOO I WANT CHOO FOREVER EDP...",
-      "precio": "44,90 €",
-      "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
       "en_stock": true
     },
     "5821926": {
@@ -3900,7 +3936,7 @@
       "nombre": "SIMONE ANDREOLI CRIMINAL LIPSTICK...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11737652-simone-andreoli-criminal-lipstick-parfum-nectar-50ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "11406426": {
       "nombre": "MANCERA INDIAN DREAM EDP 120ML TESTER",
@@ -14696,12 +14732,6 @@
       "url": "https://www.perfumeriaschic.com/p11477494-jimmy-choo-man-extreme-eau-de-parfum-100ml-tester.html",
       "en_stock": false
     },
-    "11399025": {
-      "nombre": "STARCK PARIS PEAU DE PIERRE EDT 90ML...",
-      "precio": "28,88 €",
-      "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
-      "en_stock": true
-    },
     "10119806": {
       "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
       "precio": "59,40 €",
@@ -14718,12 +14748,6 @@
       "nombre": "NIKOS SCULPTURE EAU DE TOILETTE...",
       "precio": "11,90 €",
       "url": "https://www.perfumeriaschic.com/p11544557-nikos-sculpture-eau-de-toilette-100ml-tester.html",
-      "en_stock": false
-    },
-    "7355413": {
-      "nombre": "RALPH LAUREN POLO BLUE GOLD BLEND...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p7355413-ralph-laurent-polo-blue-gold-blend-edp-125ml-tester.html",
       "en_stock": false
     },
     "11781229": {
@@ -14810,12 +14834,6 @@
       "url": "https://www.perfumeriaschic.com/p8764541-escada-flor-de-sol-edt-30ml-tester.html",
       "en_stock": false
     },
-    "9680643": {
-      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
-      "precio": "59,95 €",
-      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
-      "en_stock": true
-    },
     "11094420": {
       "nombre": "MANCERA COSMIC PEPPER EDP 120ML",
       "precio": "84,94 €",
@@ -14832,12 +14850,6 @@
       "nombre": "DUSITA LE SILLAGE BLANC EAU DE...",
       "precio": "109,90 €",
       "url": "https://www.perfumeriaschic.com/p10958068-dusita-le-sillage-blanc-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
-    },
-    "7707313": {
-      "nombre": "ACQUA DI PARMA COLONIA ESSENZA EDC...",
-      "precio": "59,90 €",
-      "url": "https://www.perfumeriaschic.com/p7707313-acqua-di-parma-colonia-essenza-edc-100ml-sin-caja.html",
       "en_stock": false
     },
     "11544153": {
@@ -14870,12 +14882,6 @@
       "url": "https://www.perfumeriaschic.com/p11794656-brioni-eau-de-parfum-essentiel-100-ml.html",
       "en_stock": false
     },
-    "11795148": {
-      "nombre": "MUGLER ANGEL EAU DE PARFUM 100 ML...",
-      "precio": "58,90 €",
-      "url": "https://www.perfumeriaschic.com/p11795148-mugler-angel-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
     "1998020": {
       "nombre": "DAVIDOFF COOL WATER EDT 125ML TESTER",
       "precio": "16,90 €",
@@ -14886,12 +14892,6 @@
       "nombre": "RALPH LAUREN POLO BLACK EDT 125ML...",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p2781277-ralph-lauren-polo-black-edt-125ml-tester.html",
-      "en_stock": false
-    },
-    "8321448": {
-      "nombre": "CALVIN KLEIN ETERNITY MEN EAU DE...",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p8321448-calvin-klein-eternity-men-eau-de-parfum-100ml.html",
       "en_stock": false
     },
     "11637590": {
