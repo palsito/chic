@@ -3094,7 +3094,7 @@
       "nombre": "TOUS LOVEME EAU DE PARFUM 90ML TESTER",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p10935514-tous-loveme-eau-de-parfum-90ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11762585": {
       "nombre": "ARISTOCRAZY LAPIS LAZULI EDP 100ML...",
@@ -3196,7 +3196,7 @@
       "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
       "precio": "17,91 €",
       "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11440614": {
       "nombre": "TOUS ELECTROTOUCH EAU DE PARFUM...",
@@ -3220,7 +3220,7 @@
       "nombre": "BOUCHERON QUATRE POUR HOMME EDT 100ML",
       "precio": "27,97 €",
       "url": "https://www.perfumeriaschic.com/p11637590-boucheron-quatre-pour-homme-edt-100ml.html",
-      "en_stock": false
+      "en_stock": true
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -14910,7 +14910,7 @@
       "nombre": "BOUCHERON QUATRE POUR HOMME EDT 100ML",
       "precio": "27,97 €",
       "url": "https://www.perfumeriaschic.com/p11637590-boucheron-quatre-pour-homme-edt-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11637575": {
       "nombre": "DIESEL FUEL FOR LIFE POUR HOMME EDT...",
