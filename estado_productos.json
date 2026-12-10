@@ -3221,12 +3221,6 @@
       "precio": "27,97 €",
       "url": "https://www.perfumeriaschic.com/p11637590-boucheron-quatre-pour-homme-edt-100ml.html",
       "en_stock": true
-    },
-    "11827079": {
-      "nombre": "EIGHT & BOB ANNICKE 6 EDP 30ML",
-      "precio": "19,84 €",
-      "url": "https://www.perfumeriaschic.com/p11827079-eight-bob-annicke-6-edp-30ml.html",
-      "en_stock": false
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -13484,6 +13478,18 @@
       "url": "https://www.perfumeriaschic.com/p11244377-tom-ford-noir-exreme-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11672010": {
+      "nombre": "BYREDO BLANCHE EDP 100ML TESTER",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11672010-byredo-blanche-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11692353": {
+      "nombre": "BYREDO BIBLIOTEQUE EDP 100ML TESTER",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11692353-byredo-biblioteque-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11781227": {
       "nombre": "GIARDINI DI TOSCANA VERDE RESPIRO...",
       "precio": "84,90 €",
@@ -14922,12 +14928,6 @@
       "nombre": "HISTOIRES DE PARFUMS 7753 EDP 120ML...",
       "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p10680464-histoires-de-parfums-7753-edp-120ml-tester.html",
-      "en_stock": false
-    },
-    "11827079": {
-      "nombre": "EIGHT & BOB ANNICKE 6 EDP 30ML",
-      "precio": "19,84 €",
-      "url": "https://www.perfumeriaschic.com/p11827079-eight-bob-annicke-6-edp-30ml.html",
       "en_stock": false
     },
     "6854886": {
@@ -17686,6 +17686,12 @@
       "url": "https://www.perfumeriaschic.com/p11650244-masque-milano-white-whale-edp-35ml-tester.html",
       "en_stock": false
     },
+    "11692353": {
+      "nombre": "BYREDO BIBLIOTEQUE EDP 100ML TESTER",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11692353-byredo-biblioteque-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11384385": {
       "nombre": "MANCERA FRENCH RIVIERA EDP 120ML...",
       "precio": "84,90 €",
@@ -18015,6 +18021,12 @@
       "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p11777014-miller-harris-hydra-figue-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11672010": {
+      "nombre": "BYREDO BLANCHE EDP 100ML TESTER",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11672010-byredo-blanche-edp-100ml-tester.html",
+      "en_stock": true
     },
     "11514288": {
       "nombre": "HFC OR NOIR EAU DE PARFUM 75ML SIN...",
