@@ -3215,6 +3215,12 @@
       "precio": "27,97 €",
       "url": "https://www.perfumeriaschic.com/p11637590-boucheron-quatre-pour-homme-edt-100ml.html",
       "en_stock": true
+    },
+    "11827071": {
+      "nombre": "SHISEIDO VITAL PERFECTION...",
+      "precio": "49,90 €",
+      "url": "https://www.perfumeriaschic.com/p11827071-shiseido-vital-perfection-concentrated-supreme-cream-50ml-tester.html",
+      "en_stock": true
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -3253,18 +3259,6 @@
       "precio": "184,90 €",
       "url": "https://www.perfumeriaschic.com/p11827200-matiere-premiere-santal-austral-extrait-de-parfum-100-ml-tester.html",
       "en_stock": true
-    },
-    "11827201": {
-      "nombre": "MATIERE PREMIERE VANILLA POWDER...",
-      "precio": "184,90 €",
-      "url": "https://www.perfumeriaschic.com/p11827201-matiere-premiere-vanilla-powder-extrait-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
-    "11827202": {
-      "nombre": "MATIERE PREMIERE FALCON LEATHER...",
-      "precio": "184,90 €",
-      "url": "https://www.perfumeriaschic.com/p11827202-matiere-premiere-falcon-leather-extrait-de-parfum-100-ml-tester.html",
-      "en_stock": false
     },
     "11827203": {
       "nombre": "MATIERE PREMIERE CRYSTAL SAFFRON...",
@@ -19597,6 +19591,7 @@
     "SERGE LUTENS PAROLE D'EAU EDP 100ML...",
     "SHISEIDO GINZA EDP INTENSE 90ML...",
     "SHISEIDO GINZA MURASAKI EDP 90ML...",
+    "SHISEIDO VITAL PERFECTION...",
     "SHISEIDO ZEN ESSENCE EDP 100ML TESTER",
     "SIMONE ANDREOLI APRICOT INNOCENCE...",
     "SIMONE ANDREOLI CRIMINAL LIPSTICK...",
