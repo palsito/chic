@@ -10,7 +10,7 @@
       "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
       "precio": "72,85 €",
       "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11435167": {
       "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
@@ -394,7 +394,7 @@
       "nombre": "NISHANE TUBEROZA EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11683691-nishane-tuberoza-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "8150280": {
       "nombre": "MANCERA FEMINITY EDP 120ML",
@@ -2980,7 +2980,7 @@
       "nombre": "NISHANE HUNDRED SILENT WAYS EXTRAIT...",
       "precio": "98,92 €",
       "url": "https://www.perfumeriaschic.com/p11683690-nishane-hundred-silent-ways-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10780088": {
       "nombre": "XERJOFF DON EDP 100ML TESTER",
@@ -3510,7 +3510,7 @@
       "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
       "precio": "72,85 €",
       "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11479007": {
       "nombre": "NIKOS SCULPTURE PARFUM 100ML TESTER",
@@ -3840,7 +3840,7 @@
       "nombre": "NISHANE TUBEROZA EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11683691-nishane-tuberoza-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11406882": {
       "nombre": "NISHANE EGE / ΑΙΓΑΙΟ EXTRAIT DE...",
@@ -14478,7 +14478,7 @@
       "nombre": "NISHANE HUNDRED SILENT WAYS EXTRAIT...",
       "precio": "98,92 €",
       "url": "https://www.perfumeriaschic.com/p11683690-nishane-hundred-silent-ways-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7803849": {
       "nombre": "ACQUA DI PARMA BLU MEDITERRANEO FICO...",
@@ -15278,7 +15278,7 @@
       "nombre": "NISHANE TUBEROZA EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11683691-nishane-tuberoza-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11611642": {
       "nombre": "TIZIANA TERENZI KIRKE OVERDOSE...",
@@ -18266,13 +18266,13 @@
       "nombre": "NISHANE HACIVAT EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11387253-nishane-hacivat-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11683690": {
       "nombre": "NISHANE HUNDRED SILENT WAYS EXTRAIT...",
       "precio": "98,92 €",
       "url": "https://www.perfumeriaschic.com/p11683690-nishane-hundred-silent-ways-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11711337": {
       "nombre": "BOND Nº 9 BLEECKER STREET EDP 100ML...",
@@ -18344,7 +18344,7 @@
       "nombre": "MANCERA FRENCH RIVIERA EAU DE PARFUM...",
       "precio": "72,85 €",
       "url": "https://www.perfumeriaschic.com/p11824436-mancera-french-riviera-eau-de-parfum-120-ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11371034": {
       "nombre": "MANCERA AMORE CAFFE EDP 120ML",
