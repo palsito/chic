@@ -3054,12 +3054,6 @@
       "url": "https://www.perfumeriaschic.com/p11526369-dusita-anamcara-eau-de-parfum-50ml-tester.html",
       "en_stock": false
     },
-    "11738274": {
-      "nombre": "HUGO BOSS BOTTLED PACK EDT 100ML+...",
-      "precio": "48,94 €",
-      "url": "https://www.perfumeriaschic.com/p11738274-hugo-boss-bottled-pack-edt-100ml-edt-10ml-viaje-shower-gel-100ml.html",
-      "en_stock": true
-    },
     "11643697": {
       "nombre": "MANCERA CHERRY CHERRY EDP 120ML",
       "precio": "78,91 €",
@@ -8526,7 +8520,7 @@
       "nombre": "TOM FORD FUCKING FABULOUS EAU DE...",
       "precio": "149,90 €",
       "url": "https://www.perfumeriaschic.com/p11244396-tom-ford-fuking-fabulous-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7706421": {
       "nombre": "CAROLINA HERRERA FOR MEN EDT 100ML...",
@@ -16712,7 +16706,7 @@
       "nombre": "TOM FORD FUCKING FABULOUS EAU DE...",
       "precio": "149,90 €",
       "url": "https://www.perfumeriaschic.com/p11244396-tom-ford-fuking-fabulous-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "9000633": {
       "nombre": "TOM FORD BLACK ORCHID EDP 50ML TESTER",
