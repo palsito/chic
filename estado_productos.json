@@ -3230,6 +3230,12 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "11379213": {
+      "nombre": "CHABAUD LAIT DE VANILLE EDT 100ML...",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11379213-chabaud-lait-de-vanille-edt-100ml-sin-caja.html",
+      "en_stock": true
+    },
     "11390018": {
       "nombre": "FREDERIC MALLE BIGARADE CONCENTREE...",
       "precio": "182,90 €",
@@ -3482,6 +3488,12 @@
       "url": "https://www.perfumeriaschic.com/p10690296-eight-bob-annicke-3-edp-30ml-tester.html",
       "en_stock": true
     },
+    "7664196": {
+      "nombre": "ANNICK GOUTAL TENUE DE SOIREE EDP...",
+      "precio": "79,90 €",
+      "url": "https://www.perfumeriaschic.com/p7664196-annick-goutal-tenue-de-soiree-edp-100ml-sin-caja.html",
+      "en_stock": true
+    },
     "11819277": {
       "nombre": "NOBILE 1942 CAFE CHANTANT EDP 75 ML...",
       "precio": "58,90 €",
@@ -3498,6 +3510,12 @@
       "nombre": "MILLER HARRIS FEUILLES DE TABAC EDP...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11458475-miller-harris-feuilles-de-tabac-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "7026445": {
+      "nombre": "ADOLFO DOMINGUEZ AGUA FRESCA DE...",
+      "precio": "18,90 €",
+      "url": "https://www.perfumeriaschic.com/p7026445-adolfo-dominguez-agua-fresca-de-rosas-blancas-edt-120ml-tester.html",
       "en_stock": true
     },
     "10636009": {
@@ -4604,22 +4622,10 @@
       "url": "https://www.perfumeriaschic.com/p2633352-givenchy-dahlia-divin-edp-75ml-tester.html",
       "en_stock": true
     },
-    "7863878": {
-      "nombre": "ANNICK GOUTAL PETIT CHERIE EDT 100ML...",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p7863878-annick-goutal-petit-cherie-edt-100ml-sin-caja.html",
-      "en_stock": false
-    },
     "11475849": {
       "nombre": "BOND No.9 NY SO NEW YORK EDP 100ML...",
       "precio": "138,90 €",
       "url": "https://www.perfumeriaschic.com/p11475849-bond-no-9-ny-so-new-york-edp-100ml-tester.html",
-      "en_stock": true
-    },
-    "7664196": {
-      "nombre": "ANNICK GOUTAL TENUE DE SOIREE EDP...",
-      "precio": "79,90 €",
-      "url": "https://www.perfumeriaschic.com/p7664196-annick-goutal-tenue-de-soiree-edp-100ml-sin-caja.html",
       "en_stock": true
     },
     "10265437": {
@@ -4662,12 +4668,6 @@
       "nombre": "BOND No.9 LIBERTY ISLAND EDP 50ML",
       "precio": "104,90 €",
       "url": "https://www.perfumeriaschic.com/p11756076-bond-no-9-liberty-island-edp-50ml.html",
-      "en_stock": true
-    },
-    "7026445": {
-      "nombre": "ADOLFO DOMINGUEZ AGUA FRESCA DE...",
-      "precio": "18,90 €",
-      "url": "https://www.perfumeriaschic.com/p7026445-adolfo-dominguez-agua-fresca-de-rosas-blancas-edt-120ml-tester.html",
       "en_stock": true
     },
     "11424221": {
@@ -5048,12 +5048,6 @@
       "url": "https://www.perfumeriaschic.com/p11500513-ralph-laurent-big-pony-woman-n2-edt-50ml-tester.html",
       "en_stock": true
     },
-    "11647093": {
-      "nombre": "CALVIN KLEIN CK DEFY EDP 100ML TESTER",
-      "precio": "28,90 €",
-      "url": "https://www.perfumeriaschic.com/p11647093-calvin-klein-ck-defy-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "4814140": {
       "nombre": "LACOSTE TOUCH OF PINK EDT 90ML TESTER",
       "precio": "29,67 €",
@@ -5090,12 +5084,6 @@
       "url": "https://www.perfumeriaschic.com/p11608897-rochas-audace-eau-de-parfum-90ml-tester.html",
       "en_stock": true
     },
-    "5402627": {
-      "nombre": "JUICY COUTURE VIVA LA JUICY GOLD...",
-      "precio": "34,23 €",
-      "url": "https://www.perfumeriaschic.com/p5402627-juicy-couture-viva-la-juicy-gold-couture-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "11522218": {
       "nombre": "3INA THE NO-RULES STICK 3 EN 1 TONO...",
       "precio": "8,90 €",
@@ -5113,12 +5101,6 @@
       "precio": "46,95 €",
       "url": "https://www.perfumeriaschic.com/p11616279-thierry-mugler-angel-stellar-edp-50ml.html",
       "en_stock": true
-    },
-    "8420079": {
-      "nombre": "PRADA INFUSION D´AMANDE EDP 100ML...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p8420079-prada-infusion-damande-edp-100ml-tester.html",
-      "en_stock": false
     },
     "10553333": {
       "nombre": "JIMMY CHOO L´EAU EDT 90ML TESTER",
@@ -5438,12 +5420,6 @@
       "url": "https://www.perfumeriaschic.com/p11544577-kenzo-flower-cherry-poppy-edp-50ml-tester.html",
       "en_stock": true
     },
-    "11379213": {
-      "nombre": "CHABAUD LAIT DE VANILLE EDT 100ML...",
-      "precio": "58,90 €",
-      "url": "https://www.perfumeriaschic.com/p11379213-chabaud-lait-de-vanille-edt-100ml-sin-caja.html",
-      "en_stock": true
-    },
     "11726231": {
       "nombre": "POLICE TO BE SWEET GIRL EDP 125ML...",
       "precio": "17,90 €",
@@ -5473,12 +5449,6 @@
       "precio": "219,87 €",
       "url": "https://www.perfumeriaschic.com/p11704512-masque-milano-ribot-eau-de-parfum-100ml-tester.html",
       "en_stock": true
-    },
-    "11664041": {
-      "nombre": "M. MICALLEF NOTORIOUS XO EDP 100ML...",
-      "precio": "124,87 €",
-      "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
-      "en_stock": false
     },
     "11561226": {
       "nombre": "HFC FLY TO MIRACLE EAU DE PARFUM...",
@@ -5532,6 +5502,12 @@
       "nombre": "MASQUE MILANO MANDALA OUD EAU DE...",
       "precio": "188,08 €",
       "url": "https://www.perfumeriaschic.com/p11664040-masque-milano-mandala-oud-eau-de-parfum-100ml-tester.html",
+      "en_stock": true
+    },
+    "11664086": {
+      "nombre": "V CANTO AGAPE EAU DE PARFUM 100ML...",
+      "precio": "118,71 €",
+      "url": "https://www.perfumeriaschic.com/p11664086-v-canto-agape-eau-de-parfum-100ml-tester.html",
       "en_stock": true
     },
     "11664087": {
@@ -10526,6 +10502,12 @@
       "url": "https://www.perfumeriaschic.com/p7298563-penhaligons-luna-edt-100ml-sin-caja.html",
       "en_stock": false
     },
+    "11628030": {
+      "nombre": "GUCCI RUSH EDT 75ML",
+      "precio": "44,91 €",
+      "url": "https://www.perfumeriaschic.com/p11628030-gucci-rush-edt-75ml.html",
+      "en_stock": false
+    },
     "11637752": {
       "nombre": "PACO RABANNE ULTRARED MAN EDT 100ML....",
       "precio": "32,90 €",
@@ -11294,6 +11276,12 @@
       "url": "https://www.perfumeriaschic.com/p10458398-gucci-guilty-eau-parfum-intense-pour-femme-90ml-tester.html",
       "en_stock": false
     },
+    "4932523": {
+      "nombre": "CALVIN KLEIN CK BE EDT 200ML TESTER",
+      "precio": "19,90 €",
+      "url": "https://www.perfumeriaschic.com/p4932523-calvin-klein-ck-be-edt-100ml-tester.html",
+      "en_stock": false
+    },
     "10290843": {
       "nombre": "NINA RICCI NINA FLEUR EDT 80ML...",
       "precio": "38,90 €",
@@ -11868,6 +11856,12 @@
       "nombre": "MOLINARD IRIS ARDENT EAU DE PARFUM...",
       "precio": "34,90 €",
       "url": "https://www.perfumeriaschic.com/p11744326-molinard-iris-ardent-eau-de-parfum-75ml-tester.html",
+      "en_stock": false
+    },
+    "11744351": {
+      "nombre": "MOLINARD VIOLETTE EAU DE PARFUM 75ML...",
+      "precio": "36,90 €",
+      "url": "https://www.perfumeriaschic.com/p11744351-molinard-violette-eau-de-parfum-75ml-tester.html",
       "en_stock": false
     },
     "11744357": {
@@ -14774,12 +14768,6 @@
       "url": "https://www.perfumeriaschic.com/p8764541-escada-flor-de-sol-edt-30ml-tester.html",
       "en_stock": false
     },
-    "11094420": {
-      "nombre": "MANCERA COSMIC PEPPER EDP 60ML",
-      "precio": "54,80 €",
-      "url": "https://www.perfumeriaschic.com/p11094420-mancera-cosmic-pepper-edp-120ml-tester.html",
-      "en_stock": true
-    },
     "1998160": {
       "nombre": "ESCADA ESPECIALLY EDP 75ML TESTER",
       "precio": "29,67 €",
@@ -14934,6 +14922,36 @@
       "nombre": "PACO RABANNE OLYMPEA SOLAR EDP 80ML...",
       "precio": "49,90 €",
       "url": "https://www.perfumeriaschic.com/p9740528-paco-rabanne-olimpea-solar-edp-80ml-sin-caja.html",
+      "en_stock": false
+    },
+    "7863878": {
+      "nombre": "ANNICK GOUTAL PETIT CHERIE EDT 100ML...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p7863878-annick-goutal-petit-cherie-edt-100ml-sin-caja.html",
+      "en_stock": false
+    },
+    "11647093": {
+      "nombre": "CALVIN KLEIN CK DEFY EDP 100ML TESTER",
+      "precio": "28,90 €",
+      "url": "https://www.perfumeriaschic.com/p11647093-calvin-klein-ck-defy-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "5402627": {
+      "nombre": "JUICY COUTURE VIVA LA JUICY GOLD...",
+      "precio": "34,23 €",
+      "url": "https://www.perfumeriaschic.com/p5402627-juicy-couture-viva-la-juicy-gold-couture-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "8420079": {
+      "nombre": "PRADA INFUSION D´AMANDE EDP 100ML...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p8420079-prada-infusion-damande-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11664041": {
+      "nombre": "M. MICALLEF NOTORIOUS XO EDP 100ML...",
+      "precio": "124,87 €",
+      "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
       "en_stock": false
     },
     "6854886": {
@@ -15106,12 +15124,6 @@
     }
   },
   "https://www.perfumeriaschic.com/c462392-perfumes-nicho.html": {
-    "11435167": {
-      "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
-      "precio": "58,57 €",
-      "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
-      "en_stock": false
-    },
     "11458475": {
       "nombre": "MILLER HARRIS FEUILLES DE TABAC EDP...",
       "precio": "84,90 €",
@@ -15196,12 +15208,6 @@
       "url": "https://www.perfumeriaschic.com/p11810214-mancera-ombre-tonka-edp-120-ml.html",
       "en_stock": true
     },
-    "11643674": {
-      "nombre": "MANCERA CINQUE TERRE EDP 60ML",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p11643674-mancera-cinque-terre-edp-60ml.html",
-      "en_stock": false
-    },
     "11814383": {
       "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
       "precio": "69,75 €",
@@ -15237,12 +15243,6 @@
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p11470326-daniel-josier-lagrimas-de-boabdil-edp-100ml.html",
       "en_stock": true
-    },
-    "10679798": {
-      "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
-      "precio": "120,00 €",
-      "url": "https://www.perfumeriaschic.com/p10679798-daniel-josier-green-leather-edp-100ml.html",
-      "en_stock": false
     },
     "11814248": {
       "nombre": "DANIEL JOSIER BURLESQUE EDP 100 ML",
@@ -15556,12 +15556,6 @@
       "url": "https://www.perfumeriaschic.com/p11379213-chabaud-lait-de-vanille-edt-100ml-sin-caja.html",
       "en_stock": true
     },
-    "11708203": {
-      "nombre": "TIZIANA TERENZI SMERALDA EXTRAIT DE...",
-      "precio": "144,90 €",
-      "url": "https://www.perfumeriaschic.com/p11708203-tiziana-terenzi-smeralda-extrait-de-parfum-100ml-tester.html",
-      "en_stock": false
-    },
     "11704512": {
       "nombre": "MASQUE MILANO RIBOT EAU DE PARFUM...",
       "precio": "219,87 €",
@@ -15634,23 +15628,11 @@
       "url": "https://www.perfumeriaschic.com/p11561226-hfc-fly-to-miracle-eau-de-parfum-75ml-tester.html",
       "en_stock": true
     },
-    "11664041": {
-      "nombre": "M. MICALLEF NOTORIOUS XO EDP 100ML...",
-      "precio": "124,87 €",
-      "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "11683687": {
       "nombre": "NISHANE SHINANAY EXTRAIT DE PARFUM...",
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p11683687-nishane-shinanay-30ml-tester.html",
       "en_stock": true
-    },
-    "11652078": {
-      "nombre": "ESSENTIAL PARFUMS ORANGE X SANTAL...",
-      "precio": "49,90 €",
-      "url": "https://www.perfumeriaschic.com/p11652078-essential-parfums-orange-x-santal-edp-100ml-tester.html",
-      "en_stock": false
     },
     "10681083": {
       "nombre": "BOIS 1920 VENTO DI FIORI EDP 100ML...",
@@ -18452,6 +18434,42 @@
       "nombre": "OLFACTIVE STUDIO CHAMBRE NOIR EDP...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11544153-olfactive-studio-chambre-noir-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11435167": {
+      "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
+      "precio": "58,57 €",
+      "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
+      "en_stock": false
+    },
+    "11643674": {
+      "nombre": "MANCERA CINQUE TERRE EDP 60ML",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p11643674-mancera-cinque-terre-edp-60ml.html",
+      "en_stock": false
+    },
+    "10679798": {
+      "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
+      "precio": "120,00 €",
+      "url": "https://www.perfumeriaschic.com/p10679798-daniel-josier-green-leather-edp-100ml.html",
+      "en_stock": false
+    },
+    "11708203": {
+      "nombre": "TIZIANA TERENZI SMERALDA EXTRAIT DE...",
+      "precio": "144,90 €",
+      "url": "https://www.perfumeriaschic.com/p11708203-tiziana-terenzi-smeralda-extrait-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "11664041": {
+      "nombre": "M. MICALLEF NOTORIOUS XO EDP 100ML...",
+      "precio": "124,87 €",
+      "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11652078": {
+      "nombre": "ESSENTIAL PARFUMS ORANGE X SANTAL...",
+      "precio": "49,90 €",
+      "url": "https://www.perfumeriaschic.com/p11652078-essential-parfums-orange-x-santal-edp-100ml-tester.html",
       "en_stock": false
     }
   },
