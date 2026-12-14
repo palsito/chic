@@ -3097,10 +3097,10 @@
       "en_stock": false
     },
     "11643697": {
-      "nombre": "MANCERA CHERRY CHERRY EDP 120ML",
-      "precio": "78,91 €",
+      "nombre": "MANCERA CHERRY CHERRY EDP 60ML",
+      "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11643697-mancera-cherry-cherry-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11660304": {
       "nombre": "MARY KAY MINERAL FACIAL SUNSCREEN...",
@@ -14349,10 +14349,10 @@
       "en_stock": false
     },
     "11643697": {
-      "nombre": "MANCERA CHERRY CHERRY EDP 120ML",
-      "precio": "78,91 €",
+      "nombre": "MANCERA CHERRY CHERRY EDP 60ML",
+      "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11643697-mancera-cherry-cherry-edp-120ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11379214": {
       "nombre": "M. MICALLEF O FEMININ EDP 100ML...",
@@ -14935,6 +14935,12 @@
       "precio": "124,87 €",
       "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11828301": {
+      "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
+      "precio": "56,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
+      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
@@ -18447,6 +18453,12 @@
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p11756085-montale-aoud-night-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11828301": {
+      "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
+      "precio": "56,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
+      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
