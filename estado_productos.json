@@ -160,7 +160,7 @@
       "nombre": "DANIEL JOSIER 28 EDP 100ML",
       "precio": "125,00 €",
       "url": "https://www.perfumeriaschic.com/p11776633-daniel-josier-28-edp-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11818619": {
       "nombre": "NISHANE ZENNE EXTRAIT DE PARFUM 50...",
@@ -910,7 +910,7 @@
       "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p10679798-daniel-josier-green-leather-edp-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10683446": {
       "nombre": "DANIEL JOSIER TUBEROSE EDP 100ML",
@@ -3112,7 +3112,7 @@
       "nombre": "DANIEL JOSIER AMBRE TABAC EDP 100ML",
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p10679756-daniel-josier-ambre-tabac-edp-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11777011": {
       "nombre": "MILLER HARRIS ROSE SILENCE EDP 100ML...",
@@ -15116,7 +15116,7 @@
       "nombre": "DANIEL JOSIER 28 EDP 100ML",
       "precio": "125,00 €",
       "url": "https://www.perfumeriaschic.com/p11776633-daniel-josier-28-edp-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11094420": {
       "nombre": "MANCERA COSMIC PEPPER EDP 60ML",
@@ -18332,7 +18332,7 @@
       "nombre": "DANIEL JOSIER AMBRE TABAC EDP 100ML",
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p10679756-daniel-josier-ambre-tabac-edp-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11426814": {
       "nombre": "XERJOFF COFFE BREAK GOLDEN MOKA EDP...",
@@ -18416,7 +18416,7 @@
       "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p10679798-daniel-josier-green-leather-edp-100ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11708203": {
       "nombre": "TIZIANA TERENZI SMERALDA EXTRAIT DE...",
