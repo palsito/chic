@@ -748,7 +748,7 @@
       "nombre": "L'OCCITANE AMANDE SUBLIME ACEITE 100...",
       "precio": "19,74 €",
       "url": "https://www.perfumeriaschic.com/p11787344-loccitane-amande-sublime-aceite-100-ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11741000": {
       "nombre": "JOVOY PRIVATE LABEL EDP 75ML TESTER",
@@ -1114,7 +1114,7 @@
       "nombre": "LOLITA LEMPICKA MON PREMIER EDP...",
       "precio": "26,91 €",
       "url": "https://www.perfumeriaschic.com/p11404356-lolita-lempicka-mon-premier-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11312144": {
       "nombre": "XERJOFF TORINO 22 EDP 50ML TESTER",
@@ -3432,7 +3432,7 @@
       "nombre": "RALPH LAUREN POLO BLUE GOLD BLEND...",
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p7355413-ralph-laurent-polo-blue-gold-blend-edp-125ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7707313": {
       "nombre": "ACQUA DI PARMA COLONIA ESSENZA EDC...",
@@ -4368,7 +4368,7 @@
       "nombre": "LOLITA LEMPICKA MON PREMIER EDP...",
       "precio": "26,91 €",
       "url": "https://www.perfumeriaschic.com/p11404356-lolita-lempicka-mon-premier-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11658528": {
       "nombre": "CHLOE NOMADE NUIT D´EGYPTE EDP 75ML...",
@@ -4728,7 +4728,7 @@
       "nombre": "ZADIG & VOLTAIRE ZADIG EAU DE PARFUM...",
       "precio": "58,90 €",
       "url": "https://www.perfumeriaschic.com/p11779339-zadig-voltaire-zadig-eau-de-parfum-intense-90ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11530853": {
       "nombre": "ADOLFO DOMINGUEZ ADN SANDALO SACRO...",
