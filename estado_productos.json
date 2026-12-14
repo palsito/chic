@@ -40,7 +40,7 @@
       "nombre": "SHISEIDO VITAL PERFECTION...",
       "precio": "49,90 €",
       "url": "https://www.perfumeriaschic.com/p11827071-shiseido-vital-perfection-concentrated-supreme-cream-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "8231057": {
       "nombre": "ISSEY MIYAKE FUSION D´ISSEY EDT...",
@@ -3215,6 +3215,12 @@
       "precio": "34,23 €",
       "url": "https://www.perfumeriaschic.com/p5402627-juicy-couture-viva-la-juicy-gold-couture-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11828301": {
+      "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
+      "precio": "56,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
+      "en_stock": true
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -4062,6 +4068,12 @@
       "nombre": "MONTALE PRETTY FRUITY EAU DE PARFUM...",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11814289-montale-pretty-fruity-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "8373343": {
+      "nombre": "YVES SAINT LAURENT L´HOMME LE PARFUM...",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p8373343-yves-saint-laurent-lhomme-le-parfum-100ml-tester.html",
       "en_stock": true
     },
     "11814383": {
@@ -14942,6 +14954,12 @@
       "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
       "en_stock": true
     },
+    "11828303": {
+      "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
       "precio": "22,97 €",
@@ -18458,6 +18476,12 @@
       "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
       "precio": "56,90 €",
       "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
+      "en_stock": true
+    },
+    "11828303": {
+      "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
       "en_stock": true
     }
   },
