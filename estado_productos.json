@@ -310,7 +310,7 @@
       "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
       "precio": "69,75 €",
       "url": "https://www.perfumeriaschic.com/p11814384-mancera-jardin-exclusif-eau-de-parfum-120-ml.html",
-      "en_stock": true
+      "en_stock": false
     },
     "11821324": {
       "nombre": "ACQUA DI PARMA BERGAMOTTO LA...",
@@ -3186,12 +3186,6 @@
       "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
       "en_stock": false
     },
-    "11643674": {
-      "nombre": "MANCERA CINQUE TERRE EDP 60ML",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p11643674-mancera-cinque-terre-edp-60ml.html",
-      "en_stock": false
-    },
     "11664041": {
       "nombre": "M. MICALLEF NOTORIOUS XO EDP 100ML...",
       "precio": "124,87 €",
@@ -3216,10 +3210,28 @@
       "url": "https://www.perfumeriaschic.com/p5402627-juicy-couture-viva-la-juicy-gold-couture-edp-100ml-tester.html",
       "en_stock": false
     },
+    "8027089": {
+      "nombre": "MANCERA WILD PYTHON EDP 60ML",
+      "precio": "48,95 €",
+      "url": "https://www.perfumeriaschic.com/p8027089-mancera-wild-python-edp-120ml.html",
+      "en_stock": true
+    },
     "11828301": {
       "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
       "precio": "56,90 €",
       "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
+      "en_stock": true
+    },
+    "11828303": {
+      "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
+      "precio": "47,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
       "en_stock": true
     }
   },
@@ -3512,12 +3524,6 @@
       "url": "https://www.perfumeriaschic.com/p7026445-adolfo-dominguez-agua-fresca-de-rosas-blancas-edt-120ml-tester.html",
       "en_stock": true
     },
-    "10636009": {
-      "nombre": "KENZO WORLD POWER EDP 75ML TESTER",
-      "precio": "39,90 €",
-      "url": "https://www.perfumeriaschic.com/p10636009-kenzo-world-power-edp-75ml-tester.html",
-      "en_stock": true
-    },
     "10642770": {
       "nombre": "KENZO HOMME EDT 110ML TESTER",
       "precio": "36,90 €",
@@ -3691,12 +3697,6 @@
       "precio": "94,90 €",
       "url": "https://www.perfumeriaschic.com/p11507063-acqua-di-parma-colonia-il-profumo-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "11643674": {
-      "nombre": "MANCERA CINQUE TERRE EDP 60ML",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p11643674-mancera-cinque-terre-edp-60ml.html",
-      "en_stock": false
     },
     "11821448": {
       "nombre": "HUGO BOSS KRINK X HUGO EAU DE PARFUM...",
@@ -4086,7 +4086,7 @@
       "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
       "precio": "69,75 €",
       "url": "https://www.perfumeriaschic.com/p11814384-mancera-jardin-exclusif-eau-de-parfum-120-ml.html",
-      "en_stock": true
+      "en_stock": false
     },
     "9350433": {
       "nombre": "GIVENCHY PI EDT 100ML TESTER",
@@ -14948,6 +14948,12 @@
       "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
       "en_stock": false
     },
+    "8027089": {
+      "nombre": "MANCERA WILD PYTHON EDP 60ML",
+      "precio": "48,95 €",
+      "url": "https://www.perfumeriaschic.com/p8027089-mancera-wild-python-edp-120ml.html",
+      "en_stock": true
+    },
     "11828301": {
       "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
       "precio": "56,90 €",
@@ -14956,8 +14962,20 @@
     },
     "11828303": {
       "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
-      "precio": "46,90 €",
+      "precio": "47,90 €",
       "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
+      "en_stock": true
+    },
+    "11828305": {
+      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 60 ML",
+      "precio": "49,50 €",
+      "url": "https://www.perfumeriaschic.com/p11828305-mancera-amberful-eau-de-parfum-60-ml.html",
       "en_stock": true
     },
     "6854886": {
@@ -15260,7 +15278,7 @@
       "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
       "precio": "69,75 €",
       "url": "https://www.perfumeriaschic.com/p11814384-mancera-jardin-exclusif-eau-de-parfum-120-ml.html",
-      "en_stock": true
+      "en_stock": false
     },
     "10683605": {
       "nombre": "DANIEL JOSIER HEART ATTACK EDP 100ML",
@@ -15861,6 +15879,12 @@
       "precio": "72,90 €",
       "url": "https://www.perfumeriaschic.com/p10447445-van-cleef-arpels-collection-extraordinaire-santal-blanc-edp-75ml-tester.html",
       "en_stock": false
+    },
+    "8027089": {
+      "nombre": "MANCERA WILD PYTHON EDP 60ML",
+      "precio": "48,95 €",
+      "url": "https://www.perfumeriaschic.com/p8027089-mancera-wild-python-edp-120ml.html",
+      "en_stock": true
     },
     "10618106": {
       "nombre": "CARNER BARCELONA SAL Y LIMON EDP...",
@@ -18424,12 +18448,6 @@
       "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
       "en_stock": false
     },
-    "11643674": {
-      "nombre": "MANCERA CINQUE TERRE EDP 60ML",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p11643674-mancera-cinque-terre-edp-60ml.html",
-      "en_stock": false
-    },
     "10679798": {
       "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
       "precio": "120,00 €",
@@ -18454,12 +18472,6 @@
       "url": "https://www.perfumeriaschic.com/p11652078-essential-parfums-orange-x-santal-edp-100ml-tester.html",
       "en_stock": false
     },
-    "11683690": {
-      "nombre": "NISHANE HUNDRED SILENT WAYS EXTRAIT...",
-      "precio": "98,92 €",
-      "url": "https://www.perfumeriaschic.com/p11683690-nishane-hundred-silent-ways-50ml-tester.html",
-      "en_stock": false
-    },
     "11034762": {
       "nombre": "CREED AVENTUS FOR HER EDP 75ML TESTER",
       "precio": "154,90 €",
@@ -18480,8 +18492,20 @@
     },
     "11828303": {
       "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
-      "precio": "46,90 €",
+      "precio": "47,90 €",
       "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
+      "en_stock": true
+    },
+    "11828305": {
+      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 60 ML",
+      "precio": "49,50 €",
+      "url": "https://www.perfumeriaschic.com/p11828305-mancera-amberful-eau-de-parfum-60-ml.html",
       "en_stock": true
     }
   },
@@ -19255,6 +19279,7 @@
     "MANCERA JARDIN EXCLUSIF EAU DE...",
     "MANCERA JARDIN EXCLUSIF EDP 120ML...",
     "MANCERA JASMIN EXCLUSIF EDP 120ML...",
+    "MANCERA JUICY FLOWERS EDP 60ML",
     "MANCERA LEMON LINE EDP 120ML TESTER",
     "MANCERA MELODY OF THE SUN EAU DE...",
     "MANCERA MELODY OF THE SUN EDP 120ML...",
@@ -19278,6 +19303,7 @@
     "MANCERA WILD FRUITS EDP 120ML TESTER",
     "MANCERA WILD LEATHER EDP 120ML TESTER",
     "MANCERA WILD PYTHON EDP 120 ML...",
+    "MANCERA WILD PYTHON EDP 60ML",
     "MANCERA XPLICIT VANILLA EDP 120ML...",
     "MANDARINA DUCK BLACK EDT 100ML TESTER",
     "MANDARINA DUCK THE DUCKERS...",
