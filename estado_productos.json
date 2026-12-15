@@ -3216,6 +3216,12 @@
       "url": "https://www.perfumeriaschic.com/p5402627-juicy-couture-viva-la-juicy-gold-couture-edp-100ml-tester.html",
       "en_stock": false
     },
+    "8149980": {
+      "nombre": "MANCERA CHOCO VIOLET  EDP 60ML",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p8149980-mancera-choco-violet-edp-120ml.html",
+      "en_stock": true
+    },
     "8252643": {
       "nombre": "MANCERA WIND WOOD EDP 60ML",
       "precio": "46,75 €",
@@ -14942,6 +14948,12 @@
       "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
       "en_stock": false
     },
+    "8149980": {
+      "nombre": "MANCERA CHOCO VIOLET  EDP 60ML",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p8149980-mancera-choco-violet-edp-120ml.html",
+      "en_stock": true
+    },
     "11814384": {
       "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
       "precio": "54,90 €",
@@ -14958,6 +14970,12 @@
       "nombre": "MANCERA VETIVER SENSUEL EDP 60ML",
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11828707-mancera-vetiver-sensuel-edp-60ml.html",
+      "en_stock": true
+    },
+    "11828725": {
+      "nombre": "MANCERA SILVER BLUE EDP 60ML",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828725-mancera-silver-blue-edp-60ml.html",
       "en_stock": true
     },
     "6854886": {
@@ -15812,6 +15830,12 @@
       "nombre": "ROSENDO MATEU Nº2 PERFUME 100ML SIN...",
       "precio": "114,90 €",
       "url": "https://www.perfumeriaschic.com/p10849488-rosendo-mateu-n2-perfume-100ml.html",
+      "en_stock": true
+    },
+    "8149980": {
+      "nombre": "MANCERA CHOCO VIOLET  EDP 60ML",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p8149980-mancera-choco-violet-edp-120ml.html",
       "en_stock": true
     },
     "9566705": {
@@ -18483,6 +18507,12 @@
       "precio": "52,90 €",
       "url": "https://www.perfumeriaschic.com/p11828701-mancera-sicily-edp-60ml.html",
       "en_stock": true
+    },
+    "11828725": {
+      "nombre": "MANCERA SILVER BLUE EDP 60ML",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828725-mancera-silver-blue-edp-60ml.html",
+      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
@@ -19275,6 +19305,7 @@
     "MANCERA SICILY EDP 120ML TESTER",
     "MANCERA SICILY EDP 60ML",
     "MANCERA SILVER BLUE EDP 120ML TESTER",
+    "MANCERA SILVER BLUE EDP 60ML",
     "MANCERA TONKA COLA EDP 60ML",
     "MANCERA VELVET VANILLA EDP 120ML...",
     "MANCERA VETIVER SENSUEL EDP 120ML...",
