@@ -66,12 +66,6 @@
       "url": "https://www.perfumeriaschic.com/p8231057-issey-miyake-fusion-de-issey-edt-100ml-tester.html",
       "en_stock": true
     },
-    "11818131": {
-      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 120 ML",
-      "precio": "78,20 €",
-      "url": "https://www.perfumeriaschic.com/p11818131-mancera-amberful-eau-de-parfum-120-ml.html",
-      "en_stock": true
-    },
     "11818618": {
       "nombre": "NISHANE FAN YOUR FLAMES EXTRAIT DE...",
       "precio": "98,81 €",
@@ -332,9 +326,9 @@
     },
     "11814384": {
       "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
-      "precio": "69,75 €",
+      "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11814384-mancera-jardin-exclusif-eau-de-parfum-120-ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11821324": {
       "nombre": "ACQUA DI PARMA BERGAMOTTO LA...",
@@ -3221,6 +3215,18 @@
       "precio": "34,23 €",
       "url": "https://www.perfumeriaschic.com/p5402627-juicy-couture-viva-la-juicy-gold-couture-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "8252643": {
+      "nombre": "MANCERA WIND WOOD EDP 60ML",
+      "precio": "46,75 €",
+      "url": "https://www.perfumeriaschic.com/p8252643-mancera-wind-wood-edp-60ml.html",
+      "en_stock": true
+    },
+    "11828701": {
+      "nombre": "MANCERA SICILY EDP 60ML",
+      "precio": "52,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828701-mancera-sicily-edp-60ml.html",
+      "en_stock": true
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -3282,12 +3288,6 @@
       "nombre": "FREDERIC MALLE BIGARADE CONCENTREE...",
       "precio": "182,90 €",
       "url": "https://www.perfumeriaschic.com/p11390018-frederic-malle-bigarade-concentree-jean-claude-ellena-edt-100ml-tester.html",
-      "en_stock": true
-    },
-    "11818131": {
-      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 120 ML",
-      "precio": "78,20 €",
-      "url": "https://www.perfumeriaschic.com/p11818131-mancera-amberful-eau-de-parfum-120-ml.html",
       "en_stock": true
     },
     "11818618": {
@@ -4105,12 +4105,6 @@
       "precio": "69,75 €",
       "url": "https://www.perfumeriaschic.com/p11814383-mancera-melody-of-the-sun-eau-de-parfum-120-ml.html",
       "en_stock": true
-    },
-    "11814384": {
-      "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
-      "precio": "69,75 €",
-      "url": "https://www.perfumeriaschic.com/p11814384-mancera-jardin-exclusif-eau-de-parfum-120-ml.html",
-      "en_stock": false
     },
     "9350433": {
       "nombre": "GIVENCHY PI EDT 100ML TESTER",
@@ -8409,10 +8403,10 @@
       "en_stock": false
     },
     "8252643": {
-      "nombre": "MANCERA WIND WOOD EDP 120ML TESTER",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p8252643-mancera-wind-wood-edp-120ml-tester.html",
-      "en_stock": false
+      "nombre": "MANCERA WIND WOOD EDP 60ML",
+      "precio": "46,75 €",
+      "url": "https://www.perfumeriaschic.com/p8252643-mancera-wind-wood-edp-60ml.html",
+      "en_stock": true
     },
     "8588588": {
       "nombre": "MERCHANT OF VENICE FENICE MY PEARLS...",
@@ -14942,6 +14936,12 @@
       "url": "https://www.perfumeriaschic.com/p11664041-m-micallef-notorious-xo-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11814384": {
+      "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11814384-mancera-jardin-exclusif-eau-de-parfum-120-ml.html",
+      "en_stock": true
+    },
     "11828701": {
       "nombre": "MANCERA SICILY EDP 60ML",
       "precio": "52,90 €",
@@ -15142,12 +15142,6 @@
       "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
       "en_stock": true
     },
-    "11818131": {
-      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 120 ML",
-      "precio": "78,20 €",
-      "url": "https://www.perfumeriaschic.com/p11818131-mancera-amberful-eau-de-parfum-120-ml.html",
-      "en_stock": true
-    },
     "11390018": {
       "nombre": "FREDERIC MALLE BIGARADE CONCENTREE...",
       "precio": "182,90 €",
@@ -15246,9 +15240,9 @@
     },
     "11814384": {
       "nombre": "MANCERA JARDIN EXCLUSIF EAU DE...",
-      "precio": "69,75 €",
+      "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p11814384-mancera-jardin-exclusif-eau-de-parfum-120-ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10683605": {
       "nombre": "DANIEL JOSIER HEART ATTACK EDP 100ML",
@@ -16356,9 +16350,9 @@
     },
     "8252643": {
       "nombre": "MANCERA WIND WOOD EDP 60ML",
-      "precio": "68,90 €",
+      "precio": "46,75 €",
       "url": "https://www.perfumeriaschic.com/p8252643-mancera-wind-wood-edp-60ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "9609544": {
       "nombre": "V CANTO MAGNIFICAT EXTRAIT DE PARFUM...",
@@ -19276,6 +19270,7 @@
     "MANCERA WILD LEATHER EDP 120ML TESTER",
     "MANCERA WILD PYTHON EDP 120 ML...",
     "MANCERA WILD PYTHON EDP 60ML",
+    "MANCERA WIND WOOD EDP 60ML",
     "MANCERA XPLICIT VANILLA EDP 120ML...",
     "MANDARINA DUCK BLACK EDT 100ML TESTER",
     "MANDARINA DUCK THE DUCKERS...",
