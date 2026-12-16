@@ -108,12 +108,6 @@
       "url": "https://www.perfumeriaschic.com/p8231057-issey-miyake-fusion-de-issey-edt-100ml-tester.html",
       "en_stock": true
     },
-    "11818618": {
-      "nombre": "NISHANE FAN YOUR FLAMES EXTRAIT DE...",
-      "precio": "98,81 €",
-      "url": "https://www.perfumeriaschic.com/p11818618-nishane-fan-your-flames-extrait-de-parfum-50-ml-tester.html",
-      "en_stock": false
-    },
     "10200241": {
       "nombre": "XERJOFF ERBA PURA EDP 100ML TESTER",
       "precio": "138,90 €",
@@ -3236,12 +3230,6 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
-    "8373343": {
-      "nombre": "YVES SAINT LAURENT L´HOMME LE PARFUM...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p8373343-yves-saint-laurent-lhomme-le-parfum-100ml-tester.html",
-      "en_stock": false
-    },
     "8149980": {
       "nombre": "MANCERA CHOCO VIOLET  EDP 60ML",
       "precio": "46,90 €",
@@ -3325,12 +3313,6 @@
       "precio": "182,90 €",
       "url": "https://www.perfumeriaschic.com/p11390018-frederic-malle-bigarade-concentree-jean-claude-ellena-edt-100ml-tester.html",
       "en_stock": true
-    },
-    "11818618": {
-      "nombre": "NISHANE FAN YOUR FLAMES EXTRAIT DE...",
-      "precio": "98,81 €",
-      "url": "https://www.perfumeriaschic.com/p11818618-nishane-fan-your-flames-extrait-de-parfum-50-ml-tester.html",
-      "en_stock": false
     },
     "10200241": {
       "nombre": "XERJOFF ERBA PURA EDP 100ML TESTER",
@@ -14954,6 +14936,12 @@
       "url": "https://www.perfumeriaschic.com/p11828753-giorgio-armani-acqua-di-gio-eau-de-parfum-intense-100-ml-tester.html",
       "en_stock": false
     },
+    "8373343": {
+      "nombre": "YVES SAINT LAURENT L´HOMME LE PARFUM...",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p8373343-yves-saint-laurent-lhomme-le-parfum-100ml-tester.html",
+      "en_stock": false
+    },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
       "precio": "22,97 €",
@@ -15124,6 +15112,60 @@
     }
   },
   "https://www.perfumeriaschic.com/c462392-perfumes-nicho.html": {
+    "11814250": {
+      "nombre": "DANIEL JOSIER STUPID SUGAR DADDY...",
+      "precio": "130,00 €",
+      "url": "https://www.perfumeriaschic.com/p11814250-daniel-josier-stupid-sugar-daddy-extrait-de-parfum-100-ml.html",
+      "en_stock": true
+    },
+    "10679756": {
+      "nombre": "DANIEL JOSIER AMBRE TABAC EDP 100ML",
+      "precio": "120,00 €",
+      "url": "https://www.perfumeriaschic.com/p10679756-daniel-josier-ambre-tabac-edp-100ml.html",
+      "en_stock": true
+    },
+    "10679798": {
+      "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
+      "precio": "120,00 €",
+      "url": "https://www.perfumeriaschic.com/p10679798-daniel-josier-green-leather-edp-100ml.html",
+      "en_stock": true
+    },
+    "11828301": {
+      "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
+      "precio": "56,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
+      "en_stock": true
+    },
+    "11828303": {
+      "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
+      "precio": "47,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
+      "en_stock": true
+    },
+    "11828305": {
+      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 60 ML",
+      "precio": "49,50 €",
+      "url": "https://www.perfumeriaschic.com/p11828305-mancera-amberful-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11828701": {
+      "nombre": "MANCERA SICILY EDP 60ML",
+      "precio": "52,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828701-mancera-sicily-edp-60ml.html",
+      "en_stock": true
+    },
+    "11828725": {
+      "nombre": "MANCERA SILVER BLUE EDP 60ML",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828725-mancera-silver-blue-edp-60ml.html",
+      "en_stock": true
+    },
     "11776633": {
       "nombre": "DANIEL JOSIER 28 EDP 100ML",
       "precio": "125,00 €",
@@ -18322,23 +18364,11 @@
       "url": "https://www.perfumeriaschic.com/p11777011-miller-harris-rose-silence-edp-100ml-tester.html",
       "en_stock": false
     },
-    "10679756": {
-      "nombre": "DANIEL JOSIER AMBRE TABAC EDP 100ML",
-      "precio": "120,00 €",
-      "url": "https://www.perfumeriaschic.com/p10679756-daniel-josier-ambre-tabac-edp-100ml.html",
-      "en_stock": true
-    },
     "11426814": {
       "nombre": "XERJOFF COFFE BREAK GOLDEN MOKA EDP...",
       "precio": "132,91 €",
       "url": "https://www.perfumeriaschic.com/p11426814-xerjoff-golden-moka-parfum-50ml-tester.html",
       "en_stock": false
-    },
-    "11814250": {
-      "nombre": "DANIEL JOSIER STUPID SUGAR DADDY...",
-      "precio": "130,00 €",
-      "url": "https://www.perfumeriaschic.com/p11814250-daniel-josier-stupid-sugar-daddy-extrait-de-parfum-100-ml.html",
-      "en_stock": true
     },
     "11561326": {
       "nombre": "MONTALE VANILLA EXTASY EDP 100ML...",
@@ -18394,12 +18424,6 @@
       "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
       "en_stock": false
     },
-    "10679798": {
-      "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
-      "precio": "120,00 €",
-      "url": "https://www.perfumeriaschic.com/p10679798-daniel-josier-green-leather-edp-100ml.html",
-      "en_stock": true
-    },
     "11708203": {
       "nombre": "TIZIANA TERENZI SMERALDA EXTRAIT DE...",
       "precio": "144,90 €",
@@ -18423,42 +18447,6 @@
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p11756085-montale-aoud-night-edp-100ml-tester.html",
       "en_stock": false
-    },
-    "11828301": {
-      "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
-      "precio": "56,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
-      "en_stock": true
-    },
-    "11828303": {
-      "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
-      "precio": "47,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
-      "en_stock": true
-    },
-    "11828304": {
-      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
-      "en_stock": true
-    },
-    "11828305": {
-      "nombre": "MANCERA AMBERFUL EAU DE PARFUM 60 ML",
-      "precio": "49,50 €",
-      "url": "https://www.perfumeriaschic.com/p11828305-mancera-amberful-eau-de-parfum-60-ml.html",
-      "en_stock": true
-    },
-    "11828701": {
-      "nombre": "MANCERA SICILY EDP 60ML",
-      "precio": "52,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828701-mancera-sicily-edp-60ml.html",
-      "en_stock": true
-    },
-    "11828725": {
-      "nombre": "MANCERA SILVER BLUE EDP 60ML",
-      "precio": "58,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828725-mancera-silver-blue-edp-60ml.html",
-      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
