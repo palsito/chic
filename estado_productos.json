@@ -3310,7 +3310,7 @@
     },
     "11828301": {
       "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
-      "precio": "56,90 €",
+      "precio": "49,95 €",
       "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
       "en_stock": true
     },
@@ -14960,6 +14960,18 @@
       "url": "https://www.perfumeriaschic.com/p8373343-yves-saint-laurent-lhomme-le-parfum-100ml-tester.html",
       "en_stock": false
     },
+    "11829178": {
+      "nombre": "MANCERA AOUD BLUE NOTES EDP 60ML",
+      "precio": "42,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829178-mancera-aoud-blue-notes-edp-60ml.html",
+      "en_stock": true
+    },
+    "11829179": {
+      "nombre": "MANCERA WILD CANDY EDP 60ML",
+      "precio": "52,50 €",
+      "url": "https://www.perfumeriaschic.com/p11829179-mancera-wild-candy-edp-60ml.html",
+      "en_stock": true
+    },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
       "precio": "22,97 €",
@@ -15144,7 +15156,7 @@
     },
     "11828301": {
       "nombre": "MANCERA OMBRE TONKA EDP 60 ML",
-      "precio": "56,90 €",
+      "precio": "49,95 €",
       "url": "https://www.perfumeriaschic.com/p11828301-mancera-ombre-tonka-edp-60-ml.html",
       "en_stock": true
     },
@@ -18465,6 +18477,12 @@
       "precio": "52,90 €",
       "url": "https://www.perfumeriaschic.com/p11829147-mancera-aoud-exclusif-edp-60ml.html",
       "en_stock": true
+    },
+    "11829179": {
+      "nombre": "MANCERA WILD CANDY EDP 60ML",
+      "precio": "52,50 €",
+      "url": "https://www.perfumeriaschic.com/p11829179-mancera-wild-candy-edp-60ml.html",
+      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
@@ -19270,6 +19288,7 @@
     "MANCERA TONKA COLA EDP 60ML",
     "MANCERA VELVET VANILLA EDP 120ML...",
     "MANCERA VETIVER SENSUEL EDP 120ML...",
+    "MANCERA WILD CANDY EDP 60ML",
     "MANCERA WILD FRUITS EDP 120ML TESTER",
     "MANCERA WILD LEATHER EDP 120ML TESTER",
     "MANCERA WILD PYTHON EDP 120 ML...",
