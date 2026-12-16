@@ -11960,12 +11960,6 @@
       "url": "https://www.perfumeriaschic.com/p11561324-tiziana-terenzi-akragas-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
     },
-    "8876181": {
-      "nombre": "PERRIS MONTE CARLO MIMOSA TANNERON...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p8876181-perris-monte-carlo-mimosa-tanneron-edp-100ml-sin-caja.html",
-      "en_stock": false
-    },
     "10694316": {
       "nombre": "MOLINARD HABANITA LA COLOGNE EDT...",
       "precio": "49,90 €",
@@ -12708,7 +12702,7 @@
       "nombre": "YVES SAINT LAURENT MON PARIS EAU DE...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p4490659-yves-saint-laurent-mon-paris-eau-de-parfum-90ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "3816737": {
       "nombre": "PRADA LUNA ROSSA CARBON EDT 100ML...",
@@ -14929,6 +14923,12 @@
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p8373343-yves-saint-laurent-lhomme-le-parfum-100ml-tester.html",
       "en_stock": false
+    },
+    "11829138": {
+      "nombre": "CAROLINA HERRERA LA BOMBA WILD AMOR...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829138-carolina-herrera-la-bomba-wild-amor-eau-de-parfum-80-ml-tester.html",
+      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
@@ -18655,6 +18655,7 @@
     "CAROLINA HERRERA GOOD GIRL JASMINE...",
     "CAROLINA HERRERA LA BOMBA EDP 80ML...",
     "CAROLINA HERRERA LA BOMBA INTENSA...",
+    "CAROLINA HERRERA LA BOMBA WILD AMOR...",
     "CAROLINA HERRERA LUCKY CHARM EDP 100...",
     "CAROLINA HERRERA MY FIRST EDP 100 ML...",
     "CAROLINA HERRERA MYSTERY TOBACCO EDP...",
