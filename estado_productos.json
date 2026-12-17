@@ -240,12 +240,6 @@
       "url": "https://www.perfumeriaschic.com/p11646708-simone-andreoli-vicebomb-100ml-tester.html",
       "en_stock": false
     },
-    "10935514": {
-      "nombre": "TOUS LOVEME EAU DE PARFUM 90ML TESTER",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p10935514-tous-loveme-eau-de-parfum-90ml-tester.html",
-      "en_stock": false
-    },
     "11507338": {
       "nombre": "OFFICINA DELLE ESSENZE  PURO LINO...",
       "precio": "79,20 €",
@@ -3228,6 +3222,12 @@
       "url": "https://www.perfumeriaschic.com/p11527605-simone-andreoli-tulum-junglescape-eau-de-parfum-intense-100ml-tester.html",
       "en_stock": false
     },
+    "7317846": {
+      "nombre": "MANCERA AOUD CAFE EDP 60 ML",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p7317846-mancera-aoud-cafe-edp-120-ml-tester.html",
+      "en_stock": true
+    },
     "11671517": {
       "nombre": "THE SPIRIT OF DUBAI BAHAR 50ML TESTER",
       "precio": "148,41 €",
@@ -3254,6 +3254,30 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "11829231": {
+      "nombre": "DKNY WOMEN SKYLINE EAU DE PARFUM 100...",
+      "precio": "28,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829231-dkny-women-skyline-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "7317846": {
+      "nombre": "MANCERA AOUD CAFE EDP 60 ML",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p7317846-mancera-aoud-cafe-edp-120-ml-tester.html",
+      "en_stock": true
+    },
+    "11829178": {
+      "nombre": "MANCERA AOUD BLUE NOTES EDP 60ML",
+      "precio": "42,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829178-mancera-aoud-blue-notes-edp-60ml.html",
+      "en_stock": true
+    },
+    "11829179": {
+      "nombre": "MANCERA WILD CANDY EDP 60ML",
+      "precio": "52,50 €",
+      "url": "https://www.perfumeriaschic.com/p11829179-mancera-wild-candy-edp-60ml.html",
+      "en_stock": true
+    },
     "11829147": {
       "nombre": "MANCERA AOUD EXCLUSIF EDP 60ML",
       "precio": "52,90 €",
@@ -3264,18 +3288,12 @@
       "nombre": "GIORGIO ARMANI ACQUA DI GIO EAU DE...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p11829146-giorgio-armani-acqua-di-gio-eau-de-toilette-100-ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11829138": {
       "nombre": "CAROLINA HERRERA LA BOMBA WILD AMOR...",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11829138-carolina-herrera-la-bomba-wild-amor-eau-de-parfum-80-ml-tester.html",
-      "en_stock": false
-    },
-    "4490659": {
-      "nombre": "YVES SAINT LAURENT MON PARIS EAU DE...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p4490659-yves-saint-laurent-mon-paris-eau-de-parfum-90ml-tester.html",
       "en_stock": false
     },
     "8149980": {
@@ -3397,12 +3415,6 @@
       "precio": "17,91 €",
       "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
       "en_stock": true
-    },
-    "10935514": {
-      "nombre": "TOUS LOVEME EAU DE PARFUM 90ML TESTER",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p10935514-tous-loveme-eau-de-parfum-90ml-tester.html",
-      "en_stock": false
     },
     "10119806": {
       "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
@@ -3799,12 +3811,6 @@
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p8307446-nina-ricci-rose-edt-80ml-tester.html",
       "en_stock": true
-    },
-    "7707240": {
-      "nombre": "ACQUA DI PARMA MAGNOLIA NOBILE EDP...",
-      "precio": "84,90 €",
-      "url": "https://www.perfumeriaschic.com/p7707240-aqua-di-parma-magnolia-nobile-edp-100ml-sin-caja.html",
-      "en_stock": false
     },
     "11754030": {
       "nombre": "TOMMY HILFIGER TOMMY IMPACT PARFUM...",
@@ -11510,6 +11516,12 @@
       "url": "https://www.perfumeriaschic.com/p9678824-mancera-sicily-edp-120ml-tester.html",
       "en_stock": false
     },
+    "11418661": {
+      "nombre": "MORESQUE MORETA EDP 50ML TESTER",
+      "precio": "77,95 €",
+      "url": "https://www.perfumeriaschic.com/p11418661-moresque-moreta-edp-50ml-tester.html",
+      "en_stock": false
+    },
     "11671521": {
       "nombre": "GUCCI BLOOM PARFUM 100ML TESTER",
       "precio": "59,90 €",
@@ -18805,6 +18817,7 @@
     "DKNY BE DELICIOUS EDP 100ML SIN CAJA",
     "DKNY BE DELICIOUS LATTE VANILLA EDP...",
     "DKNY WOMAN EDT 100ML TESTER",
+    "DKNY WOMEN SKYLINE EAU DE PARFUM 100...",
     "DOLCE & GABBANA MY DEVOTION INTENSE...",
     "DOLCE & GABBANA POUR HOMME INTENSO...",
     "DOLCE&GABBANA MY DEVOTION EAU DE...",
@@ -19218,6 +19231,7 @@
     "MANCERA AMORE CAFFE EDP 120ML TESTER",
     "MANCERA AOUD BLUE NOTES EDP 120ML...",
     "MANCERA AOUD CAFE EDP 120 ML TESTER",
+    "MANCERA AOUD CAFE EDP 60 ML",
     "MANCERA AOUD EXCLUSIF EDP 120ML",
     "MANCERA AOUD VANILLE EDP 120 ML",
     "MANCERA AOUD VANILLE EDP 120 ML...",
