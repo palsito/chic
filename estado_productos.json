@@ -328,7 +328,7 @@
       "nombre": "DKNY WOMAN EDT 100ML TESTER",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p10474662-dkny-woman-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10958096": {
       "nombre": "MANCERA BLACK VANILLE EDP 120ML",
@@ -3284,18 +3284,6 @@
       "url": "https://www.perfumeriaschic.com/p11829147-mancera-aoud-exclusif-edp-60ml.html",
       "en_stock": true
     },
-    "11829146": {
-      "nombre": "GIORGIO ARMANI ACQUA DI GIO EAU DE...",
-      "precio": "48,90 €",
-      "url": "https://www.perfumeriaschic.com/p11829146-giorgio-armani-acqua-di-gio-eau-de-toilette-100-ml-tester.html",
-      "en_stock": false
-    },
-    "11829138": {
-      "nombre": "CAROLINA HERRERA LA BOMBA WILD AMOR...",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p11829138-carolina-herrera-la-bomba-wild-amor-eau-de-parfum-80-ml-tester.html",
-      "en_stock": false
-    },
     "8149980": {
       "nombre": "MANCERA CHOCO VIOLET  EDP 60ML",
       "precio": "46,90 €",
@@ -3566,18 +3554,6 @@
       "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
       "en_stock": true
     },
-    "11646708": {
-      "nombre": "SIMONE ANDREOLI VICEBOMB 100ML TESTER",
-      "precio": "85,41 €",
-      "url": "https://www.perfumeriaschic.com/p11646708-simone-andreoli-vicebomb-100ml-tester.html",
-      "en_stock": false
-    },
-    "11824439": {
-      "nombre": "MILLER HARRIS VETIVER INSOLENT EAU...",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p11824439-miller-harris-vetiver-insolent-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
     "10690296": {
       "nombre": "EIGHT & BOB ANNICKE 3 EDP 30ML TESTER",
       "precio": "29,90 €",
@@ -3614,12 +3590,6 @@
       "url": "https://www.perfumeriaschic.com/p7026445-adolfo-dominguez-agua-fresca-de-rosas-blancas-edt-120ml-tester.html",
       "en_stock": true
     },
-    "10636009": {
-      "nombre": "KENZO WORLD POWER EDP 75ML TESTER",
-      "precio": "39,90 €",
-      "url": "https://www.perfumeriaschic.com/p10636009-kenzo-world-power-edp-75ml-tester.html",
-      "en_stock": false
-    },
     "10642770": {
       "nombre": "KENZO HOMME EDT 110ML TESTER",
       "precio": "36,90 €",
@@ -3654,13 +3624,7 @@
       "nombre": "DKNY WOMAN EDT 100ML TESTER",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p10474662-dkny-woman-edt-100ml-tester.html",
-      "en_stock": false
-    },
-    "11467863": {
-      "nombre": "LOLITA LEMPICKA POUR HOMME EDT 100ML...",
-      "precio": "24,90 €",
-      "url": "https://www.perfumeriaschic.com/p11467863-lolita-lempicka-pour-homme-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "5821926": {
       "nombre": "ARMAND BASI L´EAU POUR HOMME EDT...",
@@ -3835,12 +3799,6 @@
       "precio": "32,90 €",
       "url": "https://www.perfumeriaschic.com/p2526617-nina-ricci-lair-du-temps-edt-100ml-tester.html",
       "en_stock": true
-    },
-    "9272201": {
-      "nombre": "ISSEY MIYAKE L´EAU D` ISSEY ROSE &...",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p9272201-issey-miyake-leau-d-issey-rose-rose-edp-90ml-sin-caja.html",
-      "en_stock": false
     },
     "5884031": {
       "nombre": "SISLEY EAU TROPICALE EDT 100ML TESTER",
@@ -4166,12 +4124,6 @@
       "url": "https://www.perfumeriaschic.com/p11814383-mancera-melody-of-the-sun-eau-de-parfum-120-ml.html",
       "en_stock": true
     },
-    "9350433": {
-      "nombre": "GIVENCHY PI EDT 100ML TESTER",
-      "precio": "37,91 €",
-      "url": "https://www.perfumeriaschic.com/p9350433-givenchy-pi-edt-100ml-tester.html",
-      "en_stock": false
-    },
     "11794654": {
       "nombre": "BRIONI EAU DE PARFUM 100ML TESTER",
       "precio": "49,41 €",
@@ -4201,12 +4153,6 @@
       "precio": "74,90 €",
       "url": "https://www.perfumeriaschic.com/p11398077-etat-libre-dorange-the-ghost-in-the-shell-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "11527605": {
-      "nombre": "SIMONE ANDREOLI TULUM JUNGLESCAPE...",
-      "precio": "78,68 €",
-      "url": "https://www.perfumeriaschic.com/p11527605-simone-andreoli-tulum-junglescape-eau-de-parfum-intense-100ml-tester.html",
-      "en_stock": false
     },
     "11760362": {
       "nombre": "SIMONE ANDREOLI SURF THE GINGER WAVE...",
@@ -4472,12 +4418,6 @@
       "url": "https://www.perfumeriaschic.com/p7172654-gucci-bamboo-eau-de-parfum-75ml-tester.html",
       "en_stock": true
     },
-    "11756085": {
-      "nombre": "MONTALE AOUD NIGHT  EDP 100ML TESTER",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p11756085-montale-aoud-night-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "11611642": {
       "nombre": "TIZIANA TERENZI KIRKE OVERDOSE...",
       "precio": "166,95 €",
@@ -4543,12 +4483,6 @@
       "precio": "26,90 €",
       "url": "https://www.perfumeriaschic.com/p10619351-davidoff-cool-water-men-parfum-100ml-tester.html",
       "en_stock": true
-    },
-    "11435167": {
-      "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
-      "precio": "58,57 €",
-      "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
-      "en_stock": false
     },
     "9654811": {
       "nombre": "EIGHT & BOB CHAMPS DE PROVENCE EDP...",
@@ -13238,6 +13172,12 @@
       "url": "https://www.perfumeriaschic.com/p11611204-lacoste-original-eau-de-parfum-100ml-tester.html",
       "en_stock": false
     },
+    "11444718": {
+      "nombre": "NINA RICCI NINA ILLUSION EDP 80ML...",
+      "precio": "37,91 €",
+      "url": "https://www.perfumeriaschic.com/p11444718-nina-ricci-nina-illusion-edp-80ml-tester.html",
+      "en_stock": false
+    },
     "4479554": {
       "nombre": "DIESEL ONLY THE BRAVE EDT 125ML...",
       "precio": "32,95 €",
@@ -13524,6 +13464,12 @@
       "nombre": "CAROLINA HERRERA CH MEN EDT 100 ML...",
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p11791258-carolina-herrera-ch-men-edt-100-ml-tester.html",
+      "en_stock": false
+    },
+    "8895060": {
+      "nombre": "LOEWE ESENCIA EAU DE PARFUM 100ML...",
+      "precio": "59,90 €",
+      "url": "https://www.perfumeriaschic.com/p8895060-loewe-esencia-eau-de-parfum-100ml-tester-formato-2021.html",
       "en_stock": false
     },
     "11805476": {
@@ -14582,6 +14528,12 @@
       "url": "https://www.perfumeriaschic.com/p11426814-xerjoff-golden-moka-parfum-50ml-tester.html",
       "en_stock": false
     },
+    "11407998": {
+      "nombre": "REPLICA MAISON MARGIELA ON A DATE...",
+      "precio": "72,90 €",
+      "url": "https://www.perfumeriaschic.com/p11407998-replica-maison-margiela-on-a-date-eau-de-toilette-100ml-tester.html",
+      "en_stock": false
+    },
     "11493942": {
       "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
       "precio": "98,85 €",
@@ -14952,6 +14904,66 @@
       "nombre": "YVES SAINT LAURENT L´HOMME LE PARFUM...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p8373343-yves-saint-laurent-lhomme-le-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "11829146": {
+      "nombre": "GIORGIO ARMANI ACQUA DI GIO EAU DE...",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829146-giorgio-armani-acqua-di-gio-eau-de-toilette-100-ml-tester.html",
+      "en_stock": false
+    },
+    "11829138": {
+      "nombre": "CAROLINA HERRERA LA BOMBA WILD AMOR...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829138-carolina-herrera-la-bomba-wild-amor-eau-de-parfum-80-ml-tester.html",
+      "en_stock": false
+    },
+    "11646708": {
+      "nombre": "SIMONE ANDREOLI VICEBOMB 100ML TESTER",
+      "precio": "85,41 €",
+      "url": "https://www.perfumeriaschic.com/p11646708-simone-andreoli-vicebomb-100ml-tester.html",
+      "en_stock": false
+    },
+    "11824439": {
+      "nombre": "MILLER HARRIS VETIVER INSOLENT EAU...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p11824439-miller-harris-vetiver-insolent-eau-de-parfum-100-ml-tester.html",
+      "en_stock": false
+    },
+    "11467863": {
+      "nombre": "LOLITA LEMPICKA POUR HOMME EDT 100ML...",
+      "precio": "24,90 €",
+      "url": "https://www.perfumeriaschic.com/p11467863-lolita-lempicka-pour-homme-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "9272201": {
+      "nombre": "ISSEY MIYAKE L´EAU D` ISSEY ROSE &...",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p9272201-issey-miyake-leau-d-issey-rose-rose-edp-90ml-sin-caja.html",
+      "en_stock": false
+    },
+    "11527605": {
+      "nombre": "SIMONE ANDREOLI TULUM JUNGLESCAPE...",
+      "precio": "78,68 €",
+      "url": "https://www.perfumeriaschic.com/p11527605-simone-andreoli-tulum-junglescape-eau-de-parfum-intense-100ml-tester.html",
+      "en_stock": false
+    },
+    "9350433": {
+      "nombre": "GIVENCHY PI EDT 100ML TESTER",
+      "precio": "37,91 €",
+      "url": "https://www.perfumeriaschic.com/p9350433-givenchy-pi-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "11435167": {
+      "nombre": "ETAT LIBRE D´ORANGE RIEN EDP 100ML...",
+      "precio": "58,57 €",
+      "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
+      "en_stock": false
+    },
+    "11756085": {
+      "nombre": "MONTALE AOUD NIGHT  EDP 100ML TESTER",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p11756085-montale-aoud-night-edp-100ml-tester.html",
       "en_stock": false
     },
     "6854886": {
