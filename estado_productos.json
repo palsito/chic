@@ -96,6 +96,12 @@
       "url": "https://www.perfumeriaschic.com/p11637590-boucheron-quatre-pour-homme-edt-100ml.html",
       "en_stock": true
     },
+    "11760373": {
+      "nombre": "KILIAN ANGEL´S SHARE EDP 50ML TESTER",
+      "precio": "149,84 €",
+      "url": "https://www.perfumeriaschic.com/p11760373-kilian-angels-share-edp-50ml-tester.html",
+      "en_stock": true
+    },
     "11827071": {
       "nombre": "SHISEIDO VITAL PERFECTION...",
       "precio": "49,90 €",
@@ -4826,6 +4832,12 @@
       "url": "https://www.perfumeriaschic.com/p11783542-philipp-plein-plein-fatale-silk-eau-de-parfum-90-ml-tester.html",
       "en_stock": true
     },
+    "11783543": {
+      "nombre": "PHILIPP PLEIN NO LIMIT$ DARK...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p11783543-philipp-plein-no-limit-dark-platinum-eau-de-parfum-90-ml-tester.html",
+      "en_stock": true
+    },
     "11784729": {
       "nombre": "GIVENCHY POUR HOMME BLUE LABEL EAU...",
       "precio": "38,90 €",
@@ -5232,6 +5244,12 @@
       "nombre": "ADOLFO DOMINGUEZ BAMBU EDP 120ML...",
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p1987626-adolfo-dominguez-bambu-edt-120ml-tester.html",
+      "en_stock": true
+    },
+    "11760373": {
+      "nombre": "KILIAN ANGEL´S SHARE EDP 50ML TESTER",
+      "precio": "149,84 €",
+      "url": "https://www.perfumeriaschic.com/p11760373-kilian-angels-share-edp-50ml-tester.html",
       "en_stock": true
     },
     "11760363": {
@@ -11484,7 +11502,7 @@
       "nombre": "​PHILIPP PLEIN NO LIMITS PLATINUM...",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p11720844-philipp-plein-no-limits-platinum-edp-90ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11355800": {
       "nombre": "REMINISCENCE ROSE TENTATION EDP...",
@@ -12774,7 +12792,7 @@
       "nombre": "​PHILIPP PLEIN NO LIMITS GOLD EDP...",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p11762598-philipp-plein-no-limits-gold-edp-90ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11415072": {
       "nombre": "REMINISCENCE MUSC CHARNEL EDP 100ML...",
@@ -13872,7 +13890,7 @@
       "nombre": "MONTALE ARABIANS TONKA EDP 100ML...",
       "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p11410303-montale-arabians-tonka-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11412453": {
       "nombre": "ZADIG & VOLTAIRE THIS IS HIM REALLY...",
@@ -13896,7 +13914,7 @@
       "nombre": "PENHALIGON´S PORTRAITS THE...",
       "precio": "134,90 €",
       "url": "https://www.perfumeriaschic.com/p9272056-penhaligons-portraits-the-inimitable-william-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "9566705": {
       "nombre": "PENHALIGON´S PORTRAITS THE...",
@@ -14616,7 +14634,7 @@
       "nombre": "GIARDINI DI TOSCANA BIANCO LATTE...",
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11711349-giardini-di-toscana-bianco-latte-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11795157": {
       "nombre": "GIARDINI DI TOSCANA ORO E MIELE EDP...",
@@ -14832,7 +14850,7 @@
       "nombre": "PENHALIGON´S PORTRAITS THE WORLD...",
       "precio": "134,90 €",
       "url": "https://www.perfumeriaschic.com/p11389983-penhaligons-portraits-the-world-according-to-arthur-edp-75ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11624782": {
       "nombre": "FREDERIC MALLE PORTRAIT OF A LADY...",
@@ -15212,6 +15230,12 @@
       "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
       "precio": "59,40 €",
       "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11760373": {
+      "nombre": "KILIAN ANGEL´S SHARE EDP 50ML TESTER",
+      "precio": "149,84 €",
+      "url": "https://www.perfumeriaschic.com/p11760373-kilian-angels-share-edp-50ml-tester.html",
       "en_stock": true
     },
     "11390018": {
@@ -16304,7 +16328,7 @@
       "nombre": "PENHALIGON´S PORTRAITS THE WORLD...",
       "precio": "134,90 €",
       "url": "https://www.perfumeriaschic.com/p11389983-penhaligons-portraits-the-world-according-to-arthur-edp-75ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11244301": {
       "nombre": "TOM FORD WHITE SUEDE EDP 50ML TESTER",
