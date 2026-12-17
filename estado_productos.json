@@ -5912,6 +5912,12 @@
       "url": "https://www.perfumeriaschic.com/p9861930-rochas-eau-de-rochas-sensuelle-edt-100ml-tester.html",
       "en_stock": false
     },
+    "2512879": {
+      "nombre": "ROBERTO CAVALLI UOMO EDT 100ML TESTER",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p2512879-roberto-cavalli-uomo-edt-100ml-tester.html",
+      "en_stock": true
+    },
     "6426325": {
       "nombre": "CAROLINA HERRERA 212 MEN EDT 100ML...",
       "precio": "39,90 €",
@@ -5965,6 +5971,12 @@
       "precio": "24,90 €",
       "url": "https://www.perfumeriaschic.com/p10475161-rochas-eau-de-rochas-escapade-exotique-edt-100ml-tester.html",
       "en_stock": false
+    },
+    "10459155": {
+      "nombre": "ROBERTO CAVALLI NERO ABSSOLUTO EDP...",
+      "precio": "28,90 €",
+      "url": "https://www.perfumeriaschic.com/p10459155-roberto-cavalli-nero-abssoluto-edp-75ml-tester.html",
+      "en_stock": true
     },
     "10587715": {
       "nombre": "JIMMY CHOO ILLICIT EDP 100ML TESTER",
@@ -6630,7 +6642,7 @@
       "nombre": "ROBERTO CAVALLI PARADISO EDP 75ML...",
       "precio": "28,90 €",
       "url": "https://www.perfumeriaschic.com/p10697538-roberto-cavalli-paradiso-edp-75ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11637740": {
       "nombre": "CALVIN KLEIN CK ONE SHOCK FOR HIM...",
@@ -6826,9 +6838,9 @@
     },
     "11103475": {
       "nombre": "SERGE LUTENS AMBRE SULTAN EDP 50ML...",
-      "precio": "59,90 €",
+      "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11103475-serge-lutens-ambre-sultan-edp-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7038283": {
       "nombre": "TIFFANY & CO INTENSE EDP 75ML TESTER",
@@ -12050,6 +12062,12 @@
       "url": "https://www.perfumeriaschic.com/p11416590-thameen-carved-oud-edp-50ml-tester.html",
       "en_stock": false
     },
+    "11754013": {
+      "nombre": "ROBERTO CAVALLI VERDE ASSOLUTO EDP...",
+      "precio": "36,90 €",
+      "url": "https://www.perfumeriaschic.com/p11754013-roberto-cavalli-verde-assoluto-edp-75ml-tester.html",
+      "en_stock": true
+    },
     "11380044": {
       "nombre": "PENHALIGON´S PORTRAITS THE...",
       "precio": "134,90 €",
@@ -16248,9 +16266,9 @@
     },
     "11103475": {
       "nombre": "SERGE LUTENS AMBRE SULTAN EDP 50ML...",
-      "precio": "59,90 €",
+      "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11103475-serge-lutens-ambre-sultan-edp-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10793347": {
       "nombre": "THE MERCHANT OF VENICE MYSTIC...",
@@ -19627,6 +19645,7 @@
     "ROBERT PIGUET OUD 100ML TESTER",
     "ROBERT PIGUET PETIT FRACAS 100ML...",
     "ROBERTO CAVALLI SERPENTINE EAU DE...",
+    "ROBERTO CAVALLI UOMO EDT 100ML TESTER",
     "ROBERTO CAVALLI VERDE ASSOLUTO EDP...",
     "ROCHAS AUDACE EAU DE PARFUM 90ML...",
     "ROCHAS AUDACE LE PARFUM 100ML TESTER",
