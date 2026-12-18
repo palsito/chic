@@ -3246,6 +3246,18 @@
       "url": "https://www.perfumeriaschic.com/p11671517-the-spirit-of-dubai-bahar-50ml-tester.html",
       "en_stock": true
     },
+    "11726248": {
+      "nombre": "EL GANSO BLUE CODE EDP 100ML TESTER",
+      "precio": "19,92 €",
+      "url": "https://www.perfumeriaschic.com/p11726248-el-ganso-blue-code-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11790689": {
+      "nombre": "SCALPERS THE SPEED CLUB EDP 125ML...",
+      "precio": "19,92 €",
+      "url": "https://www.perfumeriaschic.com/p11790689-scalpers-the-speed-club-edp-125ml-tester.html",
+      "en_stock": true
+    },
     "11829147": {
       "nombre": "MANCERA AOUD EXCLUSIF EDP 60ML",
       "precio": "52,90 €",
@@ -3272,12 +3284,6 @@
       "url": "https://www.perfumeriaschic.com/p11608903-scalpers-the-band-hor-her-edp-100ml-tester.html",
       "en_stock": true
     },
-    "11829802": {
-      "nombre": "ACQUA DI PARMA OUD AMBROSIA EXTRAIT...",
-      "precio": "124,90 €",
-      "url": "https://www.perfumeriaschic.com/p11829802-acqua-di-parma-oud-ambrosia-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
-    },
     "11371503": {
       "nombre": "ADOLFO DOMINGUEZ BERGAMOTA ÁMBAR...",
       "precio": "18,90 €",
@@ -3292,7 +3298,7 @@
     },
     "11790689": {
       "nombre": "SCALPERS THE SPEED CLUB EDP 125ML...",
-      "precio": "22,90 €",
+      "precio": "19,92 €",
       "url": "https://www.perfumeriaschic.com/p11790689-scalpers-the-speed-club-edp-125ml-tester.html",
       "en_stock": true
     },
@@ -11528,6 +11534,12 @@
       "url": "https://www.perfumeriaschic.com/p9678824-mancera-sicily-edp-120ml-tester.html",
       "en_stock": false
     },
+    "11726248": {
+      "nombre": "EL GANSO BLUE CODE EDP 100ML TESTER",
+      "precio": "19,92 €",
+      "url": "https://www.perfumeriaschic.com/p11726248-el-ganso-blue-code-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11418661": {
       "nombre": "MORESQUE MORETA EDP 50ML TESTER",
       "precio": "77,95 €",
@@ -18501,12 +18513,6 @@
       "precio": "52,50 €",
       "url": "https://www.perfumeriaschic.com/p11829179-mancera-wild-candy-edp-60ml.html",
       "en_stock": true
-    },
-    "11829802": {
-      "nombre": "ACQUA DI PARMA OUD AMBROSIA EXTRAIT...",
-      "precio": "124,90 €",
-      "url": "https://www.perfumeriaschic.com/p11829802-acqua-di-parma-oud-ambrosia-extrait-de-parfum-50ml-tester.html",
-      "en_stock": false
     }
   },
   "nombres_ya_notificados": [
@@ -18867,6 +18873,7 @@
     "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
     "EIGHT & BOB PURE VIENNE EDP 100ML...",
     "EL GANSO AFTER GAME EDT 125ML TESTER",
+    "EL GANSO BLUE CODE EDP 100ML TESTER",
     "EL GANSO BRAVO MONSIEUR EDT 125ML...",
     "EL GANSO CIAO BELLA EDT 125ML TESTER",
     "EL GANSO FRIDAY EDITION EDT 125ML...",
