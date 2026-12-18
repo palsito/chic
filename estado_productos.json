@@ -13208,12 +13208,6 @@
       "url": "https://www.perfumeriaschic.com/p10018709-merchant-of-venice-ottoman-amber-edp-100ml-tester.html",
       "en_stock": false
     },
-    "11516271": {
-      "nombre": "PACO RABANNE PURE XS FOR HER EAU DE...",
-      "precio": "38,95 €",
-      "url": "https://www.perfumeriaschic.com/p11516271-paco-rabanne-pure-xs-for-her-eau-de-parfum-50ml.html",
-      "en_stock": false
-    },
     "2511185": {
       "nombre": "MARC JACOBS DAISY DREAM EDT 100ML...",
       "precio": "39,90 €",
@@ -13237,6 +13231,12 @@
       "precio": "28,90 €",
       "url": "https://www.perfumeriaschic.com/p11161894-loccitane-cap-de-cedrat-75-ml-tester.html",
       "en_stock": false
+    },
+    "11781647": {
+      "nombre": "GUCCI FIORI DI NEROLI EDP 100 ML...",
+      "precio": "118,90 €",
+      "url": "https://www.perfumeriaschic.com/p11781647-gucci-fiori-di-neroli-edp-100-ml-tester.html",
+      "en_stock": true
     },
     "10680259": {
       "nombre": "CALVIN KLEIN ETERNITY MEN PARFUM...",
@@ -13404,7 +13404,7 @@
       "nombre": "ISSEY MIYAKE LE SEL D'ISSEY EAU DE...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p11556743-issey-miyake-le-sel-dissey-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11406806": {
       "nombre": "BOIS 1920 RELATIVAMENTE ROSSO EAU DE...",
@@ -13495,6 +13495,12 @@
       "precio": "147,16 €",
       "url": "https://www.perfumeriaschic.com/p10880052-dusita-issara-extrait-de-parfum-50ml-tester.html",
       "en_stock": false
+    },
+    "7772791": {
+      "nombre": "PRADA INFUSION DE CEDRE EDP 100ML...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p7772791-prada-infusion-diris-cedre-edp-100ml-sin-caja.html",
+      "en_stock": true
     },
     "11244377": {
       "nombre": "TOM FORD NOIR EXREME EDP 100ML SIN...",
@@ -13928,12 +13934,6 @@
       "url": "https://www.perfumeriaschic.com/p9566705-penhaligons-portraits-the-bewitching-yasmine-edp-75ml.html",
       "en_stock": false
     },
-    "10954924": {
-      "nombre": "CREED MILLÉSIME IMPÉRIAL EDP 100ML...",
-      "precio": "154,90 €",
-      "url": "https://www.perfumeriaschic.com/p10954924-creed-millesime-imperial-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "8732802": {
       "nombre": "MONTALE BLACK AOUD EDP 100ML TESTER",
       "precio": "68,90 €",
@@ -14053,6 +14053,12 @@
       "precio": "154,90 €",
       "url": "https://www.perfumeriaschic.com/p11548585-bond-no-9-tribeca-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11664033": {
+      "nombre": "D.S.&DURGA NOTORIOUS OUD EDP 50ML...",
+      "precio": "104,90 €",
+      "url": "https://www.perfumeriaschic.com/p11664033-d-s-durga-notorious-oud-edp-50ml-tester.html",
+      "en_stock": true
     },
     "7315834": {
       "nombre": "JIMMY CHOO EDT 100ML TESTER",
@@ -14214,12 +14220,6 @@
       "nombre": "YVES SAINT LAUREN OPIUM POUR HOMME...",
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p8152274-yves-saint-lauren-opium-pour-homme-edt-50ml-tester.html",
-      "en_stock": false
-    },
-    "11384384": {
-      "nombre": "PACO RABANNE OLYMPEA PARFUM 80ML...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11384384-paco-rabanne-olympea-parfum-80ml-tester.html",
       "en_stock": false
     },
     "11732562": {
@@ -14984,6 +14984,12 @@
       "url": "https://www.perfumeriaschic.com/p11756085-montale-aoud-night-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11829138": {
+      "nombre": "CAROLINA HERRERA LA BOMBA WILD AMOR...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829138-carolina-herrera-la-bomba-wild-amor-eau-de-parfum-80-ml-tester.html",
+      "en_stock": true
+    },
     "11389983": {
       "nombre": "PENHALIGON´S PORTRAITS THE WORLD...",
       "precio": "134,90 €",
@@ -15007,6 +15013,12 @@
       "precio": "17,91 €",
       "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
       "en_stock": false
+    },
+    "7883690": {
+      "nombre": "GUERLAIN L´HOMME IDEAL EDP 100ML...",
+      "precio": "44,90 €",
+      "url": "https://www.perfumeriaschic.com/p7883690-guerlain-lhomme-ideal-edp-100ml-tester.html",
+      "en_stock": true
     },
     "11829866": {
       "nombre": "ADOLFO DOMINGUEZ AMBAR NEGRO ELIXIR...",
@@ -18286,6 +18298,12 @@
       "url": "https://www.perfumeriaschic.com/p11548585-bond-no-9-tribeca-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11664033": {
+      "nombre": "D.S.&DURGA NOTORIOUS OUD EDP 50ML...",
+      "precio": "104,90 €",
+      "url": "https://www.perfumeriaschic.com/p11664033-d-s-durga-notorious-oud-edp-50ml-tester.html",
+      "en_stock": true
+    },
     "10780088": {
       "nombre": "XERJOFF DON EDP 100ML TESTER",
       "precio": "148,95 €",
@@ -19029,6 +19047,7 @@
     "GUERLAIN INSOLENCE EDP 100ML TESTER",
     "GUERLAIN L'INSTANT DE GUERLAIN EDP...",
     "GUERLAIN L'INSTANT MAGIC EDP 75ML...",
+    "GUERLAIN L´HOMME IDEAL EDP 100ML...",
     "GUERLAIN SAMSARA EDP 75ML TESTER",
     "GUERLAIN VETIVER EDT 100ML TESTER",
     "GUERLAIN VETIVER PARFUM 100 ML TESTER",
