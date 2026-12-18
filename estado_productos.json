@@ -748,7 +748,7 @@
       "nombre": "MANDARINA DUCK BLACK EDT 100ML TESTER",
       "precio": "10,97 €",
       "url": "https://www.perfumeriaschic.com/p7472687-mandarina-duck-pure-black-edt-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11530851": {
       "nombre": "ADOLFO DOMINGUEZ ADN ROSA SPICY EDP...",
@@ -3308,12 +3308,6 @@
       "url": "https://www.perfumeriaschic.com/p11704505-eight-bob-pure-vienne-edp-100ml-tester.html",
       "en_stock": true
     },
-    "11829231": {
-      "nombre": "DKNY WOMEN SKYLINE EAU DE PARFUM 100...",
-      "precio": "28,90 €",
-      "url": "https://www.perfumeriaschic.com/p11829231-dkny-women-skyline-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
     "7317846": {
       "nombre": "MANCERA AOUD CAFE EDP 60 ML",
       "precio": "48,90 €",
@@ -3451,12 +3445,6 @@
       "precio": "28,95 €",
       "url": "https://www.perfumeriaschic.com/p8900892-montblanc-explorer-ultra-blue-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "10843344": {
-      "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
-      "precio": "17,91 €",
-      "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
-      "en_stock": false
     },
     "10119806": {
       "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
@@ -4164,7 +4152,7 @@
       "nombre": "MANDARINA DUCK BLACK EDT 100ML TESTER",
       "precio": "10,97 €",
       "url": "https://www.perfumeriaschic.com/p7472687-mandarina-duck-pure-black-edt-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11814289": {
       "nombre": "MONTALE PRETTY FRUITY EAU DE PARFUM...",
@@ -14976,6 +14964,18 @@
       "nombre": "PENHALIGON´S PORTRAITS THE...",
       "precio": "134,90 €",
       "url": "https://www.perfumeriaschic.com/p9272056-penhaligons-portraits-the-inimitable-william-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11829231": {
+      "nombre": "DKNY WOMEN SKYLINE EAU DE PARFUM 100...",
+      "precio": "28,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829231-dkny-women-skyline-eau-de-parfum-100-ml-tester.html",
+      "en_stock": false
+    },
+    "10843344": {
+      "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
+      "precio": "17,91 €",
+      "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
       "en_stock": false
     },
     "6854886": {
