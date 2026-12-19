@@ -15068,16 +15068,16 @@
       "url": "https://www.perfumeriaschic.com/p7781259-nasomatto-pardon-extrait-de-parfum-30ml-tester.html",
       "en_stock": false
     },
-    "6234338": {
-      "nombre": "CACHAREL YES I AM PINK FIRST EDP...",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p6234338-cacharel-yes-i-am-pink-first-edp-50ml-tester.html",
-      "en_stock": false
-    },
     "5865574": {
       "nombre": "LACOSTE L. 12.12 POUR LUI EAU...",
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p5865574-lacoste-l-12-12-pour-lui-eau-fraiche-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "6234338": {
+      "nombre": "CACHAREL YES I AM PINK FIRST EDP...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p6234338-cacharel-yes-i-am-pink-first-edp-50ml-tester.html",
       "en_stock": false
     },
     "10518032": {
@@ -15194,20 +15194,62 @@
       "url": "https://www.perfumeriaschic.com/p10690572-rochas-mademoiselle-couture-edp-90ml-tester.html",
       "en_stock": false
     },
-    "11468283": {
-      "nombre": "LACOSTE L. 12.12 ROSE FOR HER EAU DE...",
-      "precio": "36,90 €",
-      "url": "https://www.perfumeriaschic.com/p11468283-lacoste-l-12-12-rose-for-her-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "7782288": {
       "nombre": "MONTALE INTENSE TIARE EDP 100ML...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p7782288-montale-intense-tiare-edp-100ml.html",
       "en_stock": false
+    },
+    "11468283": {
+      "nombre": "LACOSTE L. 12.12 ROSE FOR HER EAU DE...",
+      "precio": "36,90 €",
+      "url": "https://www.perfumeriaschic.com/p11468283-lacoste-l-12-12-rose-for-her-edp-100ml-tester.html",
+      "en_stock": false
     }
   },
   "https://www.perfumeriaschic.com/c462392-perfumes-nicho.html": {
+    "11829179": {
+      "nombre": "MANCERA WILD CANDY EDP 60ML",
+      "precio": "52,50 €",
+      "url": "https://www.perfumeriaschic.com/p11829179-mancera-wild-candy-edp-60ml.html",
+      "en_stock": true
+    },
+    "11829147": {
+      "nombre": "MANCERA AOUD EXCLUSIF EDP 60ML",
+      "precio": "52,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829147-mancera-aoud-exclusif-edp-60ml.html",
+      "en_stock": true
+    },
+    "11704505": {
+      "nombre": "EIGHT & BOB PURE VIENNE EDP 100ML...",
+      "precio": "89,90 €",
+      "url": "https://www.perfumeriaschic.com/p11704505-eight-bob-pure-vienne-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "8252643": {
+      "nombre": "MANCERA WIND WOOD EDP 60ML",
+      "precio": "46,75 €",
+      "url": "https://www.perfumeriaschic.com/p8252643-mancera-wind-wood-edp-60ml.html",
+      "en_stock": true
+    },
+    "11103475": {
+      "nombre": "SERGE LUTENS AMBRE SULTAN EDP 50ML...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11103475-serge-lutens-ambre-sultan-edp-50ml-tester.html",
+      "en_stock": true
+    },
+    "8027089": {
+      "nombre": "MANCERA WILD PYTHON EDP 60ML",
+      "precio": "48,95 €",
+      "url": "https://www.perfumeriaschic.com/p8027089-mancera-wild-python-edp-120ml.html",
+      "en_stock": true
+    },
+    "8149980": {
+      "nombre": "MANCERA CHOCO VIOLET  EDP 60ML",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p8149980-mancera-choco-violet-edp-120ml.html",
+      "en_stock": true
+    },
     "11814250": {
       "nombre": "DANIEL JOSIER STUPID SUGAR DADDY...",
       "precio": "130,00 €",
@@ -15280,12 +15322,6 @@
       "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
       "en_stock": true
     },
-    "11760373": {
-      "nombre": "KILIAN ANGEL´S SHARE EDP 50ML TESTER",
-      "precio": "149,84 €",
-      "url": "https://www.perfumeriaschic.com/p11760373-kilian-angels-share-edp-50ml-tester.html",
-      "en_stock": false
-    },
     "11390018": {
       "nombre": "FREDERIC MALLE BIGARADE CONCENTREE...",
       "precio": "182,90 €",
@@ -15303,12 +15339,6 @@
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p10913391-mancera-aoud-exclusif-edp-120ml.html",
       "en_stock": true
-    },
-    "11374539": {
-      "nombre": "MANCERA TONKA COLA EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
-      "en_stock": false
     },
     "9679705": {
       "nombre": "MANCERA PEARL EDP 120ML",
@@ -15585,12 +15615,6 @@
       "precio": "68,89 €",
       "url": "https://www.perfumeriaschic.com/p11606566-montale-orange-aoud-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "11204999": {
-      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
-      "precio": "149,90 €",
-      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
-      "en_stock": false
     },
     "11509080": {
       "nombre": "ETAT LIBRE D´ORANGE STORY OF YOUR...",
@@ -15940,12 +15964,6 @@
       "url": "https://www.perfumeriaschic.com/p10849488-rosendo-mateu-n2-perfume-100ml.html",
       "en_stock": true
     },
-    "8149980": {
-      "nombre": "MANCERA CHOCO VIOLET  EDP 60ML",
-      "precio": "46,90 €",
-      "url": "https://www.perfumeriaschic.com/p8149980-mancera-choco-violet-edp-120ml.html",
-      "en_stock": true
-    },
     "9566705": {
       "nombre": "PENHALIGON´S PORTRAITS THE...",
       "precio": "134,90 €",
@@ -15987,12 +16005,6 @@
       "precio": "72,90 €",
       "url": "https://www.perfumeriaschic.com/p10447445-van-cleef-arpels-collection-extraordinaire-santal-blanc-edp-75ml-tester.html",
       "en_stock": false
-    },
-    "8027089": {
-      "nombre": "MANCERA WILD PYTHON EDP 60ML",
-      "precio": "48,95 €",
-      "url": "https://www.perfumeriaschic.com/p8027089-mancera-wild-python-edp-120ml.html",
-      "en_stock": true
     },
     "10618106": {
       "nombre": "CARNER BARCELONA SAL Y LIMON EDP...",
@@ -16330,12 +16342,6 @@
       "url": "https://www.perfumeriaschic.com/p10936980-carner-barcelona-el-born-edp-100ml-tester.html",
       "en_stock": false
     },
-    "11103475": {
-      "nombre": "SERGE LUTENS AMBRE SULTAN EDP 50ML...",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p11103475-serge-lutens-ambre-sultan-edp-50ml-tester.html",
-      "en_stock": true
-    },
     "10793347": {
       "nombre": "THE MERCHANT OF VENICE MYSTIC...",
       "precio": "78,90 €",
@@ -16491,12 +16497,6 @@
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p11457949-mancera-gold-prestigium-edp-120ml-tester.html",
       "en_stock": false
-    },
-    "8252643": {
-      "nombre": "MANCERA WIND WOOD EDP 60ML",
-      "precio": "46,75 €",
-      "url": "https://www.perfumeriaschic.com/p8252643-mancera-wind-wood-edp-60ml.html",
-      "en_stock": true
     },
     "9609544": {
       "nombre": "V CANTO MAGNIFICAT EXTRAIT DE PARFUM...",
@@ -18136,12 +18136,6 @@
       "url": "https://www.perfumeriaschic.com/p11450326-montale-sweet-vanilla-edp-100ml-tester.html",
       "en_stock": false
     },
-    "11704505": {
-      "nombre": "EIGHT & BOB PURE VIENNE EDP 100ML...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p11704505-eight-bob-pure-vienne-edp-100ml-tester.html",
-      "en_stock": true
-    },
     "11651459": {
       "nombre": "ESSENTIAL PARFUMS NICE BERGAMOTE EDP...",
       "precio": "49,90 €",
@@ -18526,6 +18520,12 @@
       "url": "https://www.perfumeriaschic.com/p11708203-tiziana-terenzi-smeralda-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
     },
+    "11760373": {
+      "nombre": "KILIAN ANGEL´S SHARE EDP 50ML TESTER",
+      "precio": "149,84 €",
+      "url": "https://www.perfumeriaschic.com/p11760373-kilian-angels-share-edp-50ml-tester.html",
+      "en_stock": false
+    },
     "11664041": {
       "nombre": "M. MICALLEF NOTORIOUS XO EDP 100ML...",
       "precio": "124,87 €",
@@ -18550,17 +18550,17 @@
       "url": "https://www.perfumeriaschic.com/p11398380-carner-barcelona-rock-star-edp-100ml-tester.html",
       "en_stock": false
     },
-    "11829147": {
-      "nombre": "MANCERA AOUD EXCLUSIF EDP 60ML",
-      "precio": "52,90 €",
-      "url": "https://www.perfumeriaschic.com/p11829147-mancera-aoud-exclusif-edp-60ml.html",
-      "en_stock": true
+    "11374539": {
+      "nombre": "MANCERA TONKA COLA EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
+      "en_stock": false
     },
-    "11829179": {
-      "nombre": "MANCERA WILD CANDY EDP 60ML",
-      "precio": "52,50 €",
-      "url": "https://www.perfumeriaschic.com/p11829179-mancera-wild-candy-edp-60ml.html",
-      "en_stock": true
+    "11204999": {
+      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
+      "precio": "149,90 €",
+      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
+      "en_stock": false
     }
   },
   "nombres_ya_notificados": [
