@@ -3269,6 +3269,18 @@
       "precio": "78,68 €",
       "url": "https://www.perfumeriaschic.com/p11527605-simone-andreoli-tulum-junglescape-eau-de-parfum-intense-100ml-tester.html",
       "en_stock": false
+    },
+    "11830789": {
+      "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
+      "precio": "57,90 €",
+      "url": "https://www.perfumeriaschic.com/p11830789-mancera-xplicit-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11830790": {
+      "nombre": "MANCERA ROYAL VANILLA EAU DE PARFUM...",
+      "precio": "56,87 €",
+      "url": "https://www.perfumeriaschic.com/p11830790-mancera-royal-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -15026,6 +15038,18 @@
       "url": "https://www.perfumeriaschic.com/p11708203-tiziana-terenzi-smeralda-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
     },
+    "11830789": {
+      "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
+      "precio": "57,90 €",
+      "url": "https://www.perfumeriaschic.com/p11830789-mancera-xplicit-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11830790": {
+      "nombre": "MANCERA ROYAL VANILLA EAU DE PARFUM...",
+      "precio": "56,87 €",
+      "url": "https://www.perfumeriaschic.com/p11830790-mancera-royal-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
       "precio": "22,97 €",
@@ -18543,6 +18567,18 @@
       "precio": "149,90 €",
       "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11830789": {
+      "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
+      "precio": "57,90 €",
+      "url": "https://www.perfumeriaschic.com/p11830789-mancera-xplicit-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11830790": {
+      "nombre": "MANCERA ROYAL VANILLA EAU DE PARFUM...",
+      "precio": "56,87 €",
+      "url": "https://www.perfumeriaschic.com/p11830790-mancera-royal-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
@@ -19351,6 +19387,7 @@
     "MANCERA ROSES GREEDY EDP 120ML...",
     "MANCERA ROSES JASMINE EDP 120ML...",
     "MANCERA ROSES VANILLE EDP 120ML...",
+    "MANCERA ROYAL VANILLA EAU DE PARFUM...",
     "MANCERA SICILY EDP 120ML TESTER",
     "MANCERA SICILY EDP 60ML",
     "MANCERA SILVER BLUE EDP 120ML TESTER",
@@ -19364,6 +19401,7 @@
     "MANCERA WILD PYTHON EDP 120 ML...",
     "MANCERA WILD PYTHON EDP 60ML",
     "MANCERA WIND WOOD EDP 60ML",
+    "MANCERA XPLICIT VANILLA EAU DE...",
     "MANCERA XPLICIT VANILLA EDP 120ML...",
     "MANDARINA DUCK BLACK EDT 100ML TESTER",
     "MANDARINA DUCK THE DUCKERS...",
