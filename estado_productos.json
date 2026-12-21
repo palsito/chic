@@ -154,7 +154,7 @@
       "nombre": "SHISEIDO VITAL PERFECTION...",
       "precio": "49,90 €",
       "url": "https://www.perfumeriaschic.com/p11827071-shiseido-vital-perfection-concentrated-supreme-cream-50ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "8231057": {
       "nombre": "ISSEY MIYAKE FUSION D´ISSEY EDT...",
@@ -748,7 +748,7 @@
       "nombre": "MANDARINA DUCK BLACK EDT 100ML TESTER",
       "precio": "10,97 €",
       "url": "https://www.perfumeriaschic.com/p7472687-mandarina-duck-pure-black-edt-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11517806": {
       "nombre": "BOND Nº 9´S ISLAND EDP 100ML TESTER",
@@ -3918,7 +3918,7 @@
       "nombre": "NINA RICCI L´AIR DU TEMPS EDT 100ML...",
       "precio": "32,90 €",
       "url": "https://www.perfumeriaschic.com/p2526617-nina-ricci-lair-du-temps-edt-100ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "5884031": {
       "nombre": "SISLEY EAU TROPICALE EDT 100ML TESTER",
@@ -4224,7 +4224,7 @@
       "nombre": "MANDARINA DUCK BLACK EDT 100ML TESTER",
       "precio": "10,97 €",
       "url": "https://www.perfumeriaschic.com/p7472687-mandarina-duck-pure-black-edt-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11814289": {
       "nombre": "MONTALE PRETTY FRUITY EAU DE PARFUM...",
