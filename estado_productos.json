@@ -1632,12 +1632,6 @@
       "url": "https://www.perfumeriaschic.com/p10240056-etro-magot-edt-100ml-tester.html",
       "en_stock": false
     },
-    "1137787": {
-      "nombre": "LOEWE L EDT 30ML",
-      "precio": "16,85 €",
-      "url": "https://www.perfumeriaschic.com/p1137787-loewe-l-edt-30ml.html",
-      "en_stock": false
-    },
     "10517885": {
       "nombre": "CALVIN KLEIN ESCAPE FOR MEN EDT 50ML",
       "precio": "16,95 €",
@@ -2206,12 +2200,6 @@
       "nombre": "DUSITA LA DOUCEUR DE SIAM EAU DE...",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11464346-dusita-la-douceur-de-siam-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
-    },
-    "11643682": {
-      "nombre": "MONTALE SENSUAL INSTINCT EDP 100ML",
-      "precio": "84,50 €",
-      "url": "https://www.perfumeriaschic.com/p11643682-montale-sensual-instinct-edp-100ml.html",
       "en_stock": false
     },
     "10793027": {
@@ -3287,6 +3275,12 @@
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p10679774-daniel-josier-mystery-oud-edp-100ml.html",
       "en_stock": false
+    },
+    "11831124": {
+      "nombre": "MANCERA CRAZY FOR OUD EDP 60ML",
+      "precio": "52,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831124-mancera-crazy-for-oud-edp-60ml.html",
+      "en_stock": true
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -10508,12 +10502,6 @@
       "url": "https://www.perfumeriaschic.com/p11492105-carolina-herrera-confidencial-sandal-ruby-eau-de-parfum-100ml-sin-caja.html",
       "en_stock": false
     },
-    "11643682": {
-      "nombre": "MONTALE SENSUAL INSTINCT EDP 100ML",
-      "precio": "84,50 €",
-      "url": "https://www.perfumeriaschic.com/p11643682-montale-sensual-instinct-edp-100ml.html",
-      "en_stock": false
-    },
     "11662301": {
       "nombre": "MONTALE SOLEIL DE CAPRI EDP 100ML",
       "precio": "69,88 €",
@@ -14144,12 +14132,6 @@
       "url": "https://www.perfumeriaschic.com/p11760352-jovoy-musc-pallas-edp-75ml-tester.html",
       "en_stock": false
     },
-    "11740999": {
-      "nombre": "JOVOY PSYCHEDELIQUE EDP 75ML TESTER",
-      "precio": "98,90 €",
-      "url": "https://www.perfumeriaschic.com/p11740999-jovoy-psychedelique-edp-75ml-tester.html",
-      "en_stock": false
-    },
     "11760356": {
       "nombre": "JOVOY INCIDENT DIPLOMATIQUE EDP 75ML...",
       "precio": "98,90 €",
@@ -15079,6 +15061,18 @@
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
       "en_stock": false
+    },
+    "11831109": {
+      "nombre": "MANCERA FIG ME UP EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831109-mancera-fig-me-up-edp-60ml.html",
+      "en_stock": true
+    },
+    "11831124": {
+      "nombre": "MANCERA CRAZY FOR OUD EDP 60ML",
+      "precio": "52,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831124-mancera-crazy-for-oud-edp-60ml.html",
+      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
@@ -17254,12 +17248,6 @@
       "url": "https://www.perfumeriaschic.com/p11464346-dusita-la-douceur-de-siam-eau-de-parfum-50ml-tester.html",
       "en_stock": false
     },
-    "11643682": {
-      "nombre": "MONTALE SENSUAL INSTINCT EDP 100ML",
-      "precio": "84,50 €",
-      "url": "https://www.perfumeriaschic.com/p11643682-montale-sensual-instinct-edp-100ml.html",
-      "en_stock": false
-    },
     "8362471": {
       "nombre": "THE DIFFERENT COMPANY ADJATAY CUIR...",
       "precio": "74,90 €",
@@ -18615,6 +18603,18 @@
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11398380-carner-barcelona-rock-star-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11831109": {
+      "nombre": "MANCERA FIG ME UP EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831109-mancera-fig-me-up-edp-60ml.html",
+      "en_stock": true
+    },
+    "11831124": {
+      "nombre": "MANCERA CRAZY FOR OUD EDP 60ML",
+      "precio": "52,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831124-mancera-crazy-for-oud-edp-60ml.html",
+      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
@@ -19393,6 +19393,7 @@
     "MANCERA CINQUE TERRE EDP 120ML TESTER",
     "MANCERA COCO VANILLE EDP 120ML TESTER",
     "MANCERA COSMIC PEPPER EDP 60ML",
+    "MANCERA CRAZY FOR OUD EDP 60ML",
     "MANCERA FABULOUS YUZU EDP 120ML...",
     "MANCERA FEMINITY EDP 120ML",
     "MANCERA FEMINITY EDP 120ML TESTER",
