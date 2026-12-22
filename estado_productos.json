@@ -14894,12 +14894,6 @@
       "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
       "en_stock": false
     },
-    "8148511": {
-      "nombre": "GIVENCHY AMARIGE EDT 100ML TESTER",
-      "precio": "39,96 €",
-      "url": "https://www.perfumeriaschic.com/p8148511-givenchy-amarige-edt-100ml-tester.html",
-      "en_stock": false
-    },
     "11539610": {
       "nombre": "SIMONE ANDREOLI MALIBU PARTY IN THE...",
       "precio": "104,90 €",
@@ -15018,7 +15012,7 @@
       "nombre": "KENZO WORLD EDP 75ML TESTER",
       "precio": "39,95 €",
       "url": "https://www.perfumeriaschic.com/p10194803-kenzo-world-edp-75ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11708203": {
       "nombre": "TIZIANA TERENZI SMERALDA EXTRAIT DE...",
