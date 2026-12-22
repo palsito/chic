@@ -132,12 +132,6 @@
       "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
       "en_stock": true
     },
-    "11828304": {
-      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
-      "en_stock": false
-    },
     "11094420": {
       "nombre": "MANCERA COSMIC PEPPER EDP 60ML",
       "precio": "54,80 €",
@@ -228,12 +222,6 @@
       "url": "https://www.perfumeriaschic.com/p11399025-starck-paris-peau-de-pierre-edt-100ml-tester.html",
       "en_stock": true
     },
-    "9680643": {
-      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
-      "precio": "59,95 €",
-      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
-      "en_stock": false
-    },
     "9681989": {
       "nombre": "MANCERA AOUD BLUE NOTES EDP 120ML",
       "precio": "69,75 €",
@@ -305,12 +293,6 @@
       "precio": "23,85 €",
       "url": "https://www.perfumeriaschic.com/p11790692-mary-kay-clinical-solutions-cresveratrol-line-reducer-reductor-de-lineas-de-expresion-15ml.html",
       "en_stock": true
-    },
-    "10681633": {
-      "nombre": "NIGHTOLOGY INTIMATE ELIXIR EDP...",
-      "precio": "56,90 €",
-      "url": "https://www.perfumeriaschic.com/p10681633-nightology-intimate-elixir-edp-100ml-tester.html",
-      "en_stock": false
     },
     "8900892": {
       "nombre": "MONTBLANC EXPLORER ULTRA BLUE EDP...",
@@ -953,12 +935,6 @@
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p11470963-daniel-josier-mai4th-parfum-100ml.html",
       "en_stock": true
-    },
-    "10679774": {
-      "nombre": "DANIEL JOSIER MYSTERY OUD EDP 100ML",
-      "precio": "120,00 €",
-      "url": "https://www.perfumeriaschic.com/p10679774-daniel-josier-mystery-oud-edp-100ml.html",
-      "en_stock": false
     },
     "10679798": {
       "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
@@ -3004,7 +2980,7 @@
       "nombre": "RALPH LAUREN RALPH EDT 100ML TESTER",
       "precio": "34,85 €",
       "url": "https://www.perfumeriaschic.com/p3796559-ralph-laurent-ralph-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11787343": {
       "nombre": "LANCASTER 365 SKIN REPAIR LIPOSOMAL...",
@@ -3275,9 +3251,39 @@
       "precio": "78,68 €",
       "url": "https://www.perfumeriaschic.com/p11527605-simone-andreoli-tulum-junglescape-eau-de-parfum-intense-100ml-tester.html",
       "en_stock": false
+    },
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
+      "en_stock": false
+    },
+    "9680643": {
+      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
+      "precio": "59,95 €",
+      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
+      "en_stock": false
+    },
+    "10681633": {
+      "nombre": "NIGHTOLOGY INTIMATE ELIXIR EDP...",
+      "precio": "56,90 €",
+      "url": "https://www.perfumeriaschic.com/p10681633-nightology-intimate-elixir-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "10679774": {
+      "nombre": "DANIEL JOSIER MYSTERY OUD EDP 100ML",
+      "precio": "120,00 €",
+      "url": "https://www.perfumeriaschic.com/p10679774-daniel-josier-mystery-oud-edp-100ml.html",
+      "en_stock": false
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "10787016": {
+      "nombre": "NIGHTOLOGY VIVID VELVET EDP 100ML...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p10787016-nightology-vivid-velvet-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11830789": {
       "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
       "precio": "57,90 €",
@@ -3638,12 +3644,6 @@
       "url": "https://www.perfumeriaschic.com/p11631383-4711-acqua-colonia-intense-lychee-white-mint-eau-de-cologne-170ml-tester.html",
       "en_stock": true
     },
-    "9680643": {
-      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
-      "precio": "59,95 €",
-      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
-      "en_stock": false
-    },
     "7355413": {
       "nombre": "RALPH LAUREN POLO BLUE GOLD BLEND...",
       "precio": "54,90 €",
@@ -3776,12 +3776,6 @@
       "url": "https://www.perfumeriaschic.com/p10423501-shiseido-ginza-murasaki-edp-90ml-tester.html",
       "en_stock": true
     },
-    "8372134": {
-      "nombre": "SISLEY IZIA LA NUIT EDP 100ML TESTER",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p8372134-sisley-izia-la-nuit-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "8151444": {
       "nombre": "MANCERA VETIVER SENSUEL EDP 120ML",
       "precio": "75,95 €",
@@ -3836,18 +3830,6 @@
       "url": "https://www.perfumeriaschic.com/p10773414-tommy-hilfiger-impact-edt-100ml-4ml-sin-caja.html",
       "en_stock": true
     },
-    "10681633": {
-      "nombre": "NIGHTOLOGY INTIMATE ELIXIR EDP...",
-      "precio": "56,90 €",
-      "url": "https://www.perfumeriaschic.com/p10681633-nightology-intimate-elixir-edp-100ml-tester.html",
-      "en_stock": false
-    },
-    "11662327": {
-      "nombre": "NIGHTOLOGY ENIGMATIC SOUL EDP 100ML...",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p11662327-nightology-enigmatic-soul-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "10953527": {
       "nombre": "NIGHTOLOGY EXQUISITE LILY  EDP 100ML...",
       "precio": "64,90 €",
@@ -3901,12 +3883,6 @@
       "precio": "32,95 €",
       "url": "https://www.perfumeriaschic.com/p11417389-trussardi-primo-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "2526617": {
-      "nombre": "NINA RICCI L´AIR DU TEMPS EDT 100ML...",
-      "precio": "32,90 €",
-      "url": "https://www.perfumeriaschic.com/p2526617-nina-ricci-lair-du-temps-edt-100ml-tester.html",
-      "en_stock": false
     },
     "5884031": {
       "nombre": "SISLEY EAU TROPICALE EDT 100ML TESTER",
@@ -7874,6 +7850,12 @@
       "url": "https://www.perfumeriaschic.com/p10200332-police-to-be-good-vibes-woman-edp-125ml-tester.html",
       "en_stock": false
     },
+    "11034727": {
+      "nombre": "RALPH LAURENT POLO RED PARFUM 125ML...",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p11034727-ralph-laurent-polo-red-parfum-75ml-tester.html",
+      "en_stock": true
+    },
     "7631366": {
       "nombre": "CARTIER DECLARATION EDT 100ML TESTER",
       "precio": "44,90 €",
@@ -11172,7 +11154,7 @@
       "nombre": "RALPH LAUREN POLO BLUE EDP 125ML...",
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p4555216-ralph-laurent-polo-blue-edp-125ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "2521510": {
       "nombre": "LACOSTE LIVE POUR HOMME EDT 100ML...",
@@ -13472,12 +13454,6 @@
       "url": "https://www.perfumeriaschic.com/p11651698-coach-dreams-eau-de-parfum-90ml-tester.html",
       "en_stock": false
     },
-    "10787016": {
-      "nombre": "NIGHTOLOGY VIVID VELVET EDP 100ML...",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p10787016-nightology-vivid-velvet-edp-100ml-tester.html",
-      "en_stock": true
-    },
     "7873632": {
       "nombre": "BURBERRY MR. BURBERRY EDT 100ML...",
       "precio": "38,90 €",
@@ -13654,9 +13630,9 @@
     },
     "3796559": {
       "nombre": "RALPH LAUREN RALPH EDT 100ML TESTER",
-      "precio": "34,85 €",
+      "precio": "35,90 €",
       "url": "https://www.perfumeriaschic.com/p3796559-ralph-laurent-ralph-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10077269": {
       "nombre": "JULIETTE HAS A GUN SUNNY SIDE UP EDP...",
@@ -14952,6 +14928,36 @@
       "nombre": "TOUS LOVEME THE ONYX EAU DE PARFUM...",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p11208168-tous-loveme-the-onyx-eau-de-parfum-90ml-tester.html",
+      "en_stock": false
+    },
+    "9680643": {
+      "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
+      "precio": "59,95 €",
+      "url": "https://www.perfumeriaschic.com/p9680643-mancera-chocolate-greedy-edp-100ml.html",
+      "en_stock": false
+    },
+    "8372134": {
+      "nombre": "SISLEY IZIA LA NUIT EDP 100ML TESTER",
+      "precio": "89,90 €",
+      "url": "https://www.perfumeriaschic.com/p8372134-sisley-izia-la-nuit-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "10681633": {
+      "nombre": "NIGHTOLOGY INTIMATE ELIXIR EDP...",
+      "precio": "56,90 €",
+      "url": "https://www.perfumeriaschic.com/p10681633-nightology-intimate-elixir-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "11662327": {
+      "nombre": "NIGHTOLOGY ENIGMATIC SOUL EDP 100ML...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11662327-nightology-enigmatic-soul-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "2526617": {
+      "nombre": "NINA RICCI L´AIR DU TEMPS EDT 100ML...",
+      "precio": "32,90 €",
+      "url": "https://www.perfumeriaschic.com/p2526617-nina-ricci-lair-du-temps-edt-100ml-tester.html",
       "en_stock": false
     },
     "11412452": {
