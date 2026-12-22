@@ -2134,7 +2134,7 @@
       "nombre": "DUSITA CAVATINA EAU DE PARFUM 50ML...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p10936995-dusita-cavatina-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11551485": {
       "nombre": "LANCOME RENERGIE C.R.X. TRIPLE SERUM...",
@@ -3070,7 +3070,7 @@
       "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
       "precio": "98,85 €",
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11407998": {
       "nombre": "REPLICA MAISON MARGIELA ON A DATE...",
@@ -6804,7 +6804,7 @@
       "nombre": "FRANCESCA BIANCHI BYZANTINE AMBER...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p11386485-francesca-bianchi-byzantine-amber-extrait-de-parfum-30ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10793347": {
       "nombre": "THE MERCHANT OF VENICE MYSTIC...",
@@ -7698,12 +7698,6 @@
       "nombre": "VAN CLEEF & ARPELS FIRST EDP 100ML...",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p9155326-van-cleef-arpels-collection-extraordinaire-first-edp-100ml-tester.html",
-      "en_stock": false
-    },
-    "10913312": {
-      "nombre": "MONTALE WOOD AND SPICE EDP 100ML...",
-      "precio": "59,90 €",
-      "url": "https://www.perfumeriaschic.com/p10913312-montale-wood-and-spice-edp-100ml-tester.html",
       "en_stock": false
     },
     "10915363": {
@@ -9450,7 +9444,7 @@
       "nombre": "ETRO NECTAR EDP 100ML CAJA DELUXE",
       "precio": "74,90 €",
       "url": "https://www.perfumeriaschic.com/p11421091-etro-nectar-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11529750": {
       "nombre": "ELIZABETH ARDEN 5TH AVENUE EDP 125ML...",
@@ -10206,7 +10200,7 @@
       "nombre": "DUSITA CAVATINA EAU DE PARFUM 50ML...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p10936995-dusita-cavatina-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "9328003": {
       "nombre": "​​FLORIS Nº 89 EDT 100ML TESTER",
@@ -10290,7 +10284,7 @@
       "nombre": "FRANCESCA BIANCHI ETRUSCAN WATER...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p10219684-francesca-bianchi-etruscan-water-extrait-de-parfum-30ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10891468": {
       "nombre": "BOUCHERON EAU DE TOILETTE 100ML...",
@@ -10609,6 +10603,12 @@
       "precio": "12,90 €",
       "url": "https://www.perfumeriaschic.com/p9272065-police-to-be-exotic-jungle-edt-125ml-tester.html",
       "en_stock": false
+    },
+    "11398337": {
+      "nombre": "BOIS 1920 DUROCAFFE EXTRAIT DE...",
+      "precio": "84,90 €",
+      "url": "https://www.perfumeriaschic.com/p11398337-bois-1920-durocaffe-extrait-de-parfum-50ml-tester.html",
+      "en_stock": true
     },
     "9957521": {
       "nombre": "MERCHANT OF VENICE ORIENTAL BLUE TEA...",
@@ -12318,7 +12318,7 @@
       "nombre": "KAJAL DAHAB EDP 100ML TESTER",
       "precio": "134,90 €",
       "url": "https://www.perfumeriaschic.com/p11497124-kajal-dahab-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11615299": {
       "nombre": "POLICE RICH GIRL FOR WOMAN EDP 100ML...",
@@ -12360,7 +12360,7 @@
       "nombre": "CARTHUSIA TERRA MIA EAU DE PARFUM...",
       "precio": "58,90 €",
       "url": "https://www.perfumeriaschic.com/p11421088-carthusia-terra-mia-eau-de-parfum-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11734130": {
       "nombre": "XERJOFF GIBEON EDP 50ML TESTER",
@@ -12948,7 +12948,7 @@
       "nombre": "ETRO PAISLEY EDP 100ML DELUXE",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p8100272-etro-paisley-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10773400": {
       "nombre": "CALVIN KLEIN ETERNITY WOMAN EAU DE...",
@@ -14406,7 +14406,7 @@
       "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
       "precio": "98,85 €",
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11629627": {
       "nombre": "PERRIS MONTECARLO SHINING MOON EAU...",
@@ -16186,12 +16186,6 @@
       "url": "https://www.perfumeriaschic.com/p10949496-creed-virgin-island-water-edp-50ml-tester.html",
       "en_stock": false
     },
-    "10884042": {
-      "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
-      "precio": "98,90 €",
-      "url": "https://www.perfumeriaschic.com/p10884042-houbigant-quelques-fleurs-jardin-secret-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "10982041": {
       "nombre": "THE MERCHANT OF VENICE QUEEN OF THE...",
       "precio": "134,90 €",
@@ -16370,7 +16364,7 @@
       "nombre": "FRANCESCA BIANCHI BYZANTINE AMBER...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p11386485-francesca-bianchi-byzantine-amber-extrait-de-parfum-30ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10936980": {
       "nombre": "CARNER BARCELONA EL BORN EDP 100ML...",
@@ -17174,7 +17168,7 @@
       "nombre": "DUSITA CAVATINA EAU DE PARFUM 50ML...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p10936995-dusita-cavatina-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11012061": {
       "nombre": "NISHANE FAN YOUR FLAMES X EXTRAIT DE...",
@@ -17325,6 +17319,12 @@
       "precio": "99,90 €",
       "url": "https://www.perfumeriaschic.com/p11561322-regalien-diamond-of-velvet-edp-50ml-tester.html",
       "en_stock": false
+    },
+    "11398337": {
+      "nombre": "BOIS 1920 DUROCAFFE EXTRAIT DE...",
+      "precio": "84,90 €",
+      "url": "https://www.perfumeriaschic.com/p11398337-bois-1920-durocaffe-extrait-de-parfum-50ml-tester.html",
+      "en_stock": true
     },
     "10958040": {
       "nombre": "DUSITA LE PAVILLON D'OR EAU DE...",
@@ -17960,7 +17960,7 @@
       "nombre": "KAJAL DAHAB EDP 100ML TESTER",
       "precio": "134,90 €",
       "url": "https://www.perfumeriaschic.com/p11497124-kajal-dahab-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11756078": {
       "nombre": "CARTHUSIA GELSOMINI DI CAPRI EDP...",
@@ -18482,7 +18482,7 @@
       "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
       "precio": "98,85 €",
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11777011": {
       "nombre": "MILLER HARRIS ROSE SILENCE EDP 100ML...",
@@ -18710,6 +18710,7 @@
     "BOHOBOCO SEA SALT CARAMEL 50 ML...",
     "BOIS 1920 CANNABIS LA FRUTTATA EAU...",
     "BOIS 1920 CENTENARIO 100ML TESTER",
+    "BOIS 1920 DUROCAFFE EXTRAIT DE...",
     "BOIS 1920 OLTREMARE EAU DE PARFUM...",
     "BOIS 1920 RELATIVAMENTE ROSSO EAU DE...",
     "BOND NO. 9 THE SCENT OF PEACE FOR...",
