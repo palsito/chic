@@ -3320,6 +3320,18 @@
       "url": "https://www.perfumeriaschic.com/p8338749-cacharel-pour-homme-edt-100ml-sin-caja.html",
       "en_stock": true
     },
+    "11204999": {
+      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
+      "precio": "149,90 €",
+      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11374539": {
+      "nombre": "MANCERA TONKA COLA EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
+      "en_stock": true
+    },
     "3162595": {
       "nombre": "ADOLFO DOMINGUEZ AGUA FRESCA DE...",
       "precio": "18,90 €",
@@ -13464,7 +13476,7 @@
       "nombre": "NIGHTOLOGY VIVID VELVET EDP 100ML...",
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p10787016-nightology-vivid-velvet-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7873632": {
       "nombre": "BURBERRY MR. BURBERRY EDT 100ML...",
@@ -14864,12 +14876,6 @@
       "url": "https://www.perfumeriaschic.com/p2483038-estee-lauder-sensuous-edp-100ml-sin-caja.html",
       "en_stock": false
     },
-    "11374539": {
-      "nombre": "MANCERA TONKA COLA EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
-      "en_stock": true
-    },
     "8148511": {
       "nombre": "GIVENCHY AMARIGE EDT 100ML TESTER",
       "precio": "39,96 €",
@@ -14977,12 +14983,6 @@
       "precio": "18,90 €",
       "url": "https://www.perfumeriaschic.com/p8285920-calvin-klein-ck-everyone-edt-100ml-tester.html",
       "en_stock": false
-    },
-    "11204999": {
-      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
-      "precio": "149,90 €",
-      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
-      "en_stock": true
     },
     "11398380": {
       "nombre": "CARNER BARCELONA ROCK STAR EDP 100ML...",
