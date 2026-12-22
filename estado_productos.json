@@ -880,7 +880,7 @@
       "nombre": "MARC JACOBS DAISY EVER SO FRESH EDP...",
       "precio": "39,51 €",
       "url": "https://www.perfumeriaschic.com/p10784574-marc-jacobs-daisy-ever-so-fresh-edp-125ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11623808": {
       "nombre": "JIMMY CHOO MAN AQUA EAU DE TOILETTE...",
@@ -3290,6 +3290,144 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "10884042": {
+      "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
+      "precio": "98,90 €",
+      "url": "https://www.perfumeriaschic.com/p10884042-houbigant-quelques-fleurs-jardin-secret-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "10219684": {
+      "nombre": "FRANCESCA BIANCHI ETRUSCAN WATER...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p10219684-francesca-bianchi-etruscan-water-extrait-de-parfum-30ml.html",
+      "en_stock": true
+    },
+    "11386485": {
+      "nombre": "FRANCESCA BIANCHI BYZANTINE AMBER...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p11386485-francesca-bianchi-byzantine-amber-extrait-de-parfum-30ml-tester.html",
+      "en_stock": true
+    },
+    "11034727": {
+      "nombre": "RALPH LAURENT POLO RED PARFUM 125ML...",
+      "precio": "46,90 €",
+      "url": "https://www.perfumeriaschic.com/p11034727-ralph-laurent-polo-red-parfum-75ml-tester.html",
+      "en_stock": true
+    },
+    "4555216": {
+      "nombre": "RALPH LAUREN POLO BLUE EDP 125ML...",
+      "precio": "44,90 €",
+      "url": "https://www.perfumeriaschic.com/p4555216-ralph-laurent-polo-blue-edp-125ml-tester.html",
+      "en_stock": true
+    },
+    "8100272": {
+      "nombre": "ETRO PAISLEY EDP 100ML DELUXE",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p8100272-etro-paisley-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11421091": {
+      "nombre": "ETRO NECTAR EDP 100ML CAJA DELUXE",
+      "precio": "74,90 €",
+      "url": "https://www.perfumeriaschic.com/p11421091-etro-nectar-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11493942": {
+      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
+      "precio": "98,85 €",
+      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
+      "en_stock": true
+    },
+    "10936995": {
+      "nombre": "DUSITA CAVATINA EAU DE PARFUM 50ML...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p10936995-dusita-cavatina-eau-de-parfum-50ml-tester.html",
+      "en_stock": true
+    },
+    "11398337": {
+      "nombre": "BOIS 1920 DUROCAFFE EXTRAIT DE...",
+      "precio": "84,90 €",
+      "url": "https://www.perfumeriaschic.com/p11398337-bois-1920-durocaffe-extrait-de-parfum-50ml-tester.html",
+      "en_stock": true
+    },
+    "11783254": {
+      "nombre": "ROSENDO MATEU Nº10 MUSK MUSK MUSK...",
+      "precio": "114,90 €",
+      "url": "https://www.perfumeriaschic.com/p11783254-rosendo-mateu-n%C2%BA10-musk-musk-musk-edp-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11606602": {
+      "nombre": "ROSENDO MATEU 9 EDP 100ML TESTER",
+      "precio": "119,90 €",
+      "url": "https://www.perfumeriaschic.com/p11606602-rosendo-mateu-9-edp-100ml-sin-caja.html",
+      "en_stock": true
+    },
+    "10650240": {
+      "nombre": "ROSENDO MATEU Nº7 PERFUME 100ML...",
+      "precio": "119,89 €",
+      "url": "https://www.perfumeriaschic.com/p10650240-rosendo-mateu-n7-perfume-100ml-sin-caja.html",
+      "en_stock": true
+    },
+    "11366740": {
+      "nombre": "ROSENDO MATEU Nº8 PERFUME 100ML...",
+      "precio": "119,90 €",
+      "url": "https://www.perfumeriaschic.com/p11366740-rosendo-mateu-n8-perfume-100ml-tester.html",
+      "en_stock": true
+    },
+    "10849495": {
+      "nombre": "ROSENDO MATEU Nº3 PERFUME 100ML...",
+      "precio": "114,90 €",
+      "url": "https://www.perfumeriaschic.com/p10849495-rosendo-mateu-n3-perfume-100ml-tester-sin-caja.html",
+      "en_stock": true
+    },
+    "10660411": {
+      "nombre": "ROSENDO MATEU Nº1 PERFUME 100ML...",
+      "precio": "124,90 €",
+      "url": "https://www.perfumeriaschic.com/p10660411-rosendo-mateu-n1-perfume-100ml-sin-caja.html",
+      "en_stock": true
+    },
+    "11712850": {
+      "nombre": "THE SPIRIT OF DUBAI AJYAL EDP 50ML...",
+      "precio": "158,90 €",
+      "url": "https://www.perfumeriaschic.com/p11712850-the-spirit-of-dubai-ajyal-edp-50ml-tester.html",
+      "en_stock": true
+    },
+    "11421088": {
+      "nombre": "CARTHUSIA TERRA MIA EAU DE PARFUM...",
+      "precio": "58,90 €",
+      "url": "https://www.perfumeriaschic.com/p11421088-carthusia-terra-mia-eau-de-parfum-100ml-tester.html",
+      "en_stock": true
+    },
+    "11497124": {
+      "nombre": "KAJAL DAHAB EDP 100ML TESTER",
+      "precio": "134,90 €",
+      "url": "https://www.perfumeriaschic.com/p11497124-kajal-dahab-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "9660058": {
+      "nombre": "M. MICALLEF ROYAL VINTAGE EDP 100ML...",
+      "precio": "109,90 €",
+      "url": "https://www.perfumeriaschic.com/p9660058-m-micallef-royal-vintage-edp-100ml-version-2020-tester.html",
+      "en_stock": true
+    },
+    "11631933": {
+      "nombre": "M. MICALLEF HYPNOTIC MUSK EDP 100ML...",
+      "precio": "129,90 €",
+      "url": "https://www.perfumeriaschic.com/p11631933-m-micallef-hypnotic-musk-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "8610870": {
+      "nombre": "M. MICALLEF DESIRTOXIC EDP 100ML SIN...",
+      "precio": "119,90 €",
+      "url": "https://www.perfumeriaschic.com/p8610870-m-micallef-desirtoxic-edp-100ml-sin-caja.html",
+      "en_stock": true
+    },
+    "11712848": {
+      "nombre": "THE SPIRIT OF DUBAI MEYDAN EDP 50ML...",
+      "precio": "158,90 €",
+      "url": "https://www.perfumeriaschic.com/p11712848-the-spirit-of-dubai-meydan-edp-50ml-tester.html",
+      "en_stock": true
+    },
     "11366739": {
       "nombre": "M. MICALLEF DESIRTOXIC L'INTENSE EDP...",
       "precio": "124,61 €",
@@ -3308,10 +3446,10 @@
       "url": "https://www.perfumeriaschic.com/p11379214-m-micallef-o-feminin-edp-100ml-sin-caja.html",
       "en_stock": true
     },
-    "11493942": {
-      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
-      "precio": "98,85 €",
-      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
+    "11568627": {
+      "nombre": "KENZO L´EAU PURE EAU DE PARFUM 100ML...",
+      "precio": "35,91 €",
+      "url": "https://www.perfumeriaschic.com/p11568627-kenzo-leau-pure-eau-de-parfum-100ml-tester.html",
       "en_stock": true
     },
     "11831109": {
@@ -4818,7 +4956,7 @@
       "nombre": "MARC JACOBS DAISY EVER SO FRESH EDP...",
       "precio": "39,51 €",
       "url": "https://www.perfumeriaschic.com/p10784574-marc-jacobs-daisy-ever-so-fresh-edp-125ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "7026477": {
       "nombre": "ADOLFO DOMINGUEZ AGUA FRESCA AZAHAR...",
@@ -4861,12 +4999,6 @@
       "precio": "22,95 €",
       "url": "https://www.perfumeriaschic.com/p11530853-adolfo-dominguez-adn-sandalo-sacro-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "11791251": {
-      "nombre": "ELIZABETH ARDEN ETERNAL AURA EDP 100...",
-      "precio": "29,95 €",
-      "url": "https://www.perfumeriaschic.com/p11791251-elizabeth-arden-eternal-aura-edp-100-ml-sin-caja.html",
-      "en_stock": false
     },
     "11651700": {
       "nombre": "​PHILIPP PLEIN FATALE ROSE EAU DE...",
@@ -4921,12 +5053,6 @@
       "precio": "29,90 €",
       "url": "https://www.perfumeriaschic.com/p11783542-philipp-plein-plein-fatale-silk-eau-de-parfum-90-ml-tester.html",
       "en_stock": true
-    },
-    "11783543": {
-      "nombre": "PHILIPP PLEIN NO LIMIT$ DARK...",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p11783543-philipp-plein-no-limit-dark-platinum-eau-de-parfum-90-ml-tester.html",
-      "en_stock": false
     },
     "11784729": {
       "nombre": "GIVENCHY POUR HOMME BLUE LABEL EAU...",
@@ -5076,7 +5202,7 @@
       "nombre": "LOEWE AIRE ANTHESIS EDP 100ML TESTER",
       "precio": "59,90 €",
       "url": "https://www.perfumeriaschic.com/p11239777-loewe-aire-anthesis-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11776914": {
       "nombre": "ADOLFO DOMINGUEZ UNICA CORAL EDT...",
@@ -6176,12 +6302,6 @@
       "url": "https://www.perfumeriaschic.com/p10883426-davidoff-cool-water-woman-parfumf-100ml-tester.html",
       "en_stock": false
     },
-    "10884042": {
-      "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
-      "precio": "98,90 €",
-      "url": "https://www.perfumeriaschic.com/p10884042-houbigant-quelques-fleurs-jardin-secret-edp-100ml-tester.html",
-      "en_stock": true
-    },
     "10697549": {
       "nombre": "KENZO JEU D´AMOUR EDT 50ML TESTER",
       "precio": "28,90 €",
@@ -6835,12 +6955,6 @@
       "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p8168857-chanel-n19-eau-de-parfum-100ml.html",
       "en_stock": false
-    },
-    "11386485": {
-      "nombre": "FRANCESCA BIANCHI BYZANTINE AMBER...",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p11386485-francesca-bianchi-byzantine-amber-extrait-de-parfum-30ml-tester.html",
-      "en_stock": true
     },
     "10793347": {
       "nombre": "THE MERCHANT OF VENICE MYSTIC...",
@@ -7903,12 +8017,6 @@
       "precio": "14,90 €",
       "url": "https://www.perfumeriaschic.com/p10200332-police-to-be-good-vibes-woman-edp-125ml-tester.html",
       "en_stock": false
-    },
-    "11034727": {
-      "nombre": "RALPH LAURENT POLO RED PARFUM 125ML...",
-      "precio": "46,90 €",
-      "url": "https://www.perfumeriaschic.com/p11034727-ralph-laurent-polo-red-parfum-75ml-tester.html",
-      "en_stock": true
     },
     "7631366": {
       "nombre": "CARTIER DECLARATION EDT 100ML TESTER",
@@ -9446,12 +9554,6 @@
       "url": "https://www.perfumeriaschic.com/p11510306-4711-acqua-colonia-collection-absolue-noble-rose-edp-100ml-tester.html",
       "en_stock": false
     },
-    "10849495": {
-      "nombre": "ROSENDO MATEU Nº3 PERFUME 100ML...",
-      "precio": "114,90 €",
-      "url": "https://www.perfumeriaschic.com/p10849495-rosendo-mateu-n3-perfume-100ml-tester-sin-caja.html",
-      "en_stock": true
-    },
     "8556261": {
       "nombre": "MANCERA GOLD AOUD EDP 120ML TESTER",
       "precio": "68,90 €",
@@ -9475,12 +9577,6 @@
       "precio": "109,90 €",
       "url": "https://www.perfumeriaschic.com/p11479609-olfactive-studio-iris-shot-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
-    },
-    "11421091": {
-      "nombre": "ETRO NECTAR EDP 100ML CAJA DELUXE",
-      "precio": "74,90 €",
-      "url": "https://www.perfumeriaschic.com/p11421091-etro-nectar-edp-100ml-tester.html",
-      "en_stock": true
     },
     "11529750": {
       "nombre": "ELIZABETH ARDEN 5TH AVENUE EDP 125ML...",
@@ -10226,12 +10322,6 @@
       "url": "https://www.perfumeriaschic.com/p7828742-perris-monte-cacao-azteque-edp-100ml-sin-caja.html",
       "en_stock": false
     },
-    "10936995": {
-      "nombre": "DUSITA CAVATINA EAU DE PARFUM 50ML...",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p10936995-dusita-cavatina-eau-de-parfum-50ml-tester.html",
-      "en_stock": true
-    },
     "9328003": {
       "nombre": "​​FLORIS Nº 89 EDT 100ML TESTER",
       "precio": "49,90 €",
@@ -10309,12 +10399,6 @@
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p11323137-francesca-bianchi-unspoken-musk-extrait-de-parfum-30ml.html",
       "en_stock": false
-    },
-    "10219684": {
-      "nombre": "FRANCESCA BIANCHI ETRUSCAN WATER...",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p10219684-francesca-bianchi-etruscan-water-extrait-de-parfum-30ml.html",
-      "en_stock": true
     },
     "10891468": {
       "nombre": "BOUCHERON EAU DE TOILETTE 100ML...",
@@ -10628,12 +10712,6 @@
       "url": "https://www.perfumeriaschic.com/p9272065-police-to-be-exotic-jungle-edt-125ml-tester.html",
       "en_stock": false
     },
-    "11398337": {
-      "nombre": "BOIS 1920 DUROCAFFE EXTRAIT DE...",
-      "precio": "84,90 €",
-      "url": "https://www.perfumeriaschic.com/p11398337-bois-1920-durocaffe-extrait-de-parfum-50ml-tester.html",
-      "en_stock": true
-    },
     "9957521": {
       "nombre": "MERCHANT OF VENICE ORIENTAL BLUE TEA...",
       "precio": "98,90 €",
@@ -10723,12 +10801,6 @@
       "precio": "77,88 €",
       "url": "https://www.perfumeriaschic.com/p11662297-montale-oud-tobacco-edp-100ml.html",
       "en_stock": false
-    },
-    "10660411": {
-      "nombre": "ROSENDO MATEU Nº1 PERFUME 100ML...",
-      "precio": "124,90 €",
-      "url": "https://www.perfumeriaschic.com/p10660411-rosendo-mateu-n1-perfume-100ml-sin-caja.html",
-      "en_stock": true
     },
     "11606605": {
       "nombre": "ACQUA DI PARMA BLU MEDITERRANEO...",
@@ -11036,12 +11108,6 @@
       "url": "https://www.perfumeriaschic.com/p11440619-loewe-earth-elixir-edp-100ml-tester.html",
       "en_stock": false
     },
-    "9660058": {
-      "nombre": "M. MICALLEF ROYAL VINTAGE EDP 100ML...",
-      "precio": "109,90 €",
-      "url": "https://www.perfumeriaschic.com/p9660058-m-micallef-royal-vintage-edp-100ml-version-2020-tester.html",
-      "en_stock": true
-    },
     "5060379": {
       "nombre": "PACO RABANNE BLACK XS FOR HIM EDT...",
       "precio": "38,90 €",
@@ -11192,12 +11258,6 @@
       "url": "https://www.perfumeriaschic.com/p10886951-lacoste-l-12-12-blanc-for-him-edp-100ml-tester.html",
       "en_stock": false
     },
-    "4555216": {
-      "nombre": "RALPH LAUREN POLO BLUE EDP 125ML...",
-      "precio": "44,90 €",
-      "url": "https://www.perfumeriaschic.com/p4555216-ralph-laurent-polo-blue-edp-125ml-tester.html",
-      "en_stock": true
-    },
     "2521510": {
       "nombre": "LACOSTE LIVE POUR HOMME EDT 100ML...",
       "precio": "36,90 €",
@@ -11215,12 +11275,6 @@
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p10793032-guy-laroche-fidji-edt-100ml-tester.html",
       "en_stock": false
-    },
-    "11712850": {
-      "nombre": "THE SPIRIT OF DUBAI AJYAL EDP 50ML...",
-      "precio": "158,90 €",
-      "url": "https://www.perfumeriaschic.com/p11712850-the-spirit-of-dubai-ajyal-edp-50ml-tester.html",
-      "en_stock": true
     },
     "10049671": {
       "nombre": "NASOMATTO NARCOTIC VENUS  EXTRAIT DE...",
@@ -11617,12 +11671,6 @@
       "precio": "104,90 €",
       "url": "https://www.perfumeriaschic.com/p11417522-thameen-green-pearl-edp-50ml-tester.html",
       "en_stock": false
-    },
-    "11366740": {
-      "nombre": "ROSENDO MATEU Nº8 PERFUME 100ML...",
-      "precio": "119,90 €",
-      "url": "https://www.perfumeriaschic.com/p11366740-rosendo-mateu-n8-perfume-100ml-tester.html",
-      "en_stock": true
     },
     "4555894": {
       "nombre": "DIESEL ONLY THE BRAVE TATTOO EDT...",
@@ -15018,6 +15066,18 @@
       "nombre": "JIMMY CHOO I WANT CHOO FOREVER EDP...",
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
+      "en_stock": false
+    },
+    "11783543": {
+      "nombre": "PHILIPP PLEIN NO LIMIT$ DARK...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p11783543-philipp-plein-no-limit-dark-platinum-eau-de-parfum-90-ml-tester.html",
+      "en_stock": false
+    },
+    "11791251": {
+      "nombre": "ELIZABETH ARDEN ETERNAL AURA EDP 100...",
+      "precio": "29,95 €",
+      "url": "https://www.perfumeriaschic.com/p11791251-elizabeth-arden-eternal-aura-edp-100-ml-sin-caja.html",
       "en_stock": false
     },
     "6854886": {
@@ -19755,6 +19815,7 @@
     "ROOM 1015 PURPLE MANTRA EDP 100ML...",
     "ROOM 1015 WAVECHILD EDP 100 ML TESTER",
     "ROSENDO MATEU 9 EDP 100ML SIN CAJA",
+    "ROSENDO MATEU 9 EDP 100ML TESTER",
     "ROSENDO MATEU FRESH OUD EDP 100ML...",
     "ROSENDO MATEU INCENSE WOOD EDP 100ML",
     "ROSENDO MATEU Nº10 MUSK MUSK MUSK...",
