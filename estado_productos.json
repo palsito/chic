@@ -3276,6 +3276,12 @@
       "url": "https://www.perfumeriaschic.com/p10679774-daniel-josier-mystery-oud-edp-100ml.html",
       "en_stock": false
     },
+    "11831109": {
+      "nombre": "MANCERA FIG ME UP EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831109-mancera-fig-me-up-edp-60ml.html",
+      "en_stock": true
+    },
     "11831124": {
       "nombre": "MANCERA CRAZY FOR OUD EDP 60ML",
       "precio": "52,90 €",
@@ -3284,11 +3290,17 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
-    "10787016": {
-      "nombre": "NIGHTOLOGY VIVID VELVET EDP 100ML...",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p10787016-nightology-vivid-velvet-edp-100ml-tester.html",
-      "en_stock": false
+    "11831109": {
+      "nombre": "MANCERA FIG ME UP EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831109-mancera-fig-me-up-edp-60ml.html",
+      "en_stock": true
+    },
+    "11831124": {
+      "nombre": "MANCERA CRAZY FOR OUD EDP 60ML",
+      "precio": "52,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831124-mancera-crazy-for-oud-edp-60ml.html",
+      "en_stock": true
     },
     "11830789": {
       "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
@@ -14132,6 +14144,12 @@
       "url": "https://www.perfumeriaschic.com/p11760352-jovoy-musc-pallas-edp-75ml-tester.html",
       "en_stock": false
     },
+    "11740999": {
+      "nombre": "JOVOY PSYCHEDELIQUE EDP 75ML TESTER",
+      "precio": "98,90 €",
+      "url": "https://www.perfumeriaschic.com/p11740999-jovoy-psychedelique-edp-75ml-tester.html",
+      "en_stock": false
+    },
     "11760356": {
       "nombre": "JOVOY INCIDENT DIPLOMATIQUE EDP 75ML...",
       "precio": "98,90 €",
@@ -15061,18 +15079,6 @@
       "precio": "44,90 €",
       "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
       "en_stock": false
-    },
-    "11831109": {
-      "nombre": "MANCERA FIG ME UP EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11831109-mancera-fig-me-up-edp-60ml.html",
-      "en_stock": true
-    },
-    "11831124": {
-      "nombre": "MANCERA CRAZY FOR OUD EDP 60ML",
-      "precio": "52,90 €",
-      "url": "https://www.perfumeriaschic.com/p11831124-mancera-crazy-for-oud-edp-60ml.html",
-      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
