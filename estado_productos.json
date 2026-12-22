@@ -1,5 +1,11 @@
 {
   "https://www.perfumeriaschic.com/c328441-ofertas-semanales.html": {
+    "11374539": {
+      "nombre": "MANCERA TONKA COLA EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
+      "en_stock": true
+    },
     "11830789": {
       "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
       "precio": "57,90 €",
@@ -952,7 +958,7 @@
       "nombre": "DANIEL JOSIER MYSTERY OUD EDP 100ML",
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p10679774-daniel-josier-mystery-oud-edp-100ml.html",
-      "en_stock": true
+      "en_stock": false
     },
     "10679798": {
       "nombre": "DANIEL JOSIER GREEN LEATHER EDP...",
@@ -3203,12 +3209,6 @@
       "precio": "85,41 €",
       "url": "https://www.perfumeriaschic.com/p11646708-simone-andreoli-vicebomb-100ml-tester.html",
       "en_stock": false
-    },
-    "11374539": {
-      "nombre": "MANCERA TONKA COLA EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
-      "en_stock": true
     },
     "10843344": {
       "nombre": "TOUS KIDS BOY EDT 100ML TESTER",
@@ -15202,6 +15202,30 @@
     }
   },
   "https://www.perfumeriaschic.com/c462392-perfumes-nicho.html": {
+    "11374539": {
+      "nombre": "MANCERA TONKA COLA EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
+      "en_stock": true
+    },
+    "11204999": {
+      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
+      "precio": "149,90 €",
+      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11830789": {
+      "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
+      "precio": "57,90 €",
+      "url": "https://www.perfumeriaschic.com/p11830789-mancera-xplicit-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11830790": {
+      "nombre": "MANCERA ROYAL VANILLA EAU DE PARFUM...",
+      "precio": "56,87 €",
+      "url": "https://www.perfumeriaschic.com/p11830790-mancera-royal-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
     "11829179": {
       "nombre": "MANCERA WILD CANDY EDP 60ML",
       "precio": "52,50 €",
@@ -15680,7 +15704,7 @@
       "nombre": "DANIEL JOSIER MYSTERY OUD EDP 100ML",
       "precio": "120,00 €",
       "url": "https://www.perfumeriaschic.com/p10679774-daniel-josier-mystery-oud-edp-100ml.html",
-      "en_stock": true
+      "en_stock": false
     },
     "10683607": {
       "nombre": "DANIEL JOSIER VETIVER EDP 100ML",
@@ -18537,30 +18561,6 @@
       "precio": "84,90 €",
       "url": "https://www.perfumeriaschic.com/p11398380-carner-barcelona-rock-star-edp-100ml-tester.html",
       "en_stock": false
-    },
-    "11374539": {
-      "nombre": "MANCERA TONKA COLA EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
-      "en_stock": true
-    },
-    "11204999": {
-      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
-      "precio": "149,90 €",
-      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
-      "en_stock": true
-    },
-    "11830789": {
-      "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
-      "precio": "57,90 €",
-      "url": "https://www.perfumeriaschic.com/p11830789-mancera-xplicit-vanilla-eau-de-parfum-60-ml.html",
-      "en_stock": true
-    },
-    "11830790": {
-      "nombre": "MANCERA ROYAL VANILLA EAU DE PARFUM...",
-      "precio": "56,87 €",
-      "url": "https://www.perfumeriaschic.com/p11830790-mancera-royal-vanilla-eau-de-parfum-60-ml.html",
-      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
