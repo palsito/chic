@@ -2956,7 +2956,7 @@
       "nombre": "M. MICALLEF DESIRTOXIC L'INTENSE EDP...",
       "precio": "124,61 €",
       "url": "https://www.perfumeriaschic.com/p11366739-m-micallef-desirtoxic-lintense-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11787342": {
       "nombre": "MOROCCANOIL TREATMENT LIGHT 100ML...",
@@ -3034,7 +3034,7 @@
       "nombre": "M. MICALLEF REDCOLORADO EDP 100ML...",
       "precio": "109,91 €",
       "url": "https://www.perfumeriaschic.com/p11138917-m-micallef-redcolorado-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11623712": {
       "nombre": "NUXE SUPER SERUM [10] ANTIEDAD...",
@@ -3058,7 +3058,7 @@
       "nombre": "M. MICALLEF O FEMININ EDP 100ML...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11379214-m-micallef-o-feminin-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11311695": {
       "nombre": "ROCHAS EAU DE ROCHAS ORANGE HORIZON...",
@@ -6140,12 +6140,6 @@
       "url": "https://www.perfumeriaschic.com/p10883426-davidoff-cool-water-woman-parfumf-100ml-tester.html",
       "en_stock": false
     },
-    "10884042": {
-      "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
-      "precio": "98,90 €",
-      "url": "https://www.perfumeriaschic.com/p10884042-houbigant-quelques-fleurs-jardin-secret-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "10697549": {
       "nombre": "KENZO JEU D´AMOUR EDT 50ML TESTER",
       "precio": "28,90 €",
@@ -7700,6 +7694,12 @@
       "url": "https://www.perfumeriaschic.com/p9155326-van-cleef-arpels-collection-extraordinaire-first-edp-100ml-tester.html",
       "en_stock": false
     },
+    "10913312": {
+      "nombre": "MONTALE WOOD AND SPICE EDP 100ML...",
+      "precio": "59,90 €",
+      "url": "https://www.perfumeriaschic.com/p10913312-montale-wood-and-spice-edp-100ml-tester.html",
+      "en_stock": false
+    },
     "10915363": {
       "nombre": "MOLINARD SANTAL INSOLENT EAU DE...",
       "precio": "34,90 €",
@@ -9020,12 +9020,6 @@
       "url": "https://www.perfumeriaschic.com/p10517981-rochas-mademoiselle-edt-90ml-tester.html",
       "en_stock": false
     },
-    "10886953": {
-      "nombre": "M. MICALLEF YLANG IN GOLD NECTAR DE...",
-      "precio": "78,90 €",
-      "url": "https://www.perfumeriaschic.com/p10886953-m-micallef-ylang-in-gold-nectar-edp-30ml-edition-speciale-tester.html",
-      "en_stock": false
-    },
     "8367169": {
       "nombre": "CAROLINA HERRERA BAD BOY LE PARFUM...",
       "precio": "59,90 €",
@@ -9414,7 +9408,7 @@
       "nombre": "ROSENDO MATEU Nº3 PERFUME 100ML...",
       "precio": "114,90 €",
       "url": "https://www.perfumeriaschic.com/p10849495-rosendo-mateu-n3-perfume-100ml-tester-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "8556261": {
       "nombre": "MANCERA GOLD AOUD EDP 120ML TESTER",
@@ -9468,12 +9462,6 @@
       "nombre": "LANCOME IDOLE AURA EDP 50 ML TESTER",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p10846842-lancome-idole-aura-edp-50-ml-tester.html",
-      "en_stock": false
-    },
-    "10846867": {
-      "nombre": "M. MICALLEF PURE EXTREME NECTAR 30ML...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p10846867-m-micallef-pure-extreme-nectar-30ml-tester.html",
       "en_stock": false
     },
     "9401543": {
@@ -10701,10 +10689,10 @@
       "en_stock": false
     },
     "10660411": {
-      "nombre": "ROSENDO MATEU Nº1 PERFUME 100ML SIN...",
+      "nombre": "ROSENDO MATEU Nº1 PERFUME 100ML...",
       "precio": "124,90 €",
       "url": "https://www.perfumeriaschic.com/p10660411-rosendo-mateu-n1-perfume-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11606605": {
       "nombre": "ACQUA DI PARMA BLU MEDITERRANEO...",
@@ -11016,7 +11004,7 @@
       "nombre": "M. MICALLEF ROYAL VINTAGE EDP 100ML...",
       "precio": "109,90 €",
       "url": "https://www.perfumeriaschic.com/p9660058-m-micallef-royal-vintage-edp-100ml-version-2020-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "5060379": {
       "nombre": "PACO RABANNE BLACK XS FOR HIM EDT...",
@@ -11190,6 +11178,12 @@
       "nombre": "GUY LAROCHE FIDJI EDT 100ML TESTER",
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p10793032-guy-laroche-fidji-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "11712850": {
+      "nombre": "THE SPIRIT OF DUBAI AJYAL EDP 50ML...",
+      "precio": "158,90 €",
+      "url": "https://www.perfumeriaschic.com/p11712850-the-spirit-of-dubai-ajyal-edp-50ml-tester.html",
       "en_stock": false
     },
     "10049671": {
@@ -11589,10 +11583,10 @@
       "en_stock": false
     },
     "11366740": {
-      "nombre": "ROSENDO MATEU Nº8 PERFUME 100ML SIN...",
+      "nombre": "ROSENDO MATEU Nº8 PERFUME 100ML...",
       "precio": "119,90 €",
       "url": "https://www.perfumeriaschic.com/p11366740-rosendo-mateu-n8-perfume-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "4555894": {
       "nombre": "DIESEL ONLY THE BRAVE TATTOO EDT...",
@@ -12450,7 +12444,7 @@
       "nombre": "M. MICALLEF HYPNOTIC MUSK EDP 100ML...",
       "precio": "129,90 €",
       "url": "https://www.perfumeriaschic.com/p11631933-m-micallef-hypnotic-musk-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11650234": {
       "nombre": "MASQUE MILANO TERRALBA EDP 35ML...",
@@ -12498,7 +12492,7 @@
       "nombre": "M. MICALLEF DESIRTOXIC EDP 100ML SIN...",
       "precio": "119,90 €",
       "url": "https://www.perfumeriaschic.com/p8610870-m-micallef-desirtoxic-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10790512": {
       "nombre": "ISSEY MIYAKE L'EAU D'ISSEY POUR...",
@@ -12915,10 +12909,10 @@
       "en_stock": false
     },
     "10650240": {
-      "nombre": "ROSENDO MATEU Nº7 PERFUME 100ML",
+      "nombre": "ROSENDO MATEU Nº7 PERFUME 100ML...",
       "precio": "119,89 €",
       "url": "https://www.perfumeriaschic.com/p10650240-rosendo-mateu-n7-perfume-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11450326": {
       "nombre": "MONTALE SWEET VANILLA EDP 100ML...",
@@ -13088,6 +13082,12 @@
       "url": "https://www.perfumeriaschic.com/p5468964-yves-saint-laurent-black-opium-edp-90ml-tester.html",
       "en_stock": false
     },
+    "11783254": {
+      "nombre": "ROSENDO MATEU Nº10 MUSK MUSK MUSK...",
+      "precio": "114,90 €",
+      "url": "https://www.perfumeriaschic.com/p11783254-rosendo-mateu-n%C2%BA10-musk-musk-musk-edp-100-ml-tester.html",
+      "en_stock": true
+    },
     "11161894": {
       "nombre": "L´OCCITANE CAP CEDRAT EAU DE...",
       "precio": "28,90 €",
@@ -13149,10 +13149,10 @@
       "en_stock": false
     },
     "11606602": {
-      "nombre": "ROSENDO MATEU 9 EDP 100ML SIN CAJA",
+      "nombre": "ROSENDO MATEU 9 EDP 100ML TESTER",
       "precio": "119,90 €",
       "url": "https://www.perfumeriaschic.com/p11606602-rosendo-mateu-9-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11662335": {
       "nombre": "NIGHTOLOGY ROSE HARMONY EDP 100ML...",
@@ -13470,7 +13470,7 @@
       "nombre": "M. MICALLEF DESIRTOXIC L'INTENSE EDP...",
       "precio": "124,61 €",
       "url": "https://www.perfumeriaschic.com/p11366739-m-micallef-desirtoxic-lintense-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11651698": {
       "nombre": "COACH DREAMS EAU DE PARFUM 90ML...",
@@ -13926,7 +13926,7 @@
       "nombre": "M. MICALLEF REDCOLORADO EDP 100ML...",
       "precio": "109,91 €",
       "url": "https://www.perfumeriaschic.com/p11138917-m-micallef-redcolorado-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10780088": {
       "nombre": "XERJOFF DON EDP 100ML TESTER",
@@ -14202,7 +14202,7 @@
       "nombre": "M. MICALLEF O FEMININ EDP 100ML...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11379214-m-micallef-o-feminin-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "8367648": {
       "nombre": "PERRIS MONTE CARLO YLANG YLANG NOSY...",
@@ -16850,7 +16850,7 @@
       "nombre": "ROSENDO MATEU Nº3 PERFUME 100ML...",
       "precio": "114,90 €",
       "url": "https://www.perfumeriaschic.com/p10849495-rosendo-mateu-n3-perfume-100ml-tester-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11544172": {
       "nombre": "OLFACTIVE STUDIO DANCING LIGHT EDP...",
@@ -16898,12 +16898,6 @@
       "nombre": "NISHANE TEMPFLUO EXTRAIT DE PARFUM...",
       "precio": "127,42 €",
       "url": "https://www.perfumeriaschic.com/p11433823-nishane-tempfluo-extrait-de-parfum-100ml-tester.html",
-      "en_stock": false
-    },
-    "10846867": {
-      "nombre": "M. MICALLEF PURE EXTREME NECTAR 30ML...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p10846867-m-micallef-pure-extreme-nectar-30ml-tester.html",
       "en_stock": false
     },
     "10913303": {
@@ -16997,10 +16991,10 @@
       "en_stock": false
     },
     "11606602": {
-      "nombre": "ROSENDO MATEU 9 EDP 100ML SIN CAJA",
+      "nombre": "ROSENDO MATEU 9 EDP 100ML TESTER",
       "precio": "119,90 €",
       "url": "https://www.perfumeriaschic.com/p11606602-rosendo-mateu-9-edp-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10936983": {
       "nombre": "CARNER BARCELONA LATIN LOVER EDP...",
@@ -17057,10 +17051,10 @@
       "en_stock": false
     },
     "10660411": {
-      "nombre": "ROSENDO MATEU Nº1 PERFUME 100ML SIN...",
+      "nombre": "ROSENDO MATEU Nº1 PERFUME 100ML...",
       "precio": "124,90 €",
       "url": "https://www.perfumeriaschic.com/p10660411-rosendo-mateu-n1-perfume-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10915075": {
       "nombre": "MONTALE SWEET PEONY EDP 100ML TESTER",
@@ -17464,6 +17458,12 @@
       "url": "https://www.perfumeriaschic.com/p10839384-m-micallef-pure-extreme-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11712850": {
+      "nombre": "THE SPIRIT OF DUBAI AJYAL EDP 50ML...",
+      "precio": "158,90 €",
+      "url": "https://www.perfumeriaschic.com/p11712850-the-spirit-of-dubai-ajyal-edp-50ml-tester.html",
+      "en_stock": true
+    },
     "11650237": {
       "nombre": "MASQUE MILANO TIMES SQUARE EDP 100ML...",
       "precio": "104,93 €",
@@ -17675,10 +17675,10 @@
       "en_stock": false
     },
     "11366740": {
-      "nombre": "ROSENDO MATEU Nº8 PERFUME 100ML SIN...",
+      "nombre": "ROSENDO MATEU Nº8 PERFUME 100ML...",
       "precio": "119,90 €",
       "url": "https://www.perfumeriaschic.com/p11366740-rosendo-mateu-n8-perfume-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11366746": {
       "nombre": "V CANTO STRAMONIO EXTRAIT DE PARFUM...",
@@ -18026,7 +18026,7 @@
       "nombre": "M. MICALLEF HYPNOTIC MUSK EDP 100ML...",
       "precio": "129,90 €",
       "url": "https://www.perfumeriaschic.com/p11631933-m-micallef-hypnotic-musk-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "8796047": {
       "nombre": "PERRIS MONTE CARLO BERGAMOTO DI...",
@@ -18155,10 +18155,10 @@
       "en_stock": false
     },
     "10650240": {
-      "nombre": "ROSENDO MATEU Nº7 PERFUME 100ML",
+      "nombre": "ROSENDO MATEU Nº7 PERFUME 100ML...",
       "precio": "119,89 €",
       "url": "https://www.perfumeriaschic.com/p10650240-rosendo-mateu-n7-perfume-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11408459": {
       "nombre": "MONTALE VANILLA CAKE EDP 100ML TESTER",
@@ -18213,6 +18213,12 @@
       "precio": "109,65 €",
       "url": "https://www.perfumeriaschic.com/p11744316-memo-paris-cappadocia-edp-75ml.html",
       "en_stock": false
+    },
+    "11712848": {
+      "nombre": "THE SPIRIT OF DUBAI MEYDAN EDP 50ML...",
+      "precio": "158,90 €",
+      "url": "https://www.perfumeriaschic.com/p11712848-the-spirit-of-dubai-meydan-edp-50ml-tester.html",
+      "en_stock": true
     },
     "11561237": {
       "nombre": "JULIETTE HAS A GUN JULIETTE EDP...",
@@ -18368,7 +18374,7 @@
       "nombre": "M. MICALLEF REDCOLORADO EDP 100ML...",
       "precio": "109,91 €",
       "url": "https://www.perfumeriaschic.com/p11138917-m-micallef-redcolorado-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11529795": {
       "nombre": "JEROBOAM ORIGINO EXTRAIT DE PARFUM...",
@@ -19552,6 +19558,7 @@
     "MONTALE VANILLA EXTASY EDP 100ML...",
     "MONTALE VANILLE ABSOLU EDP 100ML...",
     "MONTALE WILD PEARS EDP 100ML TESTER",
+    "MONTALE WOOD AND SPICE EDP 100ML...",
     "MONTBLANC EMBLEM INTENSE EDT 100 ML...",
     "MONTBLANC EXPLORER EAU DE PARFUM 30...",
     "MONTBLANC EXPLORER EXTREME PARFUM...",
@@ -19845,6 +19852,7 @@
     "THE MERCHANT OF VENICE RED POTION...",
     "THE MERCHANT OF VENICE RENAISSANCE...",
     "THE MERCHANT OF VENICE ROCOCO 26 EDP...",
+    "THE SPIRIT OF DUBAI AJYAL EDP 50ML...",
     "THE SPIRIT OF DUBAI BAHAR 50ML TESTER",
     "THE SPIRIT OF DUBAI MEYDAN EDP 50ML...",
     "THIERRY MUGLER ALIEN EDP 90ML TESTER",
