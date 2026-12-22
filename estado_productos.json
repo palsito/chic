@@ -2052,6 +2052,12 @@
       "url": "https://www.perfumeriaschic.com/p11453741-gritti-venetian-antalya-edp-100ml.html",
       "en_stock": false
     },
+    "10933597": {
+      "nombre": "CLINIQUE AROMATICS ELIXIR EDP 100ML",
+      "precio": "36,89 €",
+      "url": "https://www.perfumeriaschic.com/p10933597-clinique-aromatics-elixir-parfum-100ml.html",
+      "en_stock": true
+    },
     "5339301": {
       "nombre": "DKNY WOMEN EDP 100ML TESTER",
       "precio": "34,90 €",
@@ -6139,6 +6145,12 @@
       "precio": "26,90 €",
       "url": "https://www.perfumeriaschic.com/p10883426-davidoff-cool-water-woman-parfumf-100ml-tester.html",
       "en_stock": false
+    },
+    "10884042": {
+      "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
+      "precio": "98,90 €",
+      "url": "https://www.perfumeriaschic.com/p10884042-houbigant-quelques-fleurs-jardin-secret-edp-100ml-tester.html",
+      "en_stock": true
     },
     "10697549": {
       "nombre": "KENZO JEU D´AMOUR EDT 50ML TESTER",
@@ -11184,7 +11196,7 @@
       "nombre": "THE SPIRIT OF DUBAI AJYAL EDP 50ML...",
       "precio": "158,90 €",
       "url": "https://www.perfumeriaschic.com/p11712850-the-spirit-of-dubai-ajyal-edp-50ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10049671": {
       "nombre": "NASOMATTO NARCOTIC VENUS  EXTRAIT DE...",
@@ -13201,6 +13213,12 @@
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p9072258-adolfo-dominguez-terracota-musk-edp-120ml-tester.html",
       "en_stock": false
+    },
+    "11712848": {
+      "nombre": "THE SPIRIT OF DUBAI MEYDAN EDP 50ML...",
+      "precio": "158,90 €",
+      "url": "https://www.perfumeriaschic.com/p11712848-the-spirit-of-dubai-meydan-edp-50ml-tester.html",
+      "en_stock": true
     },
     "11776938": {
       "nombre": "ADOLFO DOMINGUEZ AGUA FRESCA DE...",
@@ -16186,6 +16204,12 @@
       "url": "https://www.perfumeriaschic.com/p10949496-creed-virgin-island-water-edp-50ml-tester.html",
       "en_stock": false
     },
+    "10884042": {
+      "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
+      "precio": "98,90 €",
+      "url": "https://www.perfumeriaschic.com/p10884042-houbigant-quelques-fleurs-jardin-secret-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "10982041": {
       "nombre": "THE MERCHANT OF VENICE QUEEN OF THE...",
       "precio": "134,90 €",
@@ -18854,6 +18878,7 @@
     "CHLOE ROSE TANGERINE EDT 75ML TESTER",
     "CLARINS AROMA EAU DYNAMISANTE LECHE...",
     "CLARINS NUTRI-LUMIÉRE JOUR CREMA DE...",
+    "CLINIQUE AROMATICS ELIXIR EDP 100ML",
     "COACH DREAMS EAU DE PARFUM 90ML...",
     "COACH DREAMS MOONLIGHT EAU DE PARFUM...",
     "COACH FOR MEN EAU DE TOILETTE 100ML...",
@@ -19138,6 +19163,7 @@
     "HOUBIGANT LA BELLE SAISON EDP 100ML...",
     "HOUBIGANT MON BOUDOIR EDP 100ML...",
     "HOUBIGANT PARIS FOUGERE ROYALE EDP...",
+    "HOUBIGANT QUELQUES FLEURS JARDIN...",
     "HOUBIGANT TABAC NOMADE EDP 100ML...",
     "HOUBIGANT TE AMBRE RUBIS EDP EXTREME...",
     "HUGO BOSS BOTTLED BEYOND PACK EDP...",
