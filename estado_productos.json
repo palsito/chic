@@ -3278,6 +3278,24 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "11830789": {
+      "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
+      "precio": "57,90 €",
+      "url": "https://www.perfumeriaschic.com/p11830789-mancera-xplicit-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "11830790": {
+      "nombre": "MANCERA ROYAL VANILLA EAU DE PARFUM...",
+      "precio": "56,87 €",
+      "url": "https://www.perfumeriaschic.com/p11830790-mancera-royal-vanilla-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "10119806": {
+      "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
+      "precio": "59,40 €",
+      "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11829866": {
       "nombre": "ADOLFO DOMINGUEZ AMBAR NEGRO ELIXIR...",
       "precio": "23,90 €",
@@ -3308,16 +3326,16 @@
       "url": "https://www.perfumeriaschic.com/p3162595-adolfo-dominguez-agua-fresca-de-rosas-edt-120ml-tester.html",
       "en_stock": true
     },
-    "7772791": {
-      "nombre": "PRADA INFUSION DE CEDRE EDP 100ML...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p7772791-prada-infusion-diris-cedre-edp-100ml-sin-caja.html",
-      "en_stock": false
-    },
     "5833483": {
       "nombre": "ELIZABETH ARDEN RED DOOR EDT 100ML...",
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p5833483-elizabeth-arden-red-door-edt-100ml-tester.html",
+      "en_stock": true
+    },
+    "8900892": {
+      "nombre": "MONTBLANC EXPLORER ULTRA BLUE EDP...",
+      "precio": "28,95 €",
+      "url": "https://www.perfumeriaschic.com/p8900892-montblanc-explorer-ultra-blue-edp-100ml-tester.html",
       "en_stock": true
     },
     "11608903": {
@@ -3397,12 +3415,6 @@
       "precio": "28,90 €",
       "url": "https://www.perfumeriaschic.com/p10697538-roberto-cavalli-paradiso-edp-75ml-tester.html",
       "en_stock": true
-    },
-    "11762598": {
-      "nombre": "​PHILIPP PLEIN NO LIMITS GOLD EDP...",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p11762598-philipp-plein-no-limits-gold-edp-90ml-tester.html",
-      "en_stock": false
     },
     "11704505": {
       "nombre": "EIGHT & BOB PURE VIENNE EDP 100ML...",
@@ -3488,16 +3500,16 @@
       "url": "https://www.perfumeriaschic.com/p11828303-mancera-melody-of-the-sun-eau-de-parfum-60-ml.html",
       "en_stock": true
     },
-    "11828304": {
-      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
-      "en_stock": false
-    },
     "11828305": {
       "nombre": "MANCERA AMBERFUL EAU DE PARFUM 60 ML",
       "precio": "49,50 €",
       "url": "https://www.perfumeriaschic.com/p11828305-mancera-amberful-eau-de-parfum-60-ml.html",
+      "en_stock": true
+    },
+    "10194803": {
+      "nombre": "KENZO WORLD EDP 75ML TESTER",
+      "precio": "39,95 €",
+      "url": "https://www.perfumeriaschic.com/p10194803-kenzo-world-edp-75ml-tester.html",
       "en_stock": true
     },
     "11094420": {
@@ -3518,34 +3530,10 @@
       "url": "https://www.perfumeriaschic.com/p11390018-frederic-malle-bigarade-concentree-jean-claude-ellena-edt-100ml-tester.html",
       "en_stock": true
     },
-    "11827197": {
-      "nombre": "MATIERE PREMIERE COLOGNE CEDRAT EAU...",
-      "precio": "134,90 €",
-      "url": "https://www.perfumeriaschic.com/p11827197-matiere-premiere-cologne-cedrat-eau-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
-    "11827200": {
-      "nombre": "MATIERE PREMIERE SANTAL AUSTRAL...",
-      "precio": "184,90 €",
-      "url": "https://www.perfumeriaschic.com/p11827200-matiere-premiere-santal-austral-extrait-de-parfum-100-ml-tester.html",
-      "en_stock": false
-    },
     "8231057": {
       "nombre": "ISSEY MIYAKE FUSION D´ISSEY EDT...",
       "precio": "29,96 €",
       "url": "https://www.perfumeriaschic.com/p8231057-issey-miyake-fusion-de-issey-edt-100ml-tester.html",
-      "en_stock": true
-    },
-    "8900892": {
-      "nombre": "MONTBLANC EXPLORER ULTRA BLUE EDP...",
-      "precio": "28,95 €",
-      "url": "https://www.perfumeriaschic.com/p8900892-montblanc-explorer-ultra-blue-edp-100ml-tester.html",
-      "en_stock": true
-    },
-    "10119806": {
-      "nombre": "EIGHT & BOB NUIT DE MEGÉVE EDP 100ML",
-      "precio": "59,40 €",
-      "url": "https://www.perfumeriaschic.com/p10119806-eight-bob-nuit-de-megeve-edp-100ml-tester.html",
       "en_stock": true
     },
     "11440614": {
@@ -3584,12 +3572,6 @@
       "url": "https://www.perfumeriaschic.com/p11637575-diesel-fuel-for-life-pour-homme-edt-125ml.html",
       "en_stock": true
     },
-    "11826786": {
-      "nombre": "SIMONE ANDREOLI OUD SCANDALOUS...",
-      "precio": "94,90 €",
-      "url": "https://www.perfumeriaschic.com/p11826786-simone-andreoli-oud-scandalous-madness-parfum-nectar-50-ml-tester.html",
-      "en_stock": false
-    },
     "11424764": {
       "nombre": "JUICY COUTURE VIVA LA JUICY SUCRE...",
       "precio": "32,95 €",
@@ -3625,12 +3607,6 @@
       "precio": "72,90 €",
       "url": "https://www.perfumeriaschic.com/p7868210-atkinsons-amber-empire-edt-100ml-tester.html",
       "en_stock": true
-    },
-    "10266964": {
-      "nombre": "JIMMY CHOO I WANT CHOO FOREVER EDP...",
-      "precio": "44,90 €",
-      "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
-      "en_stock": false
     },
     "11783256": {
       "nombre": "BRITNEY SPEARS FANTASY GODDESS EDT...",
@@ -14894,6 +14870,12 @@
       "url": "https://www.perfumeriaschic.com/p11374539-mancera-tonka-cola-edp-60ml.html",
       "en_stock": false
     },
+    "8148511": {
+      "nombre": "GIVENCHY AMARIGE EDT 100ML TESTER",
+      "precio": "39,96 €",
+      "url": "https://www.perfumeriaschic.com/p8148511-givenchy-amarige-edt-100ml-tester.html",
+      "en_stock": false
+    },
     "11539610": {
       "nombre": "SIMONE ANDREOLI MALIBU PARTY IN THE...",
       "precio": "104,90 €",
@@ -15008,29 +14990,53 @@
       "url": "https://www.perfumeriaschic.com/p11398380-carner-barcelona-rock-star-edp-100ml-tester.html",
       "en_stock": false
     },
-    "10194803": {
-      "nombre": "KENZO WORLD EDP 75ML TESTER",
-      "precio": "39,95 €",
-      "url": "https://www.perfumeriaschic.com/p10194803-kenzo-world-edp-75ml-tester.html",
-      "en_stock": true
-    },
     "11708203": {
       "nombre": "TIZIANA TERENZI SMERALDA EXTRAIT DE...",
       "precio": "144,90 €",
       "url": "https://www.perfumeriaschic.com/p11708203-tiziana-terenzi-smeralda-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
     },
-    "11830789": {
-      "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
-      "precio": "57,90 €",
-      "url": "https://www.perfumeriaschic.com/p11830789-mancera-xplicit-vanilla-eau-de-parfum-60-ml.html",
-      "en_stock": true
+    "7772791": {
+      "nombre": "PRADA INFUSION DE CEDRE EDP 100ML...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p7772791-prada-infusion-diris-cedre-edp-100ml-sin-caja.html",
+      "en_stock": false
     },
-    "11830790": {
-      "nombre": "MANCERA ROYAL VANILLA EAU DE PARFUM...",
-      "precio": "56,87 €",
-      "url": "https://www.perfumeriaschic.com/p11830790-mancera-royal-vanilla-eau-de-parfum-60-ml.html",
-      "en_stock": true
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
+      "en_stock": false
+    },
+    "11762598": {
+      "nombre": "​PHILIPP PLEIN NO LIMITS GOLD EDP...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p11762598-philipp-plein-no-limits-gold-edp-90ml-tester.html",
+      "en_stock": false
+    },
+    "11826786": {
+      "nombre": "SIMONE ANDREOLI OUD SCANDALOUS...",
+      "precio": "94,90 €",
+      "url": "https://www.perfumeriaschic.com/p11826786-simone-andreoli-oud-scandalous-madness-parfum-nectar-50-ml-tester.html",
+      "en_stock": false
+    },
+    "11827200": {
+      "nombre": "MATIERE PREMIERE SANTAL AUSTRAL...",
+      "precio": "184,90 €",
+      "url": "https://www.perfumeriaschic.com/p11827200-matiere-premiere-santal-austral-extrait-de-parfum-100-ml-tester.html",
+      "en_stock": false
+    },
+    "11827197": {
+      "nombre": "MATIERE PREMIERE COLOGNE CEDRAT EAU...",
+      "precio": "134,90 €",
+      "url": "https://www.perfumeriaschic.com/p11827197-matiere-premiere-cologne-cedrat-eau-de-parfum-100-ml-tester.html",
+      "en_stock": false
+    },
+    "10266964": {
+      "nombre": "JIMMY CHOO I WANT CHOO FOREVER EDP...",
+      "precio": "44,90 €",
+      "url": "https://www.perfumeriaschic.com/p10266964-jimmy-choo-i-want-choo-forever-edp-125ml-tester.html",
+      "en_stock": false
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
