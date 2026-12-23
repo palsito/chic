@@ -412,7 +412,7 @@
       "nombre": "ROCHAS EAU DE ROCHAS EDT 100ML TESTER",
       "precio": "24,21 €",
       "url": "https://www.perfumeriaschic.com/p2515129-rochas-eau-de-rochas-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11651700": {
       "nombre": "​PHILIPP PLEIN FATALE ROSE EAU DE...",
@@ -658,7 +658,7 @@
       "nombre": "SHISEIDO GINZA EDP INTENSE 90ML...",
       "precio": "48,86 €",
       "url": "https://www.perfumeriaschic.com/p10834726-shiseido-ginza-edp-intense-90ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11810214": {
       "nombre": "MANCERA OMBRE TONKA EDP 120 ML",
@@ -1192,7 +1192,7 @@
       "nombre": "PACO RABANNE ULTRARED EDP 80ML TESTER",
       "precio": "32,90 €",
       "url": "https://www.perfumeriaschic.com/p11548547-paco-rabanne-ultrared-edp-80ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11522235": {
       "nombre": "3INA THE 24H FOUNDATION BASE DE...",
@@ -3232,7 +3232,7 @@
       "nombre": "ZADIG & VOLTAIRE THIS IS HER REALLY...",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p11412452-zadig-voltaire-this-is-her-really-eau-de-parfum-intense-100ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11759757": {
       "nombre": "HUGO BOSS BOTTLED BEYOND PACK EDP...",
@@ -3408,6 +3408,18 @@
       "nombre": "ROSENDO MATEU Nº10 MUSK MUSK MUSK...",
       "precio": "114,90 €",
       "url": "https://www.perfumeriaschic.com/p11783254-rosendo-mateu-n%C2%BA10-musk-musk-musk-edp-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11412452": {
+      "nombre": "ZADIG & VOLTAIRE THIS IS HER REALLY...",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p11412452-zadig-voltaire-this-is-her-really-eau-de-parfum-intense-100ml-sin-caja.html",
+      "en_stock": true
+    },
+    "8285920": {
+      "nombre": "CALVIN KLEIN CK EVERYONE EDT 100ML...",
+      "precio": "18,90 €",
+      "url": "https://www.perfumeriaschic.com/p8285920-calvin-klein-ck-everyone-edt-100ml-tester.html",
       "en_stock": true
     },
     "11606602": {
@@ -3996,7 +4008,7 @@
       "nombre": "SHISEIDO GINZA EDP INTENSE 90ML...",
       "precio": "48,86 €",
       "url": "https://www.perfumeriaschic.com/p10834726-shiseido-ginza-edp-intense-90ml-sin-caja.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11692351": {
       "nombre": "POLICE TO BE FREETODARE EDP 125ML...",
@@ -4326,7 +4338,7 @@
       "nombre": "ROCHAS EAU DE ROCHAS EDT 100ML TESTER",
       "precio": "24,21 €",
       "url": "https://www.perfumeriaschic.com/p2515129-rochas-eau-de-rochas-edt-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11791259": {
       "nombre": "DIESEL FUEL FOR LIFE FEMME EDP 50 ML...",
@@ -4608,7 +4620,7 @@
       "nombre": "PACO RABANNE ULTRARED EDP 80ML TESTER",
       "precio": "32,90 €",
       "url": "https://www.perfumeriaschic.com/p11548547-paco-rabanne-ultrared-edp-80ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10982501": {
       "nombre": "ESCADA PARTY LOVE LIMITED EDITION...",
@@ -14984,12 +14996,6 @@
       "url": "https://www.perfumeriaschic.com/p2526617-nina-ricci-lair-du-temps-edt-100ml-tester.html",
       "en_stock": false
     },
-    "11412452": {
-      "nombre": "ZADIG & VOLTAIRE THIS IS HER REALLY...",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p11412452-zadig-voltaire-this-is-her-really-eau-de-parfum-intense-100ml-sin-caja.html",
-      "en_stock": false
-    },
     "11763824": {
       "nombre": "GIARDINI DI TOSCANA BLU INDACO 100ML...",
       "precio": "84,90 €",
@@ -15006,12 +15012,6 @@
       "nombre": "KILIAN ANGEL´S SHARE EDP 50ML TESTER",
       "precio": "149,84 €",
       "url": "https://www.perfumeriaschic.com/p11760373-kilian-angels-share-edp-50ml-tester.html",
-      "en_stock": false
-    },
-    "8285920": {
-      "nombre": "CALVIN KLEIN CK EVERYONE EDT 100ML...",
-      "precio": "18,90 €",
-      "url": "https://www.perfumeriaschic.com/p8285920-calvin-klein-ck-everyone-edt-100ml-tester.html",
       "en_stock": false
     },
     "11398380": {
@@ -18579,6 +18579,12 @@
       "precio": "58,57 €",
       "url": "https://www.perfumeriaschic.com/p11435167-etat-libre-dorange-rien-edp-tester.html",
       "en_stock": false
+    },
+    "11643674": {
+      "nombre": "MANCERA CINQUE TERRE EDP 60ML",
+      "precio": "48,90 €",
+      "url": "https://www.perfumeriaschic.com/p11643674-mancera-cinque-terre-edp-60ml.html",
+      "en_stock": true
     },
     "11708203": {
       "nombre": "TIZIANA TERENZI SMERALDA EXTRAIT DE...",
