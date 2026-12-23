@@ -1054,7 +1054,7 @@
       "nombre": "HUGO BOSS HUGO DEEP RED EDP 75ML",
       "precio": "29,97 €",
       "url": "https://www.perfumeriaschic.com/p11708241-hugo-boss-hugo-deep-red-edp-75ml.html",
-      "en_stock": true
+      "en_stock": false
     },
     "3046447": {
       "nombre": "ESCADA JOYFUL MOMENTS EDP 50ML TESTER",
@@ -4824,7 +4824,7 @@
       "nombre": "HUGO BOSS HUGO DEEP RED EDP 75ML",
       "precio": "29,97 €",
       "url": "https://www.perfumeriaschic.com/p11708241-hugo-boss-hugo-deep-red-edp-75ml.html",
-      "en_stock": true
+      "en_stock": false
     },
     "10442358": {
       "nombre": "DKNY BE DESIRED EDP 100ML TESTER",
@@ -15042,7 +15042,7 @@
       "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
       "precio": "149,90 €",
       "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11103475": {
       "nombre": "SERGE LUTENS AMBRE SULTAN EDP 50ML...",
@@ -15362,7 +15362,7 @@
       "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
       "precio": "149,90 €",
       "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11830789": {
       "nombre": "MANCERA XPLICIT VANILLA EAU DE...",
