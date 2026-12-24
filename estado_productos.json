@@ -268,7 +268,7 @@
       "nombre": "DAVIDOFF COOL WATER EDT 125ML TESTER",
       "precio": "16,90 €",
       "url": "https://www.perfumeriaschic.com/p1998020-davidoff-cool-water-edt-125ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11814250": {
       "nombre": "DANIEL JOSIER STUPID SUGAR DADDY...",
@@ -3864,7 +3864,7 @@
       "nombre": "DAVIDOFF COOL WATER EDT 125ML TESTER",
       "precio": "16,90 €",
       "url": "https://www.perfumeriaschic.com/p1998020-davidoff-cool-water-edt-125ml-tester.html",
-      "en_stock": false
+      "en_stock": true
     },
     "2781277": {
       "nombre": "RALPH LAUREN POLO BLACK EDT 125ML...",
@@ -3982,7 +3982,7 @@
     },
     "7664196": {
       "nombre": "ANNICK GOUTAL TENUE DE SOIREE EDP...",
-      "precio": "80,00 €",
+      "precio": "79,90 €",
       "url": "https://www.perfumeriaschic.com/p7664196-annick-goutal-tenue-de-soiree-edp-100ml-sin-caja.html",
       "en_stock": true
     },
