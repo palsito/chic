@@ -3282,6 +3282,12 @@
       "url": "https://www.perfumeriaschic.com/p10679774-daniel-josier-mystery-oud-edp-100ml.html",
       "en_stock": false
     },
+    "10846867": {
+      "nombre": "M. MICALLEF PURE EXTREME NECTAR 50ML...",
+      "precio": "78,90 €",
+      "url": "https://www.perfumeriaschic.com/p10846867-m-micallef-pure-extreme-nectar-30ml-tester.html",
+      "en_stock": true
+    },
     "11781647": {
       "nombre": "GUCCI FIORI DI NEROLI EDP 100 ML...",
       "precio": "108,90 €",
@@ -9591,8 +9597,8 @@
       "en_stock": false
     },
     "10846867": {
-      "nombre": "M. MICALLEF PURE EXTREME NECTAR 30ML...",
-      "precio": "89,90 €",
+      "nombre": "M. MICALLEF PURE EXTREME NECTAR 50ML...",
+      "precio": "78,90 €",
       "url": "https://www.perfumeriaschic.com/p10846867-m-micallef-pure-extreme-nectar-30ml-tester.html",
       "en_stock": true
     },
@@ -17062,12 +17068,6 @@
       "url": "https://www.perfumeriaschic.com/p11433823-nishane-tempfluo-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
     },
-    "10846867": {
-      "nombre": "M. MICALLEF PURE EXTREME NECTAR 30ML...",
-      "precio": "89,90 €",
-      "url": "https://www.perfumeriaschic.com/p10846867-m-micallef-pure-extreme-nectar-30ml-tester.html",
-      "en_stock": true
-    },
     "10913303": {
       "nombre": "MONTALE BENGAL OUD EDP 100ML TESTER",
       "precio": "68,90 €",
@@ -18688,6 +18688,12 @@
       "url": "https://www.perfumeriaschic.com/p11398380-carner-barcelona-rock-star-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11831119": {
+      "nombre": "MICALLEF PURPLE LOVE EDP 100ML SIN...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831119-micallef-purple-love-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11831149": {
       "nombre": "MICALLEF NOTE VANILLÉE NECTAR EDP...",
       "precio": "78,90 €",
@@ -19604,6 +19610,7 @@
     "MERCHANT OF VENICE OTTOMAN AMBER...",
     "MERCHANT OF VENICE ROSA MOCENIGA...",
     "MICALLEF NOTE VANILLÉE NECTAR EDP...",
+    "MICALLEF PURPLE LOVE EDP 100ML SIN...",
     "MICALLEF SECRET OF LOVE HABANO PURO...",
     "MICHAEL KORS EXTREME JOURNEY EDT...",
     "MICHAEL KORS SEXY AMBER EDP 100ML...",
