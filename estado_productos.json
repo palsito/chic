@@ -3494,6 +3494,30 @@
       "url": "https://www.perfumeriaschic.com/p11568627-kenzo-leau-pure-eau-de-parfum-100ml-tester.html",
       "en_stock": true
     },
+    "11831119": {
+      "nombre": "MICALLEF PURPLE LOVE EDP 100ML SIN...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831119-micallef-purple-love-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11831121": {
+      "nombre": "MICALLEF ROYAL BLUE EDP 100ML SIN...",
+      "precio": "144,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831121-micallef-royal-blue-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11831122": {
+      "nombre": "PROFUMO DI FIRENZE BUONTALENTI EDP...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831122-profumo-di-firenze-buontalenti-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11831123": {
+      "nombre": "THE SPIRIT OF DUBAI TURATH EDP 50ML...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831123-the-spirit-of-dubai-turath-edp-50ml-tester.html",
+      "en_stock": true
+    },
     "11831149": {
       "nombre": "MICALLEF NOTE VANILLÉE NECTAR EDP...",
       "precio": "78,90 €",
@@ -15086,12 +15110,6 @@
       "url": "https://www.perfumeriaschic.com/p11712850-the-spirit-of-dubai-ajyal-edp-50ml-tester.html",
       "en_stock": false
     },
-    "11831168": {
-      "nombre": "KENZO HOMME EAU DE TOILETTE INTENSE...",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p11831168-kenzo-homme-eau-de-toilette-intense-60-ml.html",
-      "en_stock": true
-    },
     "10884042": {
       "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
       "precio": "98,90 €",
@@ -15157,18 +15175,6 @@
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11293713-nightology-iris-shadow-edp-100ml-tester.html",
       "en_stock": false
-    },
-    "11831169": {
-      "nombre": "KENZO FLOWER BY KENZO L’ABSOLUE EAU...",
-      "precio": "34,95 €",
-      "url": "https://www.perfumeriaschic.com/p11831169-kenzo-flower-by-kenzo-l%E2%80%99absolue-eau-de-parfum-50-ml.html",
-      "en_stock": true
-    },
-    "11831170": {
-      "nombre": "KENZO FLOWER BY KENZO POPPY BOUQUET...",
-      "precio": "29,95 €",
-      "url": "https://www.perfumeriaschic.com/p11831170-kenzo-flower-by-kenzo-poppy-bouquet-eau-de-toilette-50-ml.html",
-      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
@@ -15420,7 +15426,7 @@
     },
     "11386485": {
       "nombre": "FRANCESCA BIANCHI BYZANTINE AMBER...",
-      "precio": "68,90 €",
+      "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11386485-francesca-bianchi-byzantine-amber-extrait-de-parfum-30ml-tester.html",
       "en_stock": true
     },
@@ -18694,6 +18700,24 @@
       "url": "https://www.perfumeriaschic.com/p11831119-micallef-purple-love-edp-100ml-tester.html",
       "en_stock": true
     },
+    "11831121": {
+      "nombre": "MICALLEF ROYAL BLUE EDP 100ML SIN...",
+      "precio": "144,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831121-micallef-royal-blue-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11831122": {
+      "nombre": "PROFUMO DI FIRENZE BUONTALENTI EDP...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831122-profumo-di-firenze-buontalenti-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11831123": {
+      "nombre": "THE SPIRIT OF DUBAI TURATH EDP 50ML...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831123-the-spirit-of-dubai-turath-edp-50ml-tester.html",
+      "en_stock": true
+    },
     "11831149": {
       "nombre": "MICALLEF NOTE VANILLÉE NECTAR EDP...",
       "precio": "78,90 €",
@@ -19611,6 +19635,7 @@
     "MERCHANT OF VENICE ROSA MOCENIGA...",
     "MICALLEF NOTE VANILLÉE NECTAR EDP...",
     "MICALLEF PURPLE LOVE EDP 100ML SIN...",
+    "MICALLEF ROYAL BLUE EDP 100ML SIN...",
     "MICALLEF SECRET OF LOVE HABANO PURO...",
     "MICHAEL KORS EXTREME JOURNEY EDT...",
     "MICHAEL KORS SEXY AMBER EDP 100ML...",
@@ -19860,6 +19885,7 @@
     "PRADA INFUSION FLEUR D´ORANGE EDP...",
     "PRADA LA FEMME INTENSE EDP 100ML...",
     "PRADA LUNA ROSSA CARBON EDT 100ML...",
+    "PROFUMO DI FIRENZE BUONTALENTI EDP...",
     "RABANNE MILLION GOLD EAU DE PARFUM...",
     "RALPH LAUREN POLO BLUE EDP 125ML...",
     "RALPH LAUREN POLO BLUE EDT 125ML...",
@@ -20005,6 +20031,7 @@
     "THE SPIRIT OF DUBAI AJYAL EDP 50ML...",
     "THE SPIRIT OF DUBAI BAHAR 50ML TESTER",
     "THE SPIRIT OF DUBAI MEYDAN EDP 50ML...",
+    "THE SPIRIT OF DUBAI TURATH EDP 50ML...",
     "THIERRY MUGLER ALIEN EDP 90ML TESTER",
     "THIERRY MUGLER ALIEN EXTRAINTENSE...",
     "THIERRY MUGLER ALIEN FUSION EDP 60ML...",
