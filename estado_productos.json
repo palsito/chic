@@ -3299,6 +3299,18 @@
       "precio": "52,90 €",
       "url": "https://www.perfumeriaschic.com/p11831124-mancera-crazy-for-oud-edp-60ml.html",
       "en_stock": true
+    },
+    "11831169": {
+      "nombre": "KENZO FLOWER BY KENZO L’ABSOLUE EAU...",
+      "precio": "34,95 €",
+      "url": "https://www.perfumeriaschic.com/p11831169-kenzo-flower-by-kenzo-l%E2%80%99absolue-eau-de-parfum-50-ml.html",
+      "en_stock": true
+    },
+    "11831170": {
+      "nombre": "KENZO FLOWER BY KENZO POPPY BOUQUET...",
+      "precio": "29,95 €",
+      "url": "https://www.perfumeriaschic.com/p11831170-kenzo-flower-by-kenzo-poppy-bouquet-eau-de-toilette-50-ml.html",
+      "en_stock": true
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
@@ -15038,6 +15050,12 @@
       "url": "https://www.perfumeriaschic.com/p11712850-the-spirit-of-dubai-ajyal-edp-50ml-tester.html",
       "en_stock": false
     },
+    "11831168": {
+      "nombre": "KENZO HOMME EAU DE TOILETTE INTENSE...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831168-kenzo-homme-eau-de-toilette-intense-60-ml.html",
+      "en_stock": true
+    },
     "10884042": {
       "nombre": "HOUBIGANT QUELQUES FLEURS JARDIN...",
       "precio": "98,90 €",
@@ -15103,6 +15121,18 @@
       "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11293713-nightology-iris-shadow-edp-100ml-tester.html",
       "en_stock": false
+    },
+    "11831169": {
+      "nombre": "KENZO FLOWER BY KENZO L’ABSOLUE EAU...",
+      "precio": "34,95 €",
+      "url": "https://www.perfumeriaschic.com/p11831169-kenzo-flower-by-kenzo-l%E2%80%99absolue-eau-de-parfum-50-ml.html",
+      "en_stock": true
+    },
+    "11831170": {
+      "nombre": "KENZO FLOWER BY KENZO POPPY BOUQUET...",
+      "precio": "29,95 €",
+      "url": "https://www.perfumeriaschic.com/p11831170-kenzo-flower-by-kenzo-poppy-bouquet-eau-de-toilette-50-ml.html",
+      "en_stock": true
     },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
@@ -18622,6 +18652,12 @@
       "url": "https://www.perfumeriaschic.com/p11398380-carner-barcelona-rock-star-edp-100ml-tester.html",
       "en_stock": false
     },
+    "11831150": {
+      "nombre": "MICALLEF SECRET OF LOVE HABANO PURO...",
+      "precio": "144,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831150-micallef-secret-of-love-habano-puro-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "11103475": {
       "nombre": "SERGE LUTENS AMBRE SULTAN EDP 50ML...",
       "precio": "64,90 €",
@@ -19291,12 +19327,15 @@
     "KARL LAGERFELD  JEANS URBAN BLUE EAU...",
     "KARL LAGERFELD IKONIK POUR FEMME EAU...",
     "KARL LAGERFELD IKONIK POUR HOMME EAU...",
+    "KENZO FLOWER BY KENZO L’ABSOLUE EAU...",
+    "KENZO FLOWER BY KENZO POPPY BOUQUET...",
     "KENZO FLOWER CHERRY POPPY EDP 50ML...",
     "KENZO FLOWER IKEBANA EDP 75ML TESTER",
     "KENZO FLOWER IKEBANA MIMOSA EDP 75ML...",
     "KENZO FLOWER LE ROUGE EDP 50ML...",
     "KENZO FLOWER L´ELIXIR EDP 50ML...",
     "KENZO FLOWER POPPY BOUQUET EDP...",
+    "KENZO HOMME EAU DE TOILETTE INTENSE...",
     "KENZO HOMME EDP 110ML TESTER",
     "KENZO HOMME EDT 110ML TESTER",
     "KENZO HOMME INDIGO EAU DE PARFUM 110...",
@@ -19521,6 +19560,7 @@
     "MERCHANT OF VENICE LA FENICE POUR...",
     "MERCHANT OF VENICE OTTOMAN AMBER...",
     "MERCHANT OF VENICE ROSA MOCENIGA...",
+    "MICALLEF SECRET OF LOVE HABANO PURO...",
     "MICHAEL KORS EXTREME JOURNEY EDT...",
     "MICHAEL KORS SEXY AMBER EDP 100ML...",
     "MICHAEL KORS WONDERLUST EAU DE...",
