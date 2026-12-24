@@ -3332,6 +3332,48 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "10919724": {
+      "nombre": "ATKINSONS ENGLISH LAVENDER EDT 75ML...",
+      "precio": "9,90 €",
+      "url": "https://www.perfumeriaschic.com/p10919724-atkinsons-english-lavender-edt-75ml-sin-caja.html",
+      "en_stock": true
+    },
+    "11662327": {
+      "nombre": "NIGHTOLOGY ENIGMATIC SOUL EDP 100ML...",
+      "precio": "64,90 €",
+      "url": "https://www.perfumeriaschic.com/p11662327-nightology-enigmatic-soul-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11204999": {
+      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
+      "precio": "149,90 €",
+      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "11831168": {
+      "nombre": "KENZO HOMME EAU DE TOILETTE INTENSE...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p11831168-kenzo-homme-eau-de-toilette-intense-60-ml.html",
+      "en_stock": true
+    },
+    "11831169": {
+      "nombre": "KENZO FLOWER BY KENZO L’ABSOLUE EAU...",
+      "precio": "34,95 €",
+      "url": "https://www.perfumeriaschic.com/p11831169-kenzo-flower-by-kenzo-l%E2%80%99absolue-eau-de-parfum-50-ml.html",
+      "en_stock": true
+    },
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
+      "en_stock": true
+    },
+    "11831170": {
+      "nombre": "KENZO FLOWER BY KENZO POPPY BOUQUET...",
+      "precio": "29,95 €",
+      "url": "https://www.perfumeriaschic.com/p11831170-kenzo-flower-by-kenzo-poppy-bouquet-eau-de-toilette-50-ml.html",
+      "en_stock": true
+    },
     "11398337": {
       "nombre": "BOIS 1920 DUROCAFFE EXTRAIT DE...",
       "precio": "84,90 €",
@@ -3340,13 +3382,13 @@
     },
     "11386485": {
       "nombre": "FRANCESCA BIANCHI BYZANTINE AMBER...",
-      "precio": "68,90 €",
+      "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p11386485-francesca-bianchi-byzantine-amber-extrait-de-parfum-30ml-tester.html",
       "en_stock": true
     },
     "10219684": {
       "nombre": "FRANCESCA BIANCHI ETRUSCAN WATER...",
-      "precio": "68,90 €",
+      "precio": "64,90 €",
       "url": "https://www.perfumeriaschic.com/p10219684-francesca-bianchi-etruscan-water-extrait-de-parfum-30ml.html",
       "en_stock": true
     },
@@ -3372,6 +3414,12 @@
       "nombre": "M. MICALLEF DESIRTOXIC L'INTENSE EDP...",
       "precio": "124,61 €",
       "url": "https://www.perfumeriaschic.com/p11366739-m-micallef-desirtoxic-lintense-edp-100ml-sin-caja.html",
+      "en_stock": true
+    },
+    "11387253": {
+      "nombre": "NISHANE HACIVAT EXTRAIT DE PARFUM...",
+      "precio": "104,96 €",
+      "url": "https://www.perfumeriaschic.com/p11387253-nishane-hacivat-extrait-de-parfum-50ml-tester.html",
       "en_stock": true
     },
     "8610870": {
@@ -14654,12 +14702,6 @@
       "url": "https://www.perfumeriaschic.com/p10680464-histoires-de-parfums-7753-edp-120ml-tester.html",
       "en_stock": false
     },
-    "11387253": {
-      "nombre": "NISHANE HACIVAT EXTRAIT DE PARFUM...",
-      "precio": "104,96 €",
-      "url": "https://www.perfumeriaschic.com/p11387253-nishane-hacivat-extrait-de-parfum-50ml-tester.html",
-      "en_stock": true
-    },
     "7868236": {
       "nombre": "CARON POUR UN HOMME DE CARON EDT...",
       "precio": "38,90 €",
@@ -14972,12 +15014,6 @@
       "url": "https://www.perfumeriaschic.com/p11340776-calvin-klein-eternity-woman-summer-2015-edp-100ml-tester.html",
       "en_stock": false
     },
-    "10919724": {
-      "nombre": "ATKINSONS ENGLISH LAVENDER EDT 75ML...",
-      "precio": "9,90 €",
-      "url": "https://www.perfumeriaschic.com/p10919724-atkinsons-english-lavender-edt-75ml-sin-caja.html",
-      "en_stock": true
-    },
     "11530851": {
       "nombre": "ADOLFO DOMINGUEZ ADN ROSA SPICY EDP...",
       "precio": "19,95 €",
@@ -15007,12 +15043,6 @@
       "precio": "56,90 €",
       "url": "https://www.perfumeriaschic.com/p10681633-nightology-intimate-elixir-edp-100ml-tester.html",
       "en_stock": false
-    },
-    "11662327": {
-      "nombre": "NIGHTOLOGY ENIGMATIC SOUL EDP 100ML...",
-      "precio": "64,90 €",
-      "url": "https://www.perfumeriaschic.com/p11662327-nightology-enigmatic-soul-edp-100ml-tester.html",
-      "en_stock": true
     },
     "2526617": {
       "nombre": "NINA RICCI L´AIR DU TEMPS EDT 100ML...",
@@ -15055,12 +15085,6 @@
       "precio": "54,90 €",
       "url": "https://www.perfumeriaschic.com/p7772791-prada-infusion-diris-cedre-edp-100ml-sin-caja.html",
       "en_stock": false
-    },
-    "11828304": {
-      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
-      "en_stock": true
     },
     "11762598": {
       "nombre": "​PHILIPP PLEIN NO LIMITS GOLD EDP...",
@@ -15115,12 +15139,6 @@
       "precio": "98,90 €",
       "url": "https://www.perfumeriaschic.com/p10884042-houbigant-quelques-fleurs-jardin-secret-edp-100ml-tester.html",
       "en_stock": false
-    },
-    "11204999": {
-      "nombre": "XERJOFF MORE THAN WORDS EDP 100ML...",
-      "precio": "149,90 €",
-      "url": "https://www.perfumeriaschic.com/p11204999-xerjoff-more-than-words-edp-100ml-tester.html",
-      "en_stock": true
     },
     "11103475": {
       "nombre": "SERGE LUTENS AMBRE SULTAN EDP 50ML...",
