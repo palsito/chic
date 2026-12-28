@@ -3332,24 +3332,6 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
-    "11418682": {
-      "nombre": "TIZIANA TERENZI CASSIOPEA EXTRAIT DE...",
-      "precio": "134,90 €",
-      "url": "https://www.perfumeriaschic.com/p11418682-tiziana-terenzi-cassiopea-extrait-de-parfum-100ml-tester.html",
-      "en_stock": false
-    },
-    "11407986": {
-      "nombre": "TIZIANA TERENZI WHITE FIRE EXTRAIT...",
-      "precio": "94,90 €",
-      "url": "https://www.perfumeriaschic.com/p11407986-tiziana-terenzi-white-fire-extrait-de-parfum-100ml-tester.html",
-      "en_stock": false
-    },
-    "11832892": {
-      "nombre": "TIZIANA TERENZI CABIRIA 2026 EXTRAIT...",
-      "precio": "154,90 €",
-      "url": "https://www.perfumeriaschic.com/p11832892-tiziana-terenzi-cabiria-2026-extrait-de-parfum-100ml-tester.html",
-      "en_stock": false
-    },
     "11832893": {
       "nombre": "TIZIANA TERENZI IL PIACERE 2026...",
       "precio": "154,90 €",
@@ -15488,7 +15470,7 @@
       "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
       "precio": "98,85 €",
       "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "11138917": {
       "nombre": "M. MICALLEF REDCOLORADO EDP 100ML...",
@@ -17764,12 +17746,6 @@
       "url": "https://www.perfumeriaschic.com/p10618260-rosendo-mateu-n6-perfume-100ml-sin-caja.html",
       "en_stock": false
     },
-    "11418682": {
-      "nombre": "TIZIANA TERENZI CASSIOPEA EXTRAIT DE...",
-      "precio": "134,90 €",
-      "url": "https://www.perfumeriaschic.com/p11418682-tiziana-terenzi-cassiopea-extrait-de-parfum-100ml-tester.html",
-      "en_stock": false
-    },
     "10793370": {
       "nombre": "MANCERA FABULOUS YUZU EDP 120ML...",
       "precio": "78,90 €",
@@ -18842,12 +18818,6 @@
       "nombre": "MANCERA FIG ME UP EDP 120ML",
       "precio": "78,52 €",
       "url": "https://www.perfumeriaschic.com/p11662296-mancera-fig-me-up-edp-120ml.html",
-      "en_stock": false
-    },
-    "11832892": {
-      "nombre": "TIZIANA TERENZI CABIRIA 2026 EXTRAIT...",
-      "precio": "154,90 €",
-      "url": "https://www.perfumeriaschic.com/p11832892-tiziana-terenzi-cabiria-2026-extrait-de-parfum-100ml-tester.html",
       "en_stock": false
     },
     "11832893": {
