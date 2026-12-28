@@ -11930,6 +11930,12 @@
       "url": "https://www.perfumeriaschic.com/p8361498-mancera-cedrat-boise-edp-120ml-tester.html",
       "en_stock": false
     },
+    "11744362": {
+      "nombre": "NISHANE FAVONIUS LONDON EXTRAIT DE...",
+      "precio": "148,90 €",
+      "url": "https://www.perfumeriaschic.com/p11744362-nishane-favonius-london-extrait-de-parfum-50ml.html",
+      "en_stock": true
+    },
     "1998164": {
       "nombre": "ESCADA ESPECIALLY ELIXIR EDP INTENSE...",
       "precio": "34,90 €",
@@ -15248,12 +15254,6 @@
       "url": "https://www.perfumeriaschic.com/p11832865-diesel-only-desire-edp-80-ml-tester.html",
       "en_stock": true
     },
-    "11832866": {
-      "nombre": "KENZO L'EAU AMBRÉE EDP 100 ML TESTER",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p11832866-kenzo-leau-ambree-edp-100-ml-tester.html",
-      "en_stock": true
-    },
     "6854886": {
       "nombre": "TOUS MAN EDT 100ML TESTER",
       "precio": "22,97 €",
@@ -17964,9 +17964,9 @@
     },
     "11744362": {
       "nombre": "NISHANE FAVONIUS LONDON EXTRAIT DE...",
-      "precio": "124,90 €",
+      "precio": "148,90 €",
       "url": "https://www.perfumeriaschic.com/p11744362-nishane-favonius-london-extrait-de-parfum-50ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "11544530": {
       "nombre": "CARTHUSIA CORALLIUM EDP 100ML TESTER",
