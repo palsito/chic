@@ -3310,7 +3310,7 @@
       "nombre": "THIERRY MUGLER ANGEL STELLAR EDP...",
       "precio": "46,95 €",
       "url": "https://www.perfumeriaschic.com/p11616279-thierry-mugler-angel-stellar-edp-50ml.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10513585": {
       "nombre": "DKNY GOLDEN DELICIOUS  EDP 100ML...",
@@ -3332,6 +3332,66 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "11418682": {
+      "nombre": "TIZIANA TERENZI CASSIOPEA EXTRAIT DE...",
+      "precio": "134,90 €",
+      "url": "https://www.perfumeriaschic.com/p11418682-tiziana-terenzi-cassiopea-extrait-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "11407986": {
+      "nombre": "TIZIANA TERENZI WHITE FIRE EXTRAIT...",
+      "precio": "94,90 €",
+      "url": "https://www.perfumeriaschic.com/p11407986-tiziana-terenzi-white-fire-extrait-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "11832892": {
+      "nombre": "TIZIANA TERENZI CABIRIA 2026 EXTRAIT...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11832892-tiziana-terenzi-cabiria-2026-extrait-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "11832893": {
+      "nombre": "TIZIANA TERENZI IL PIACERE 2026...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11832893-tiziana-terenzi-il-piacere-2026-extrait-de-parfum-100ml-tester.html",
+      "en_stock": true
+    },
+    "11355815": {
+      "nombre": "REMINISCENCE LE PATCHOULI EDT...",
+      "precio": "34,90 €",
+      "url": "https://www.perfumeriaschic.com/p11355815-reminiscence-le-patchouli-patchouli-edt-intense-100ml-tester.html",
+      "en_stock": true
+    },
+    "11832865": {
+      "nombre": "DIESEL ONLY DESIRE EDP 80 ML TESTER",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p11832865-diesel-only-desire-edp-80-ml-tester.html",
+      "en_stock": true
+    },
+    "11832886": {
+      "nombre": "ESCADA YUM ME, SUNNY! EDP 50ML TESTER",
+      "precio": "24,90 €",
+      "url": "https://www.perfumeriaschic.com/p11832886-escada-yum-me-sunny-edp-50ml-tester.html",
+      "en_stock": true
+    },
+    "11832887": {
+      "nombre": "KENZO L'EAU AMBRÉE EDP 100ML TESTER",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p11832887-kenzo-leau-ambree-edp-100ml-tester.html",
+      "en_stock": true
+    },
+    "6427992": {
+      "nombre": "ACQUA DI PARMA PEONIA NOBILE EDP...",
+      "precio": "84,90 €",
+      "url": "https://www.perfumeriaschic.com/p6427992-aqua-di-parma-peonia-nobile-edp-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11631929": {
+      "nombre": "TOUS KAOS EDP 100ML TESTER",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p11631929-tous-kaos-edp-100ml-tester.html",
+      "en_stock": true
+    },
     "7664353": {
       "nombre": "NINA RICCI NINA ROUGE EDT 80ML TESTER",
       "precio": "34,90 €",
@@ -3374,6 +3434,12 @@
       "url": "https://www.perfumeriaschic.com/p8221399-rochas-byzance-edp-90ml-tester.html",
       "en_stock": true
     },
+    "11814383": {
+      "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
+      "precio": "69,75 €",
+      "url": "https://www.perfumeriaschic.com/p11814383-mancera-melody-of-the-sun-eau-de-parfum-120-ml.html",
+      "en_stock": true
+    },
     "11732567": {
       "nombre": "REMINISCENCE DOLCE RIVIERA PATCHOULI...",
       "precio": "38,90 €",
@@ -3404,6 +3470,12 @@
       "url": "https://www.perfumeriaschic.com/p11509078-rochas-eau-de-rochas-neroli-azur-edt-100ml-tester.html",
       "en_stock": true
     },
+    "7355413": {
+      "nombre": "RALPH LAUREN POLO BLUE GOLD BLEND...",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p7355413-ralph-laurent-polo-blue-gold-blend-edp-125ml-tester.html",
+      "en_stock": true
+    },
     "11754004": {
       "nombre": "ROCHAS EAU DE ROCHAS POMELO PASSION...",
       "precio": "34,90 €",
@@ -3416,17 +3488,17 @@
       "url": "https://www.perfumeriaschic.com/p10911757-rochas-eau-de-rochas-lessentiel-edp-100ml-tester.html",
       "en_stock": true
     },
+    "11616279": {
+      "nombre": "THIERRY MUGLER ANGEL STELLAR EDP...",
+      "precio": "46,95 €",
+      "url": "https://www.perfumeriaschic.com/p11616279-thierry-mugler-angel-stellar-edp-50ml.html",
+      "en_stock": true
+    },
     "1996848": {
       "nombre": "BURBERRY MY BURBERRY EDP 90ML TESTER",
       "precio": "46,90 €",
       "url": "https://www.perfumeriaschic.com/p1996848-burberry-my-burberry-edp-90ml-tester.html",
       "en_stock": true
-    },
-    "11807410": {
-      "nombre": "ACQUA DI PARMA GELSOMINO A FREDDO...",
-      "precio": "154,90 €",
-      "url": "https://www.perfumeriaschic.com/p11807410-acqua-di-parma-gelsomino-a-freddo-edp-100-ml-tester.html",
-      "en_stock": false
     },
     "11323151": {
       "nombre": "MASQUE MILANO MONTECRISTO EAU DE...",
@@ -6847,12 +6919,6 @@
       "precio": "34,90 €",
       "url": "https://www.perfumeriaschic.com/p10198161-estee-lauder-white-linen-edp-60ml-sin-caja.html",
       "en_stock": false
-    },
-    "11407986": {
-      "nombre": "TIZIANA TERENZI WHITE FIRE EXTRAIT...",
-      "precio": "94,90 €",
-      "url": "https://www.perfumeriaschic.com/p11407986-tiziana-terenzi-white-fire-extrait-de-parfum-100ml-tester.html",
-      "en_stock": true
     },
     "11387850": {
       "nombre": "JEAN PAUL GAULTIER DIVINE LE PARFUM...",
@@ -11420,12 +11486,6 @@
       "url": "https://www.perfumeriaschic.com/p10793370-mancera-fabulous-yuzu-edp-120ml-tester.html",
       "en_stock": false
     },
-    "11418682": {
-      "nombre": "TIZIANA TERENZI CASSIOPEA EXTRAIT DE...",
-      "precio": "134,90 €",
-      "url": "https://www.perfumeriaschic.com/p11418682-tiziana-terenzi-cassiopea-extrait-de-parfum-100ml-tester.html",
-      "en_stock": true
-    },
     "2521461": {
       "nombre": "ESCADA JOYFUL EDP 75ML TESTER",
       "precio": "34,90 €",
@@ -11682,6 +11742,12 @@
       "nombre": "MONTALE AQUA GOLD EDP 100ML TESTER",
       "precio": "72,90 €",
       "url": "https://www.perfumeriaschic.com/p11744270-montale-aqua-gold-edp-100ml-tester.html",
+      "en_stock": false
+    },
+    "10915364": {
+      "nombre": "MOLINARD VANILLE EAU DE PARFUM 75ML...",
+      "precio": "34,90 €",
+      "url": "https://www.perfumeriaschic.com/p10915364-molinard-vanille-eau-de-parfum-75ml-tester.html",
       "en_stock": false
     },
     "10958084": {
@@ -13189,12 +13255,6 @@
       "precio": "19,90 €",
       "url": "https://www.perfumeriaschic.com/p9072258-adolfo-dominguez-terracota-musk-edp-120ml-tester.html",
       "en_stock": false
-    },
-    "11355815": {
-      "nombre": "REMINISCENCE LE PATCHOULI EDT...",
-      "precio": "34,90 €",
-      "url": "https://www.perfumeriaschic.com/p11355815-reminiscence-le-patchouli-patchouli-edt-intense-100ml-tester.html",
-      "en_stock": true
     },
     "11776938": {
       "nombre": "ADOLFO DOMINGUEZ AGUA FRESCA DE...",
@@ -14756,6 +14816,18 @@
       "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
       "en_stock": false
     },
+    "11829895": {
+      "nombre": "GUCCI THE ALCHEMIST’S GARDEN ROSA...",
+      "precio": "118,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829895-gucci-the-alchemist%E2%80%99s-garden-rosa-sublime-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
+    "11829893": {
+      "nombre": "GUCCI THE ALCHEMIST’S GARDEN TEARS...",
+      "precio": "118,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829893-gucci-the-alchemist%E2%80%99s-garden-tears-from-the-moon-eau-de-parfum-100-ml-tester.html",
+      "en_stock": true
+    },
     "11781563": {
       "nombre": "GUCCI THE ALCHEMIST'S GARDEN A CHANT...",
       "precio": "114,90 €",
@@ -14802,12 +14874,6 @@
       "nombre": "SIMONE ANDREOLI MALIBU PARTY IN THE...",
       "precio": "104,90 €",
       "url": "https://www.perfumeriaschic.com/p11539610-simone-andreoli-malibu-party-in-the-bay-eau-de-parfum-intense-100ml-tester.html",
-      "en_stock": false
-    },
-    "6427992": {
-      "nombre": "ACQUA DI PARMA PEONIA NOBILE EDP...",
-      "precio": "84,90 €",
-      "url": "https://www.perfumeriaschic.com/p6427992-aqua-di-parma-peonia-nobile-edp-100-ml-tester.html",
       "en_stock": false
     },
     "10265437": {
@@ -15140,12 +15206,6 @@
       "url": "https://www.perfumeriaschic.com/p10629651-armand-basi-leau-pour-homme-woody-musk-edt-125ml-tester.html",
       "en_stock": false
     },
-    "7355413": {
-      "nombre": "RALPH LAUREN POLO BLUE GOLD BLEND...",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p7355413-ralph-laurent-polo-blue-gold-blend-edp-125ml-tester.html",
-      "en_stock": true
-    },
     "11662296": {
       "nombre": "MANCERA FIG ME UP EDP 120ML",
       "precio": "78,52 €",
@@ -15158,23 +15218,11 @@
       "url": "https://www.perfumeriaschic.com/p11805478-boss-bottled-striking-lavender-edp-100-ml-tester.html",
       "en_stock": false
     },
-    "11814383": {
-      "nombre": "MANCERA MELODY OF THE SUN EAU DE...",
-      "precio": "69,75 €",
-      "url": "https://www.perfumeriaschic.com/p11814383-mancera-melody-of-the-sun-eau-de-parfum-120-ml.html",
-      "en_stock": true
-    },
     "11760362": {
       "nombre": "SIMONE ANDREOLI SURF THE GINGER WAVE...",
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11760362-simone-andreoli-surf-the-ginger-wave-parfum-nectar-50ml-tester.html",
       "en_stock": false
-    },
-    "11631929": {
-      "nombre": "TOUS KAOS EDP 100ML TESTER",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p11631929-tous-kaos-edp-100ml-tester.html",
-      "en_stock": true
     },
     "1996941": {
       "nombre": "CACHAREL ANAIS ANAIS PREMIER DELICE...",
@@ -15204,12 +15252,6 @@
       "nombre": "HERMES KELLY CALECHE EDT 100ML TESTER",
       "precio": "49,90 €",
       "url": "https://www.perfumeriaschic.com/p5061425-hermes-kelly-caleche-edt-100ml-tester.html",
-      "en_stock": false
-    },
-    "11616279": {
-      "nombre": "THIERRY MUGLER ANGEL STELLAR EDP...",
-      "precio": "46,95 €",
-      "url": "https://www.perfumeriaschic.com/p11616279-thierry-mugler-angel-stellar-edp-50ml.html",
       "en_stock": false
     },
     "10587725": {
@@ -15362,16 +15404,16 @@
       "url": "https://www.perfumeriaschic.com/p6322031-loewe-solo-cedro-edt-100ml-tester.html",
       "en_stock": false
     },
-    "10690572": {
-      "nombre": "ROCHAS MADEMOISELLE COUTURE EDP 90ML...",
-      "precio": "38,90 €",
-      "url": "https://www.perfumeriaschic.com/p10690572-rochas-mademoiselle-couture-edp-90ml-tester.html",
-      "en_stock": false
-    },
     "7782288": {
       "nombre": "MONTALE INTENSE TIARE EDP 100ML...",
       "precio": "68,90 €",
       "url": "https://www.perfumeriaschic.com/p7782288-montale-intense-tiare-edp-100ml.html",
+      "en_stock": false
+    },
+    "10690572": {
+      "nombre": "ROCHAS MADEMOISELLE COUTURE EDP 90ML...",
+      "precio": "38,90 €",
+      "url": "https://www.perfumeriaschic.com/p10690572-rochas-mademoiselle-couture-edp-90ml-tester.html",
       "en_stock": false
     },
     "11468283": {
@@ -17726,7 +17768,7 @@
       "nombre": "TIZIANA TERENZI CASSIOPEA EXTRAIT DE...",
       "precio": "134,90 €",
       "url": "https://www.perfumeriaschic.com/p11418682-tiziana-terenzi-cassiopea-extrait-de-parfum-100ml-tester.html",
-      "en_stock": true
+      "en_stock": false
     },
     "10793370": {
       "nombre": "MANCERA FABULOUS YUZU EDP 120ML...",
@@ -18801,6 +18843,18 @@
       "precio": "78,52 €",
       "url": "https://www.perfumeriaschic.com/p11662296-mancera-fig-me-up-edp-120ml.html",
       "en_stock": false
+    },
+    "11832892": {
+      "nombre": "TIZIANA TERENZI CABIRIA 2026 EXTRAIT...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11832892-tiziana-terenzi-cabiria-2026-extrait-de-parfum-100ml-tester.html",
+      "en_stock": false
+    },
+    "11832893": {
+      "nombre": "TIZIANA TERENZI IL PIACERE 2026...",
+      "precio": "154,90 €",
+      "url": "https://www.perfumeriaschic.com/p11832893-tiziana-terenzi-il-piacere-2026-extrait-de-parfum-100ml-tester.html",
+      "en_stock": true
     }
   },
   "nombres_ya_notificados": [
@@ -19194,6 +19248,7 @@
     "ESCADA JOYFUL EDP 75ML TESTER",
     "ESCADA PARTY LOVE LIMITED EDITION...",
     "ESCADA TAJ SUNSET EDT 50ML TESTER",
+    "ESCADA YUM ME, SUNNY! EDP 50ML TESTER",
     "ESSENTIAL PARFUMS AMBRE LATTE EDP...",
     "ESSENTIAL PARFUMS BOIS IMPERIAL EDP...",
     "ESSENTIAL PARFUMS FIG INFUSION EDP...",
@@ -20102,11 +20157,13 @@
     "TIFFANY & CO INTENSE EDP 75ML TESTER",
     "TIZIANA TERENZI AKRAGAS EXTRAIT DE...",
     "TIZIANA TERENZI ARETHUSA EXTRAIT DE...",
+    "TIZIANA TERENZI CABIRIA 2026 EXTRAIT...",
     "TIZIANA TERENZI CASSIOPEA EXTRAIT DE...",
     "TIZIANA TERENZI DELOX  EXTRAIT DE...",
     "TIZIANA TERENZI DRACO EXTRAIT DE...",
     "TIZIANA TERENZI ECLIX EXTRAIT DE...",
     "TIZIANA TERENZI ECSTASY EDP 100ML...",
+    "TIZIANA TERENZI IL PIACERE 2026...",
     "TIZIANA TERENZI KIRKE EXTRAIT DE...",
     "TIZIANA TERENZI KIRKE OVERDOSE...",
     "TIZIANA TERENZI LAUDANO NERO EXTRAIT...",
