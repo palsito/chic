@@ -48,6 +48,24 @@
       "url": "https://www.perfumeriaschic.com/p3796559-ralph-laurent-ralph-edt-100ml-tester.html",
       "en_stock": true
     },
+    "11828304": {
+      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
+      "precio": "54,90 €",
+      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
+      "en_stock": true
+    },
+    "11616279": {
+      "nombre": "THIERRY MUGLER ANGEL STELLAR EDP...",
+      "precio": "46,95 €",
+      "url": "https://www.perfumeriaschic.com/p11616279-thierry-mugler-angel-stellar-edp-50ml.html",
+      "en_stock": true
+    },
+    "8221399": {
+      "nombre": "ROCHAS BYZANCE EDP 90ML TESTER",
+      "precio": "26,97 €",
+      "url": "https://www.perfumeriaschic.com/p8221399-rochas-byzance-edp-90ml-tester.html",
+      "en_stock": true
+    },
     "11643674": {
       "nombre": "MANCERA CINQUE TERRE EDP 60ML",
       "precio": "48,90 €",
@@ -58,6 +76,12 @@
       "nombre": "ZADIG & VOLTAIRE THIS IS HER REALLY...",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p11412452-zadig-voltaire-this-is-her-really-eau-de-parfum-intense-100ml-sin-caja.html",
+      "en_stock": true
+    },
+    "11509078": {
+      "nombre": "ROCHAS EAU DE ROCHAS NEROLI AZUR...",
+      "precio": "32,95 €",
+      "url": "https://www.perfumeriaschic.com/p11509078-rochas-eau-de-rochas-neroli-azur-edt-100ml-tester.html",
       "en_stock": true
     },
     "8149980": {
@@ -71,12 +95,6 @@
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11379214-m-micallef-o-feminin-edp-100ml-sin-caja.html",
       "en_stock": true
-    },
-    "11493942": {
-      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
-      "precio": "98,85 €",
-      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
     },
     "11138917": {
       "nombre": "M. MICALLEF REDCOLORADO EDP 100ML...",
@@ -360,12 +378,6 @@
       "url": "https://www.perfumeriaschic.com/p8900892-montblanc-explorer-ultra-blue-edp-100ml-tester.html",
       "en_stock": true
     },
-    "10637942": {
-      "nombre": "ROCHAS EAU DE ROCHAS CITRON SOLEIL...",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p10637942-rochas-eau-de-rochas-citron-soleil-edt-100ml-tester.html",
-      "en_stock": false
-    },
     "11510316": {
       "nombre": "CACHAREL AMOR AMOR EAU DE PARFUM...",
       "precio": "34,95 €",
@@ -581,12 +593,6 @@
       "precio": "22,97 €",
       "url": "https://www.perfumeriaschic.com/p6854886-tous-man-edt-100ml-tester.html",
       "en_stock": true
-    },
-    "11646570": {
-      "nombre": "DAVIDOFF COOL ELIXIR FOR HIM PARFUM...",
-      "precio": "29,95 €",
-      "url": "https://www.perfumeriaschic.com/p11646570-davidoff-cool-elixir-for-him-parfum-intense-100ml-tester.html",
-      "en_stock": false
     },
     "11546800": {
       "nombre": "SIMONE ANDREOLI SUNPLOSION ALOHA...",
@@ -2604,12 +2610,6 @@
       "url": "https://www.perfumeriaschic.com/p11476796-replica-maison-margiela-from-the-garden-eau-de-toilette-100ml-tester.html",
       "en_stock": false
     },
-    "11509078": {
-      "nombre": "ROCHAS EAU DE ROCHAS NEROLI AZUR...",
-      "precio": "32,95 €",
-      "url": "https://www.perfumeriaschic.com/p11509078-rochas-eau-de-rochas-neroli-azur-edt-100ml-tester.html",
-      "en_stock": true
-    },
     "11366742": {
       "nombre": "V CANTO ISOTTA EXTRAIT DE PARFUM EDP...",
       "precio": "98,91 €",
@@ -3204,12 +3204,6 @@
       "url": "https://www.perfumeriaschic.com/p11527605-simone-andreoli-tulum-junglescape-eau-de-parfum-intense-100ml-tester.html",
       "en_stock": false
     },
-    "11828304": {
-      "nombre": "MANCERA JUICY FLOWERS EDP 60ML",
-      "precio": "54,90 €",
-      "url": "https://www.perfumeriaschic.com/p11828304-mancera-juicy-flowers-edp-60ml.html",
-      "en_stock": true
-    },
     "9680643": {
       "nombre": "MONTALE CHOCOLATE GREEDY EDP 100ML ...",
       "precio": "59,95 €",
@@ -3306,12 +3300,6 @@
       "url": "https://www.perfumeriaschic.com/p11708241-hugo-boss-hugo-deep-red-edp-75ml.html",
       "en_stock": false
     },
-    "11616279": {
-      "nombre": "THIERRY MUGLER ANGEL STELLAR EDP...",
-      "precio": "46,95 €",
-      "url": "https://www.perfumeriaschic.com/p11616279-thierry-mugler-angel-stellar-edp-50ml.html",
-      "en_stock": true
-    },
     "10513585": {
       "nombre": "DKNY GOLDEN DELICIOUS  EDP 100ML...",
       "precio": "29,95 €",
@@ -3324,11 +3312,23 @@
       "url": "https://www.perfumeriaschic.com/p10390144-armand-basi-scent-of-a-kiss-pop-love-edt-50ml-tester.html",
       "en_stock": false
     },
-    "8221399": {
-      "nombre": "ROCHAS BYZANCE EDP 90ML TESTER",
-      "precio": "26,97 €",
-      "url": "https://www.perfumeriaschic.com/p8221399-rochas-byzance-edp-90ml-tester.html",
-      "en_stock": true
+    "11493942": {
+      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
+      "precio": "98,85 €",
+      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
+      "en_stock": false
+    },
+    "10637942": {
+      "nombre": "ROCHAS EAU DE ROCHAS CITRON SOLEIL...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p10637942-rochas-eau-de-rochas-citron-soleil-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "11646570": {
+      "nombre": "DAVIDOFF COOL ELIXIR FOR HIM PARFUM...",
+      "precio": "29,95 €",
+      "url": "https://www.perfumeriaschic.com/p11646570-davidoff-cool-elixir-for-him-parfum-intense-100ml-tester.html",
+      "en_stock": false
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
