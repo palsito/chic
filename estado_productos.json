@@ -3332,6 +3332,12 @@
     }
   },
   "http://www.perfumeriaschic.com/c276461-perfumes-tester.html": {
+    "8338749": {
+      "nombre": "CACHAREL POUR HOMME EDT 100ML TESTER",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p8338749-cacharel-pour-homme-edt-100ml-sin-caja.html",
+      "en_stock": true
+    },
     "11832893": {
       "nombre": "TIZIANA TERENZI IL PIACERE 2026...",
       "precio": "154,90 €",
@@ -3348,6 +3354,18 @@
       "nombre": "DIESEL ONLY DESIRE EDP 80 ML TESTER",
       "precio": "38,90 €",
       "url": "https://www.perfumeriaschic.com/p11832865-diesel-only-desire-edp-80-ml-tester.html",
+      "en_stock": true
+    },
+    "11744362": {
+      "nombre": "NISHANE FAVONIUS LONDON EXTRAIT DE...",
+      "precio": "148,90 €",
+      "url": "https://www.perfumeriaschic.com/p11744362-nishane-favonius-london-extrait-de-parfum-50ml.html",
+      "en_stock": true
+    },
+    "11829895": {
+      "nombre": "GUCCI THE ALCHEMIST’S GARDEN ROSA...",
+      "precio": "118,90 €",
+      "url": "https://www.perfumeriaschic.com/p11829895-gucci-the-alchemist%E2%80%99s-garden-rosa-sublime-eau-de-parfum-100-ml-tester.html",
       "en_stock": true
     },
     "11832886": {
@@ -3613,18 +3631,6 @@
       "precio": "74,90 €",
       "url": "https://www.perfumeriaschic.com/p11421091-etro-nectar-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "11493942": {
-      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
-      "precio": "98,85 €",
-      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
-      "en_stock": false
-    },
-    "11783254": {
-      "nombre": "ROSENDO MATEU Nº10 MUSK MUSK MUSK...",
-      "precio": "114,90 €",
-      "url": "https://www.perfumeriaschic.com/p11783254-rosendo-mateu-n%C2%BA10-musk-musk-musk-edp-100-ml-tester.html",
-      "en_stock": false
     },
     "11412452": {
       "nombre": "ZADIG & VOLTAIRE THIS IS HER REALLY...",
@@ -4262,12 +4268,6 @@
       "url": "https://www.perfumeriaschic.com/p11781655-jimmy-choo-man-parfum-100-ml-tester.html",
       "en_stock": true
     },
-    "10637942": {
-      "nombre": "ROCHAS EAU DE ROCHAS CITRON SOLEIL...",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p10637942-rochas-eau-de-rochas-citron-soleil-edt-100ml-tester.html",
-      "en_stock": false
-    },
     "6808601": {
       "nombre": "MONTBLANC LEGEND EDT 100ML TESTER",
       "precio": "29,90 €",
@@ -4567,12 +4567,6 @@
       "precio": "89,90 €",
       "url": "https://www.perfumeriaschic.com/p11664038-lorenzo-villoresi-firenze-teint-de-neige-edp-100ml-tester.html",
       "en_stock": true
-    },
-    "11606601": {
-      "nombre": "LORENZO VILLORESI FIRENZE TEINT DE...",
-      "precio": "68,90 €",
-      "url": "https://www.perfumeriaschic.com/p11606601-lorenzo-villoresi-firenze-teint-de-neige-edt-100ml-tester.html",
-      "en_stock": false
     },
     "11398077": {
       "nombre": "ETAT LIBRE D´ORANGE THE GHOST IN THE...",
@@ -4904,12 +4898,6 @@
       "url": "https://www.perfumeriaschic.com/p8149997-mancera-crazy-for-oud-edp-120ml.html",
       "en_stock": true
     },
-    "8286195": {
-      "nombre": "BURBERRY MR. BURBERRY EAU DE PARFUM...",
-      "precio": "44,90 €",
-      "url": "https://www.perfumeriaschic.com/p8286195-burberry-mr-burberry-edp-100ml-tester.html",
-      "en_stock": false
-    },
     "11435163": {
       "nombre": "CARTHUSIA LIGEA LA SIRENA EDP 100ML...",
       "precio": "39,92 €",
@@ -5070,7 +5058,7 @@
       "nombre": "RALPH LAUREN POLO RED INTENSE EDP...",
       "precio": "48,90 €",
       "url": "https://www.perfumeriaschic.com/p9979134-ralph-laurent-polo-red-intense-edp-125ml-tester-descatalogada.html",
-      "en_stock": false
+      "en_stock": true
     },
     "10513256": {
       "nombre": "ISSEY MIYAKE L`EAU D`ISSEY ABSOLUE...",
@@ -11966,12 +11954,6 @@
       "url": "https://www.perfumeriaschic.com/p8361498-mancera-cedrat-boise-edp-120ml-tester.html",
       "en_stock": false
     },
-    "11744362": {
-      "nombre": "NISHANE FAVONIUS LONDON EXTRAIT DE...",
-      "precio": "148,90 €",
-      "url": "https://www.perfumeriaschic.com/p11744362-nishane-favonius-london-extrait-de-parfum-50ml.html",
-      "en_stock": true
-    },
     "1998164": {
       "nombre": "ESCADA ESPECIALLY ELIXIR EDP INTENSE...",
       "precio": "34,90 €",
@@ -14798,12 +14780,6 @@
       "url": "https://www.perfumeriaschic.com/p10843344-tous-kids-boy-edt-100ml-tester.html",
       "en_stock": false
     },
-    "11829895": {
-      "nombre": "GUCCI THE ALCHEMIST’S GARDEN ROSA...",
-      "precio": "118,90 €",
-      "url": "https://www.perfumeriaschic.com/p11829895-gucci-the-alchemist%E2%80%99s-garden-rosa-sublime-eau-de-parfum-100-ml-tester.html",
-      "en_stock": true
-    },
     "11829893": {
       "nombre": "GUCCI THE ALCHEMIST’S GARDEN TEARS...",
       "precio": "118,90 €",
@@ -15158,12 +15134,6 @@
       "url": "https://www.perfumeriaschic.com/p11831122-profumo-di-firenze-buontalenti-edp-100ml-tester.html",
       "en_stock": false
     },
-    "8338749": {
-      "nombre": "CACHAREL POUR HOMME EDT 100ML TESTER",
-      "precio": "29,90 €",
-      "url": "https://www.perfumeriaschic.com/p8338749-cacharel-pour-homme-edt-100ml-sin-caja.html",
-      "en_stock": true
-    },
     "11726248": {
       "nombre": "EL GANSO BLUE CODE EDP 100ML TESTER",
       "precio": "19,92 €",
@@ -15240,6 +15210,36 @@
       "nombre": "SCALPERS KIDS BOY 100ML EDT TESTER",
       "precio": "15,95 €",
       "url": "https://www.perfumeriaschic.com/p10587725-scalpers-kids-boy-100ml-edt-tester.html",
+      "en_stock": false
+    },
+    "11493942": {
+      "nombre": "DUSITA ROSARINE EAU DE PARFUM 100ML...",
+      "precio": "98,85 €",
+      "url": "https://www.perfumeriaschic.com/p11493942-dusita-rosarine-eau-de-parfum-50ml-tester.html",
+      "en_stock": false
+    },
+    "11783254": {
+      "nombre": "ROSENDO MATEU Nº10 MUSK MUSK MUSK...",
+      "precio": "114,90 €",
+      "url": "https://www.perfumeriaschic.com/p11783254-rosendo-mateu-n%C2%BA10-musk-musk-musk-edp-100-ml-tester.html",
+      "en_stock": false
+    },
+    "10637942": {
+      "nombre": "ROCHAS EAU DE ROCHAS CITRON SOLEIL...",
+      "precio": "29,90 €",
+      "url": "https://www.perfumeriaschic.com/p10637942-rochas-eau-de-rochas-citron-soleil-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "11606601": {
+      "nombre": "LORENZO VILLORESI FIRENZE TEINT DE...",
+      "precio": "68,90 €",
+      "url": "https://www.perfumeriaschic.com/p11606601-lorenzo-villoresi-firenze-teint-de-neige-edt-100ml-tester.html",
+      "en_stock": false
+    },
+    "8286195": {
+      "nombre": "BURBERRY MR. BURBERRY EAU DE PARFUM...",
+      "precio": "44,90 €",
+      "url": "https://www.perfumeriaschic.com/p8286195-burberry-mr-burberry-edp-100ml-tester.html",
       "en_stock": false
     },
     "6854886": {
